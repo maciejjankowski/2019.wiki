@@ -1,0 +1,1 @@
+*[kuleshov effect - montage](https://en.wikipedia.org/wiki/Kuleshov_effect)
