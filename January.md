@@ -12,3 +12,4 @@
 * [people counter opencv](https://www.pyimagesearch.com/2018/08/13/opencv-people-counter/)
   * [opencv install](https://www.pyimagesearch.com/opencv-tutorials-resources-guides/)
   * [opencv macos](https://www.pyimagesearch.com/2018/08/17/install-opencv-4-on-macos/)
+* [statistics done wrong](https://www.statisticsdonewrong.com/)
