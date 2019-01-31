@@ -14,3 +14,4 @@
   * [opencv macos](https://www.pyimagesearch.com/2018/08/17/install-opencv-4-on-macos/)
 * [statistics done wrong](https://www.statisticsdonewrong.com/)
 * [Launchpad_Pro95](https://github.com/hdavid/Launchpad_Pro95)
+* [ctrlr](http://ctrlr.org/)
