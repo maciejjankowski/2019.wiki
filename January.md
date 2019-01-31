@@ -15,3 +15,4 @@
 * [statistics done wrong](https://www.statisticsdonewrong.com/)
 * [Launchpad_Pro95](https://github.com/hdavid/Launchpad_Pro95)
 * [ctrlr](http://ctrlr.org/)
+* [launchpad arsenal](https://www.nativekontrol.com/Arsenal_LPP.html)
