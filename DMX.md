@@ -1,0 +1,2 @@
+* https://www.element14.com/community/groups/open-source-hardware/blog/2017/08/24/dmx-explained-dmx512-and-rs-485-protocol-detail-for-lighting-applications
+* https://playground.arduino.cc/Learning/DMXSerial
