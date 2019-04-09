@@ -1,8 +1,8 @@
 * [How to teach git](https://rachelcarmena.github.io/2018/12/12/how-to-teach-git.html)
-* [Programmwer advice](http://olafurw.com/2019-01-27-programmer-advice/)
+* [Programmer advice](http://olafurw.com/2019-01-27-programmer-advice/)
 * [kuleshov effect - montage](https://en.wikipedia.org/wiki/Kuleshov_effect)
 * [[FPGA DSP]]
-* [[Creative / visual coding]]
+* [[Creative visual coding]]
 * [personality quiz](https://projects.fivethirtyeight.com/personality-quiz/)
 * [writing things down](https://blog.manythingsblue.com/2019-01/writing-things-down/)
 * [p5 editor](https://editor.p5js.org/)
