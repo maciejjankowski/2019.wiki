@@ -1,3 +1,4 @@
+* [spotify and discover - making money](https://www.stevebenjamins.com/blog/spotify-and-discover-weekly)
 * [alternative musical keyboards 1](https://dualo.org/du-touch-s/)
 * [alternative musical keyboards 2](https://en.wikipedia.org/wiki/Thummer_keyboard)
 * [why birds migrate](https://www.quantamagazine.org/a-thermodynamic-answer-to-why-birds-migrate-20180507/)
