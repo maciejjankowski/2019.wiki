@@ -1,3 +1,7 @@
+* [the healing power of gardens](https://www.nytimes.com/2019/04/18/opinion/sunday/oliver-sacks-gardens.html)
+* [mozi - no agression but universal love](http://www.chinatoday.com.cn/ctenglish/se/txt/2011-08/04/content_381521.htm)
+* [How to deliver negative feedback in a constructive way](https://medium.com/s/please-advise/the-essential-guide-to-difficult-conversations-41f736e63ccf)
+* [achieve your goals with personal retreat](https://www.youtube.com/watch?time_continue=1321&v=UmhXHvGla4A)
 * [spotify and discover - making money](https://www.stevebenjamins.com/blog/spotify-and-discover-weekly)
 * [alternative musical keyboards 1](https://dualo.org/du-touch-s/)
 * [alternative musical keyboards 2](https://en.wikipedia.org/wiki/Thummer_keyboard)
