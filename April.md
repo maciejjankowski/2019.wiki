@@ -1,5 +1,7 @@
 # Highlights
 * **[py waw 85 AI + python = music](https://slides.com/maciejjankowski/py-waw-85-ai-python-music)**
+* **[face music](https://github.com/maciejjankowski/face-music/)**
+* **[[AI Music]]**
 * **[LEt's play a game](https://github.com/maciejjankowski/lets-play-a-game/tree/master)**
 * **[learn to code - hyperintensive crash course](https://github.com/maciejjankowski/learn-to-code/wiki)**
 
