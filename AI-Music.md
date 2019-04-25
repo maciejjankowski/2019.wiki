@@ -1,0 +1,1 @@
+* [pytuts](https://www.intorobotics.com/9-opencv-tutorials-hand-gesture-detection-recognition/)
