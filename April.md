@@ -8,4 +8,4 @@
 * [alternative musical keyboards 2](https://en.wikipedia.org/wiki/Thummer_keyboard)
 * [why birds migrate](https://www.quantamagazine.org/a-thermodynamic-answer-to-why-birds-migrate-20180507/)
 * [code Avengers: planning, flowcharts](https://www.codeavengers.com/notes/planning/flowcharts)
-* [learn to code - hyperintensive crash course](https://github.com/maciejjankowski/learn-to-code/wiki)
+* **[learn to code - hyperintensive crash course](https://github.com/maciejjankowski/learn-to-code/wiki)**
