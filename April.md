@@ -1,4 +1,5 @@
 # Highlights
+* [[blog ideas]]
 * **[[Install YOLO with  OpenCV]]
 * **[py waw 85 AI + python = music](https://slides.com/maciejjankowski/py-waw-85-ai-python-music)**
 * **[face music](https://github.com/maciejjankowski/face-music/)**
