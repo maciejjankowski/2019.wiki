@@ -8,6 +8,7 @@
 * **[learn to code - hyperintensive crash course](https://github.com/maciejjankowski/learn-to-code/wiki)**
 
 ## the rest
+* https://en.m.wikipedia.org/wiki/Multiplicative_calculus#General_theory_of_non-Newtonian_calculus
 * https://code.fb.com/ai-research/wav2letter/
 * https://news.ycombinator.com/item?id=18733535
 * https://github.com/mahmoud/awesome-python-applications
