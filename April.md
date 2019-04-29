@@ -8,6 +8,35 @@
 * **[learn to code - hyperintensive crash course](https://github.com/maciejjankowski/learn-to-code/wiki)**
 
 ## the rest
+* https://code.fb.com/ai-research/wav2letter/
+* https://news.ycombinator.com/item?id=18733535
+* https://github.com/mahmoud/awesome-python-applications
+* https://stripe.com/atlas/guides/landing-page-copy
+* https://opencurriculum.org/5567/transposing-instruments/
+* https://news.ycombinator.com/item?id=18756500
+* https://www.theguardian.com/lifeandstyle/2018/dec/26/relax-life-changing-how-to-find-comfort-zone
+* https://mobile.abc.net.au/news/2019-01-02/inside-the-new-sobriety-start-ups-shaking-the-12-step-model/10671650?pfmredir=sm
+* https://medium.freecodecamp.org/how-our-test-data-generator-makes-fake-data-look-real-ace01c5bde4a
+* https://medium.com/personal-growth/how-to-boost-your-productivity-with-benjamin-franklins-powerful-strategy-43bf0ee0f6d6
+* https://news.ycombinator.com/item?id=19120208
+* http://www.bbc.com/travel/story/20190207-asias-dead-lake-where-boats-cant-float
+* https://medium.com/@jimgreer/we-also-failed-to-build-a-billion-dollar-company-b7a2aab742cf
+* **https://news.ycombinator.com/item?id=19113628**
+* https://medium.com/@vvecsei/fighting-the-surveillance-economy-a-practical-guide-for-individuals-and-companies-cb9719fe1098
+* https://www.esquire.com/uk/latest-news/a25651175/the-other-side-of-paradise-how-i-left-a-buddhist-retreat-in-handcuffs/
+* https://www.happierhuman.com/happiness-is-not-hedonism/
+* https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/
+* https://www.tandfonline.com/doi/full/10.1080/02791072.2019.1580804
+* https://qz.com/1569158/neuroscientists-read-unconscious-brain-activity-to-predict-decisions/
+* https://pedals.thedelimagazine.com/the-16-best-glitch-stutter-granular-pedals/
+* https://puredata.info/downloads/particlechamber
+* https://pl.pinterest.com/madteagarden80/ceramic-clay-musical-instruments/?amp_client_id=CLIENT_ID(_)&mweb_unauth_id=%7B%7Bdefault.session%7D%7D
+* https://www.soundonsound.com/techniques/gain-staging-your-daw-software
+* https://www.mindvalley.com/ferocity/masterclass?PSubscriptionID=&OrderID=&msk=&layout=plain
+* https://www.elektronauts.com/t/replicating-the-tanzbar-clap/7898/15
+* https://news.ycombinator.com/item?id=18746881
+* https://thoughtbot.com/blog/a-tmux-crash-course
+* http://www.pcbheaven.com/circuitpages/Resistance_Touch_Button/
 * http://www.datastuff.tech/data-science/3-machine-learning-books-that-helped-me-level-up-as-a-data-scientist/
 * https://www.inc.com/jeff-haden/heres-how-google-knows-in-less-than-5-minutes-if-someone-is-a-great-leader.html
 * https://pl.mouser.com/m_new/Intel/intel-realsense-camera-t265/
