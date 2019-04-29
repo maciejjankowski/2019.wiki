@@ -8,7 +8,7 @@
 * **[learn to code - hyperintensive crash course](https://github.com/maciejjankowski/learn-to-code/wiki)**
 
 ## the rest
-
+* [fix cheap usb midi cable](http://www.arvydas.co.uk/2013/07/cheap-usb-midi-cable-some-self-assembly-may-be-required/)
 * [you cannot change anyone](https://theascent.pub/you-cannot-change-anyone-this-is-why-f23ccc7ecf27?source=friends_link&sk=ba9713bce7ab05d41028ebfe36c0979e&gi=6670023cbde9)
 * [the healing power of gardens](https://www.nytimes.com/2019/04/18/opinion/sunday/oliver-sacks-gardens.html)
 * [mozi - no agression but universal love](http://www.chinatoday.com.cn/ctenglish/se/txt/2011-08/04/content_381521.htm)
