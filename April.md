@@ -9,6 +9,7 @@
 
 ## the rest
 * [empress effects midi cable schematics](https://empresseffects.freshdesk.com/support/solutions/articles/1000229541-i-want-to-use-midi-with-your-midi-enabled-pedals-but-i-don-t-want-to-buy-the-midibox-what-are-my-op)
+* [MIDI TRS schematics](http://midibox.org/forums/topic/20709-effect-pedal-midi-on-a-jacksolved/)
 * http://www.sideprojectbook.com/
 * https://en.m.wikipedia.org/wiki/Multiplicative_calculus#General_theory_of_non-Newtonian_calculus
 * https://code.fb.com/ai-research/wav2letter/
