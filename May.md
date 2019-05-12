@@ -1,3 +1,4 @@
+* [strategy box](https://www.mindsetkit.org/growth-mindset-mentors/how-mentors-support-gms/activity-strategy-box?fbclid=IwAR2s3MUP3dL2NWx1tjUnh7pKj5VWE3tllvq6JZ_BW0zIh8-kgHJu7C_IHCw)
 * [[Music]]
 * [Feynman physics](http://www.feynmanlectures.caltech.edu/)
 * [command line sound manipulation program](http://sox.sourceforge.net/)
