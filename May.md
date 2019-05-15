@@ -1,3 +1,4 @@
+* [convert sample rate sox](https://gist.github.com/maciejjankowski/1c98cfe12679503f5fe3694eefb8fb39)
 * [schizophrenia writeup](https://www.theguardian.com/books/2019/may/11/nathan-filer-schizophrenia)
 * [strategy box](https://www.mindsetkit.org/growth-mindset-mentors/how-mentors-support-gms/activity-strategy-box?fbclid=IwAR2s3MUP3dL2NWx1tjUnh7pKj5VWE3tllvq6JZ_BW0zIh8-kgHJu7C_IHCw)
 * [[Music]]
