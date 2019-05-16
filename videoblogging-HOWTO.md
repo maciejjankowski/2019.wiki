@@ -8,7 +8,7 @@
 ### Audio quality
 This is the most important technical quality. It is very hard to produce good content without good sound.
 
-* for the best audio quality use small lavalier microphone - I recommend Rode SmartLav+ (it works with iphone, android and with SOME laptops - check if your headphones input accepts TRRS, that is, 4-part headset jack)
+* for the best audio quality use small lavalier microphone - I recommend Rode SmartLav+ (it works with iphone, android and with SOME laptops - check if your headphones input accepts TRRS, that is, 4-part headset jack. i.e. Lenovo laptops seem to work with it)
 * you can also use directional microphone
 
 
