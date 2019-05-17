@@ -23,6 +23,7 @@ for file in *.wav
   done
 ````
 
+Other things to check out:
 * bash scripting
 * python
 * Klikanie i wpisywanie z klawiatury
