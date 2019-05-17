@@ -8,12 +8,20 @@
 * many files
 
 
-How to perform the same action on many files
+## How to perform the same action on many files
 
-## Command line goodness
+### Command line goodness
 * tons of built in tools
 * combine their results (pipe)
 
+````bash
+#!/bin/bash
+
+for file in *.wav
+  do
+    sox $file -b 16 -c 1 -r 48k "converted/$file"
+  done
+````
 
 * bash scripting
 * python
