@@ -27,3 +27,4 @@
 * [la malinette](ide for pd)
 * [Autochords](https://autochords.com/)
 * [AI music](https://github.com/maciejjankowski/2018/wiki/AI-Music)
+* [RTP-MIDI](https://github.com/maciejjankowski/2018/wiki/RTP-MIDI)
