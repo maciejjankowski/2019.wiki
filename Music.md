@@ -24,4 +24,5 @@
 * [pd tutorial](https://puredata.info/docs/tutorials/)
 * [trying to make tape delay in pd](https://forum.pdpatchrepo.info/topic/6061/trying-to-make-a-tape-delay)
 * [pd: analogue saturation](https://forum.pdpatchrepo.info/topic/4995/analogue-saturation)
+* [la malinette](ide for pd)
 * []()
