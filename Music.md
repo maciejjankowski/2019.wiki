@@ -25,4 +25,5 @@
 * [trying to make tape delay in pd](https://forum.pdpatchrepo.info/topic/6061/trying-to-make-a-tape-delay)
 * [pd: analogue saturation](https://forum.pdpatchrepo.info/topic/4995/analogue-saturation)
 * [la malinette](ide for pd)
-* [Music](https://github.com/maciejjankowski/2018/wiki/Music)
+* [Autochords](https://autochords.com/)
+* [AI music](https://github.com/maciejjankowski/2018/wiki/AI-Music)
