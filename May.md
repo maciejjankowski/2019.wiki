@@ -1,5 +1,5 @@
 [[blog ideas]]
-
+* [guitar pedals diy](https://medium.com/@hipsters_unite/designing-the-atom-smasher-spin-fv1-pedal-1c63ad3b3f8e)
 * [[creatorg]]
 * [convert sample rate sox](https://gist.github.com/maciejjankowski/1c98cfe12679503f5fe3694eefb8fb39)
 * [schizophrenia writeup](https://www.theguardian.com/books/2019/may/11/nathan-filer-schizophrenia)
