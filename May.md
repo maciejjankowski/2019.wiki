@@ -1,4 +1,5 @@
 [[blog ideas]]
+* [addiction](https://medium.com/the-mission/15-years-addicted-to-heroin-5-years-addicted-to-life-heres-what-s-changed-5fb74cc0c767)
 * [guitar pedals diy](https://medium.com/@hipsters_unite/designing-the-atom-smasher-spin-fv1-pedal-1c63ad3b3f8e)
 * [[creatorg]]
 * [convert sample rate sox](https://gist.github.com/maciejjankowski/1c98cfe12679503f5fe3694eefb8fb39)
