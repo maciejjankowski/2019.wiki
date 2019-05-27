@@ -24,21 +24,38 @@
 ((Sign up)) ->> Send 1st line of Code
 subgraph 1st line
 	Send 1st line of Code ->> Read 1st line of Code?
-	Read 1st line of Code? - No ->> Nudge 5d 1st line of Code
-	Nudge 5d 1st line of Code ->> Read Nudge 1st line of Code?
-	Read Nudge 1st line of Code? - No ->> Send Exit survey
+	Read 1st line of Code? - No ->> Nudge 1st line of Code
+	Nudge 1st line of Code ->> Read Nudge 1st line of Code?
 end
+	Read Nudge 1st line of Code? - No ->> Send Exit Survey
+
 subgraph VS CODE
 	Read Nudge 1st line of Code? - Yes ->> Send VS Code
 	Read 1st line of Code? - Yes ->> Send VS Code
 	Send VS Code ->> Read VS Code?
-	Read VS Code? - No ->> Nudge 5 Need help w/ VS Code
-	Nudge 5 Need help w/ VS Code ->> Read Need help w/ VS Code?
-	Read Need help w/ VS Code? - No ->> Send Exit Survey
+	Read VS Code? - No ->> Nudge Need help w/ VS Code
+		Nudge Need help w/ VS Code ->> Read Nudge VS Code?
 end
-Read Need help w/ VS Code? - Yes ->> Send Kata 1
-Read VS Code? - Yes ->> Send Kata 1
-Send Kata 1 ->> Read Kata 1?
-Read Kata 1? - No ->> Nudge Kata 1
-Read Kata 1? - Yes ->> Send Kata 2
+	Read Nudge VS Code? - No ->> Send Exit Survey
+subgraph Kata 1
+	Read Nudge VS Code? - Yes ->> Send Kata 1
+	Read VS Code? - Yes ->> Send Kata 1
+		Send Kata 1 ->> Read Kata 1?
+			Read Kata 1? - No ->> Nudge Kata 1 
+		Nudge Kata 1  ->> Read Nudge Kata 1?	
+end
+Read Nudge Kata 1? - No ->> Send Exit Survey
+
+subgraph Kata 1
+	Read Nudge Kata 1? - Yes ->> Send Kata 2	
+	Read Kata 1? - Yes ->> Send Kata 2
+		Send Kata 2 ->> Read Kata 2?
+			Read Kata 2? - No ->> Nudge Kata 2
+				Nudge Kata 2 ->> Read Nudge Kata 2?
+end
+
+
+		Read Nudge Kata 2? - Yes ->> ((Send Thank You))
+		Read Kata 2? - Yes ->> ((Send Thank You))
+		Read Nudge Kata 2? - No ->> Send Exit Survey
 ````
