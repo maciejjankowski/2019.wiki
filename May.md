@@ -1,4 +1,5 @@
 [[blog ideas]]
+* [drawing ascii to svg](https://github.com/ivanceras/svgbob)
 * [[How to build drip email marketing tool]]
 * [[Hackathon starter packs]]
 * [chartmage](http://chartmage.com/)
