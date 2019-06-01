@@ -1,4 +1,5 @@
 [[blog ideas]]
+* [midi tools](https://midisizer.com/midirex/)
 * [squein - nord drum 2 sequencer](http://0c0.se/dev/sqein/)
 * [launchpad rgb](https://pypi.org/project/launchpad-rgb/)
 * [Executive Intensive Programming Experience](https://github.com/maciejjankowski/learn-to-code/wiki/Learn-to-code)
