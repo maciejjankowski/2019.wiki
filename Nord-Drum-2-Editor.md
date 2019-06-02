@@ -1,0 +1,1 @@
+* [Nord Drum 2 manual pdf](https://www.nordkeyboards.com/sites/default/files/files/downloads/manuals/nord-drum-2/Nord%20Drum%202%20English%20User%20Manual%20v3.0x%20Edition%20F.pdf)
