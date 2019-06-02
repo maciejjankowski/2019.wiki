@@ -1,3 +1,4 @@
+* [LXR custom ROM](http://brendanclarke.com/2016/02/15/lxr-custom-firmware-tutorials/)
 * [granular synthesis](https://www.facebook.com/groups/206386059497800/permalink/1405894522880275/)
 * [granular synthesis 2](https://www.facebook.com/groups/206386059497800/permalink/1170000836469646/)
 * [noise archives from electronic beats](https://www.electronicbeats.net/the-feed/youtube-channel-200-rare-print-noise-albums/)
