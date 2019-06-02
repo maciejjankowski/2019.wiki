@@ -1,3 +1,5 @@
+## [[Nord Drum 2 Editor]]
+
 * [LXR custom ROM](http://brendanclarke.com/2016/02/15/lxr-custom-firmware-tutorials/)
 * [granular synthesis](https://www.facebook.com/groups/206386059497800/permalink/1405894522880275/)
 * [granular synthesis 2](https://www.facebook.com/groups/206386059497800/permalink/1170000836469646/)
