@@ -1,5 +1,9 @@
 [[blog ideas]]
-* [midi tools](https://midisizer.com/midirex/)
+* [the book noone read](http://nautil.us/issue/17/big-bangs/the-book-no-one-read)
+* [Console for mobile browsers](https://github.com/liriliri/eruda)
+* [I need ideas to impress fifth graders with technology](https://news.ycombinator.com/item?id=20069714)
+* [typing game](https://zty.pe/)
+* [harwdare midi tools](https://midisizer.com/midirex/)
 * [squein - nord drum 2 sequencer](http://0c0.se/dev/sqein/)
 * [launchpad rgb](https://pypi.org/project/launchpad-rgb/)
 * [Executive Intensive Programming Experience](https://github.com/maciejjankowski/learn-to-code/wiki/Learn-to-code)
