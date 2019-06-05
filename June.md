@@ -1,3 +1,5 @@
+* [air drop alternative](https://github.com/seemoo-lab/opendrop)
+
 * [mentoring mkdev](https://lp.mkdev.me/en/live-consultation#place-an-order)
 * [forget 10000hrs](https://www.nytimes.com/2019/05/28/books/review/david-epstein-range.html)
 * [learn react](https://egghead.io/lessons/react-replace-react-createelement-function-call-with-jsx)
