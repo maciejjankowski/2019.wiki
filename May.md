@@ -1,5 +1,6 @@
 [[blog ideas]]
-* [the book noone read](http://nautil.us/issue/17/big-bangs/the-book-no-one-read)
+* [shamans](https://www.sapiens.org/culture/shaman-uncertainty-specialists/)
+* [Lem's the book noone read](http://nautil.us/issue/17/big-bangs/the-book-no-one-read)
 * [Console for mobile browsers](https://github.com/liriliri/eruda)
 * [I need ideas to impress fifth graders with technology](https://news.ycombinator.com/item?id=20069714)
 * [typing game](https://zty.pe/)
