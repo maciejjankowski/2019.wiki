@@ -1,17 +1,6 @@
+## [[June]]
 [[blog ideas]]
-* [forget 10000hrs](https://www.nytimes.com/2019/05/28/books/review/david-epstein-range.html)
-* [learn react](https://egghead.io/lessons/react-replace-react-createelement-function-call-with-jsx)
-* [How Web works presentation](https://slides.com/maciejjankowski/web-applications/)
-* [[Learning how to learn]]
-* [shamans](https://www.sapiens.org/culture/shaman-uncertainty-specialists/)
-* [Lem's the book noone read](http://nautil.us/issue/17/big-bangs/the-book-no-one-read)
-* [Console for mobile browsers](https://github.com/liriliri/eruda)
-* [I need ideas to impress fifth graders with technology](https://news.ycombinator.com/item?id=20069714)
-* [typing game](https://zty.pe/)
-* [harwdare midi tools](https://midisizer.com/midirex/)
-* [squein - nord drum 2 sequencer](http://0c0.se/dev/sqein/)
-* [launchpad rgb](https://pypi.org/project/launchpad-rgb/)
-* [Executive Intensive Programming Experience](https://github.com/maciejjankowski/learn-to-code/wiki/Learn-to-code)
+
 * [drawing ascii to svg](https://github.com/ivanceras/svgbob)
 * [[How to build drip email marketing tool]]
 * [[Hackathon starter packs]]
