@@ -1,7 +1,7 @@
 [[blog ideas]]
 * [forget 10000hrs](https://www.nytimes.com/2019/05/28/books/review/david-epstein-range.html)
 * [learn react](https://egghead.io/lessons/react-replace-react-createelement-function-call-with-jsx)
-* [How Web works](https://slides.com/maciejjankowski/web-applications/)
+* [How Web works presentation](https://slides.com/maciejjankowski/web-applications/)
 * [[Learning how to learn]]
 * [shamans](https://www.sapiens.org/culture/shaman-uncertainty-specialists/)
 * [Lem's the book noone read](http://nautil.us/issue/17/big-bangs/the-book-no-one-read)
