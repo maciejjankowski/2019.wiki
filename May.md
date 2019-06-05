@@ -1,4 +1,5 @@
 [[blog ideas]]
+* [[Learning how to learn]]
 * [shamans](https://www.sapiens.org/culture/shaman-uncertainty-specialists/)
 * [Lem's the book noone read](http://nautil.us/issue/17/big-bangs/the-book-no-one-read)
 * [Console for mobile browsers](https://github.com/liriliri/eruda)
