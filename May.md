@@ -1,4 +1,5 @@
 [[blog ideas]]
+* [How Web works](https://slides.com/maciejjankowski/web-applications/)
 * [[Learning how to learn]]
 * [shamans](https://www.sapiens.org/culture/shaman-uncertainty-specialists/)
 * [Lem's the book noone read](http://nautil.us/issue/17/big-bangs/the-book-no-one-read)
