@@ -1,4 +1,5 @@
 [[blog ideas]]
+* [forget 10000hrs](https://www.nytimes.com/2019/05/28/books/review/david-epstein-range.html)
 * [learn react](https://egghead.io/lessons/react-replace-react-createelement-function-call-with-jsx)
 * [How Web works](https://slides.com/maciejjankowski/web-applications/)
 * [[Learning how to learn]]
