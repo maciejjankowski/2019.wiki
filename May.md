@@ -1,4 +1,5 @@
 [[blog ideas]]
+* [learn react](https://egghead.io/lessons/react-replace-react-createelement-function-call-with-jsx)
 * [How Web works](https://slides.com/maciejjankowski/web-applications/)
 * [[Learning how to learn]]
 * [shamans](https://www.sapiens.org/culture/shaman-uncertainty-specialists/)
