@@ -1,3 +1,5 @@
+
+* [tidal live coding](https://tidalcycles.org/index.php/Welcome)
 * [air drop alternative](https://github.com/seemoo-lab/opendrop)
 
 * [mentoring mkdev](https://lp.mkdev.me/en/live-consultation#place-an-order)
