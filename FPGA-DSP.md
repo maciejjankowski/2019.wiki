@@ -3,4 +3,3 @@
 * [epiano xilinx fpga](https://www.bioee.ee.columbia.edu/courses/ee3082/piano/lesson5.html)
 * [reddit on fpga and audio](https://www.reddit.com/r/FPGA/comments/5t4gfa/synthesizers_and_audio_effects_on_fpgas/)
 * [epiano on fpga video](https://www.youtube.com/watch?v=OOmVIg0raWo)
-* []()

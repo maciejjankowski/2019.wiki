@@ -1,3 +1,8 @@
+[[Unity]]
+* [pd lork purr data](https://github.com/agraef/purr-data)
+* [github projects API](https://developer.github.com/v3/projects/)
+* [opz videolab](https://github.com/teenageengineering/videolab/wiki/Getting-started)
+* [pd tutorial](http://www.pd-tutorial.com/)
 
 * [tidal live coding](https://tidalcycles.org/index.php/Welcome)
 * [air drop alternative](https://github.com/seemoo-lab/opendrop)
