@@ -1,4 +1,5 @@
 [[Unity]]
+* [[Blog ideas]]
 * []()
 * [decision making in flat org](https://doist.com/blog/decision-making-flat-organization/)
 * [decision disagreement framework](https://matterapp.com/blog/decision-disagreement-framework-how-we-encourage-disagreements-at-matter/)
