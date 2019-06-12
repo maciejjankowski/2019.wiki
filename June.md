@@ -1,6 +1,6 @@
 [[Unity]]
 * [[Blog ideas]]
-* []()
+* [snippets in VS Code](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 * [decision making in flat org](https://doist.com/blog/decision-making-flat-organization/)
 * [decision disagreement framework](https://matterapp.com/blog/decision-disagreement-framework-how-we-encourage-disagreements-at-matter/)
 * [ipfs experiments](https://macwright.org/2019/06/08/ipfs-again.html)
