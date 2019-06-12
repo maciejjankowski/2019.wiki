@@ -1,4 +1,9 @@
 [[Unity]]
+* []()
+* [decision making in flat org](https://doist.com/blog/decision-making-flat-organization/)
+* [decision disagreement framework](https://matterapp.com/blog/decision-disagreement-framework-how-we-encourage-disagreements-at-matter/)
+* [ipfs experiments](https://macwright.org/2019/06/08/ipfs-again.html)
+* [voila - jupyter notebooks into apps](https://blog.jupyter.org/and-voil%C3%A0-f6a2c08a4a93)
 * [pd lork purr data](https://github.com/agraef/purr-data)
 * [github projects API](https://developer.github.com/v3/projects/)
 * [opz videolab](https://github.com/teenageengineering/videolab/wiki/Getting-started)
