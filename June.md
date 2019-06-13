@@ -1,6 +1,12 @@
-[[Unity]]
+# [[Objectives]]
+# [Projects]()
+* [Vlog](https://github.com/maciejjankowski/2019/projects/10)
+* [Lunchbot](https://github.com/maciejjankowski/2019/projects/5)
 # [[Blog ideas]]
 # [[July]]
+
+[[Unity]]
+
 * [phaser](https://phaser.io/)
 * [game engines js](https://github.com/collections/javascript-game-engines)
 * [melonjs game engine](http://www.melonjs.org/)
