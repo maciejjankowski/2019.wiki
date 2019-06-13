@@ -1,5 +1,8 @@
 [[Unity]]
-* [[Blog ideas]]
+# [[Blog ideas]]
+* [phaser](https://phaser.io/)
+* [game engines js](https://github.com/collections/javascript-game-engines)
+* [melonjs game engine](http://www.melonjs.org/)
 * [snippets in VS Code](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 * [decision making in flat org](https://doist.com/blog/decision-making-flat-organization/)
 * [decision disagreement framework](https://matterapp.com/blog/decision-disagreement-framework-how-we-encourage-disagreements-at-matter/)
