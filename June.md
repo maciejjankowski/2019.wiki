@@ -8,7 +8,7 @@
 # [[July]]
 
 [[Unity]]
-
+* [startup checklist](https://www.defmacro.org/2019/03/26/startup-checklist.html)
 * [phaser](https://phaser.io/)
 * [game engines js](https://github.com/collections/javascript-game-engines)
 * [melonjs game engine](http://www.melonjs.org/)
