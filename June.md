@@ -8,6 +8,8 @@
 # [[July]]
 
 [[Unity]]
+* [clojure cheatsheet](https://clojure.org/api/cheatsheet)
+* [clojure video](https://www.youtube.com/watch?v=vK1DazRK_a0&feature=youtu.be)
 * [startup checklist](https://www.defmacro.org/2019/03/26/startup-checklist.html)
 * [phaser](https://phaser.io/)
 * [game engines js](https://github.com/collections/javascript-game-engines)
