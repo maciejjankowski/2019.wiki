@@ -7,7 +7,8 @@
 # [[Blog ideas]]
 # [[July]]
 
-[[Unity]]
+###[[Unity]]
+* [startup funding](https://www.chagency.co.uk/getstartupfunding/page/2/) [[Startups]]
 * [clojure cheatsheet](https://clojure.org/api/cheatsheet)
 * [clojure video](https://www.youtube.com/watch?v=vK1DazRK_a0&feature=youtu.be)
 * [startup checklist](https://www.defmacro.org/2019/03/26/startup-checklist.html)
