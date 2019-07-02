@@ -3,3 +3,4 @@
 * [angular interview questions](https://github.com/sudheerj/angular-interview-questions)
 * [django interview questions](https://www.onlineinterviewquestions.com/django-interview-questions/)
 * [django interview questions 2](https://career.guru99.com/top-16-django-interview-questions/)
+* [[Data recovery]]
