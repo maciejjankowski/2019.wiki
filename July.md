@@ -1,3 +1,4 @@
+* [dlaczego programiści popełniają błędy](http://cichyfragles.pl/2019/06/27/dlaczego-programisci-robia-tyle-bledow/)
 * [D3 book](https://wattenberger.netlify.com/)
 * [crazy Russian synths](http://www.warmplace.ru/soft/qvjhd/)
 * [angular interview questions](https://github.com/sudheerj/angular-interview-questions)
