@@ -33,14 +33,18 @@ Front end concepts
 80-100h
 
 
-* [js ninja](https://johnresig.com/apps/learn/	)
+* [js ninja](https://johnresig.com/apps/learn/)
 
 * [Request Animation Frame](http://www.javascriptkit.com/javatutors/requestanimationframe.shtml)
 * [Promises, async/await](https://javascript.info/async)
 * [Effective Javascript](https://www.amazon.com/Effective-JavaScript-Specific-Software-Development/dp/0321812182)
 * [Design patterns](https://addyosmani.com/resources/essentialjsdesignpatterns/book)
-  * [service, factory]()
-  * [singleton]()
-  * [mixin]()
+  * [factory](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#factorypatternjavascript)
+  * [singleton](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#singletonpatternjavascript)
+  * [mixin](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#mixinpatternjavascript)
+  * [decorator](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#decoratorpatternjavascript)
+  * [module pattern](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternjavascript)
+  * [observer](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#observerpatternjavascript)
+  * EventEmmiter
 * [Good parts](https://github.com/dwyl/Javascript-the-Good-Parts-notes)
 * []()
