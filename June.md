@@ -8,6 +8,7 @@
 # [[July]]
 
 ###[[Unity]]
+* [D3 book](https://wattenberger.netlify.com/)
 * [startup funding](https://www.chagency.co.uk/getstartupfunding/page/2/) [[Startups]]
 * [clojure cheatsheet](https://clojure.org/api/cheatsheet)
 * [clojure video](https://www.youtube.com/watch?v=vK1DazRK_a0&feature=youtu.be)
