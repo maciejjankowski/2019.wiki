@@ -1,5 +1,5 @@
-* [[August]]
-
+# [[August]]
+* [Microsoft Face API](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api/)
 * [js code to svg](https://github.com/Bogdan-Lyashenko/js-code-to-svg-flowchart)
 * [[Learn enough JS to be dangerous]]
 * [zip bomb](https://www.bamsoftware.com/hacks/zipbomb/)
