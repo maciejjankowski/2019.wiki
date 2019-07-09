@@ -1,4 +1,7 @@
 # [[August]]
+* [electro pickups](https://www.cycfi.com/projects/nu-series-v2/)
+* [dotpay integration](https://www.dotpay.pl/developer/doc/api_seller/pl/#uwierzytelnianie-i-autoryzacja)
+* [antigravity tree water transport](https://phys.org/news/2019-07-antigravity-trees.html)
 * [Microsoft Face API](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api/)
 * [js code to svg](https://github.com/Bogdan-Lyashenko/js-code-to-svg-flowchart)
 * [Learn enough JS to be dangerous](https://github.com/maciejjankowski/learn-to-code/wiki/Learn-enough-JS-to-be-dangerous)
