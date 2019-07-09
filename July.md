@@ -1,7 +1,7 @@
 # [[August]]
 * [Microsoft Face API](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api/)
 * [js code to svg](https://github.com/Bogdan-Lyashenko/js-code-to-svg-flowchart)
-* [[Learn enough JS to be dangerous]]
+* [Learn enough JS to be dangerous](https://github.com/maciejjankowski/learn-to-code/wiki/Learn-enough-JS-to-be-dangerous)
 * [zip bomb](https://www.bamsoftware.com/hacks/zipbomb/)
 * [dlaczego programiści popełniają błędy](http://cichyfragles.pl/2019/06/27/dlaczego-programisci-robia-tyle-bledow/)
 * [D3 book](https://wattenberger.netlify.com/)
