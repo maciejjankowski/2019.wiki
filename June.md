@@ -8,6 +8,7 @@
 # [[July]]
 
 ###[[Unity]]
+* [dark triad](https://www.abc.net.au/news/science/2019-05-16/psychopaths-narcissm-the-dark-triad-fascinate-us-the-light-triad/11093104?pfmredir=ms)
 * [D3 book](https://wattenberger.netlify.com/)
 * [startup funding](https://www.chagency.co.uk/getstartupfunding/page/2/) [[Startups]]
 * [clojure cheatsheet](https://clojure.org/api/cheatsheet)
