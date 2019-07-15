@@ -1,4 +1,5 @@
 # [[August]]
+* [[raspberry pi screen configuration]]
 * [electro pickups](https://www.cycfi.com/projects/nu-series-v2/)
 * [dotpay integration](https://www.dotpay.pl/developer/doc/api_seller/pl/#uwierzytelnianie-i-autoryzacja)
 * [antigravity tree water transport](https://phys.org/news/2019-07-antigravity-trees.html)
