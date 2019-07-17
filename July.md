@@ -1,4 +1,5 @@
 # [[August]]
+* [learn haskell curriculum](https://www.seas.upenn.edu/~cis194/fall16/)
 * [[raspberry pi screen configuration]]
 * [electro pickups](https://www.cycfi.com/projects/nu-series-v2/)
 * [dotpay integration](https://www.dotpay.pl/developer/doc/api_seller/pl/#uwierzytelnianie-i-autoryzacja)
