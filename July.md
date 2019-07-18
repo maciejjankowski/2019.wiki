@@ -1,4 +1,8 @@
 # [[August]]
+* [hackathon findings](https://philipkiely.com/essays/hackathon.html)
+* [tim ferriss on dropping fan-sponsored blog](https://tim.blog/2019/07/11/why-im-stopping-the-fan-supported-podcast-experiment/)
+* [alda music programming language](https://blog.djy.io/out-of-the-blue/)
+* [why procrastinators procrastinate](https://waitbutwhy.com/2013/10/why-procrastinators-procrastinate.html)
 * [learn haskell curriculum](https://www.seas.upenn.edu/~cis194/fall16/)
 * [[raspberry pi screen configuration]]
 * [electro pickups](https://www.cycfi.com/projects/nu-series-v2/)
