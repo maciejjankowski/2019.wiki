@@ -1,4 +1,6 @@
 # [[August]]
+* [quantative product market fit](https://www.instapaper.com/read/1214411415)
+* [what every cs major should know](http://matt.might.net/articles/what-cs-majors-should-know/)
 * [hackathon findings](https://philipkiely.com/essays/hackathon.html)
 * [tim ferriss on dropping fan-sponsored blog](https://tim.blog/2019/07/11/why-im-stopping-the-fan-supported-podcast-experiment/)
 * [alda music programming language](https://blog.djy.io/out-of-the-blue/)
