@@ -1,4 +1,5 @@
 # [[August]]
+* [[drzemalnik]]
 * [quantative product market fit](https://www.instapaper.com/read/1214411415)
 * [what every cs major should know](http://matt.might.net/articles/what-cs-majors-should-know/)
 * [hackathon findings](https://philipkiely.com/essays/hackathon.html)
