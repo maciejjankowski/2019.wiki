@@ -1,4 +1,15 @@
 # [[August]]
+* [relay for react data driven components](https://relay.dev/)
+* [standford NLP](https://stanfordnlp.github.io/stanfordnlp/)
+* [teaching tech together](http://teachtogether.tech/)
+* [zero to startup in ten weeks](https://davnicwil.com/zero-to-startup-in-ten-weeks/)
+* [gatsby intro](https://egghead.io/lessons/gatsby-quick-start-with-gatsby-create-develop-and-build-gatsby-sites-from-the-command-line)
+* [teaching algorithms](https://lisp-univ-etc.blogspot.com/2019/07/programming-algorithms-book.html)
+* [wifi qrcode](https://qifi.org/)
+* [ananas analytics tool](https://ananasanalytics.com/)
+* [browsecloud AI](https://github.com/microsoft/browsecloud)
+* [What people skills do you wish you learned earlier in your career?](https://news.ycombinator.com/item?id=20503813)
+* [quality of fabrics](https://anuschkarees.com/blog/2014/05/01/how-to-assess-the-quality-of-garments-a-beginners-guide-part-i/)
 * [[drzemalnik]]
 * [quantative product market fit](https://www.instapaper.com/read/1214411415)
 * [what every cs major should know](http://matt.might.net/articles/what-cs-majors-should-know/)
