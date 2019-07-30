@@ -1,4 +1,6 @@
 # [[August]]
+* [How to learn to code for free at Stanford and make six figures in under 1 year](https://medium.com/the-mission/how-to-learn-to-code-for-free-at-stanford-and-make-six-figures-in-under-1-year-4bf95baf793b)
+* [learn a little jq awk sed](https://letterstoanewdeveloper.com/2019/07/29/learn-a-little-jq-awk-and-sed/)
 * [relay for react data driven components](https://relay.dev/)
 * [standford NLP](https://stanfordnlp.github.io/stanfordnlp/)
 * [teaching tech together](http://teachtogether.tech/)
