@@ -1,3 +1,4 @@
+* [ ] [bookmarklet to create links in markdown](https://jsbin.com/cononib/1/edit?html,js,output)
 * [ ] https://www.instructables.com/id/Face-and-Eye-Detection-With-Raspberry-Pi-Zero-and-/
 * [ ] https://www.pyimagesearch.com/2018/09/26/install-opencv-4-on-your-raspberry-pi/
 * [ ] [[How to build drip email marketing tool]]
