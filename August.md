@@ -1,0 +1,21 @@
+## [[September]]
+### [[July]]
+
+* [Detoxify.app](https://www.detoxify.app/)
+* [Why Knowledge Sharing is Key to Your Software Development Project—How It Works at Monterail](https://www.monterail.com/blog/knowledge-sharing-software-development-company?utm_campaign=blogpost&utm_source=reddit&utm_medium=social)
+* [7 Reasons Why JavaScript Async/Await Is Better Than Plain Promises (Tutorial)](https://dev.to/gafi/7-reasons-to-always-use-async-await-over-plain-promises-tutorial-4ej9)
+* [Three pitfalls to avoid in machine learning](https://www.nature.com/articles/d41586-019-02307-y?sf216635867=1)
+
+* [The Difference Between Amateurs and Professionals](https://fs.blog/2017/08/amateurs-professionals/)
+* [Composing better emails](https://iridakos.com/how-to/2019/06/26/composing-better-emails.html)
+* [javascript modules gotchas](https://medium.com/@mattlag/es6-modules-getting-started-gotchas-2ad154f38e2e)
+* [machine learning practitioner](https://blog.gregbrockman.com/how-i-became-a-machine-learning-practitioner)
+* [remote work](https://getlighthouse.com/blog/didnt-plan-hiring-remote-employees/)
+* [remote work rules](https://twitter.com/andreasklinger/status/1145541215154106369)
+* [remote book](...)
+* [[Flask API]]
+* [What are the “best” codebases that you've encountered?](https://news.ycombinator.com/item?id=20556336)
+* [Some things that might help you make better software](https://www.drmaciver.com/2016/10/some-things-that-might-help-you-write-better-software/)
+* [The Data Engineering Cookbook](https://github.com/andkret/Cookbook)
+* [How to learn to code for free at Stanford and make six figures in under 1 year](https://medium.com/the-mission/how-to-learn-to-code-for-free-at-stanford-and-make-six-figures-in-under-1-year-4bf95baf793b)
+* [learn a little jq awk sed](https://letterstoanewdeveloper.com/2019/07/29/learn-a-little-jq-awk-and-sed/)

@@ -1,15 +1,4 @@
 # [[August]]
-* [javascript modules gotchas](https://medium.com/@mattlag/es6-modules-getting-started-gotchas-2ad154f38e2e)
-* [machine learning practitioner](https://blog.gregbrockman.com/how-i-became-a-machine-learning-practitioner)
-* [remote work](https://getlighthouse.com/blog/didnt-plan-hiring-remote-employees/)
-* [remote work rules](https://twitter.com/andreasklinger/status/1145541215154106369)
-* [remote book](...)
-* [[Flask API]]
-* [What are the “best” codebases that you've encountered?](https://news.ycombinator.com/item?id=20556336)
-* [Some things that might help you make better software](https://www.drmaciver.com/2016/10/some-things-that-might-help-you-write-better-software/)
-* [The Data Engineering Cookbook](https://github.com/andkret/Cookbook)
-* [How to learn to code for free at Stanford and make six figures in under 1 year](https://medium.com/the-mission/how-to-learn-to-code-for-free-at-stanford-and-make-six-figures-in-under-1-year-4bf95baf793b)
-* [learn a little jq awk sed](https://letterstoanewdeveloper.com/2019/07/29/learn-a-little-jq-awk-and-sed/)
 * [relay for react data driven components](https://relay.dev/)
 * [standford NLP](https://stanfordnlp.github.io/stanfordnlp/)
 * [teaching tech together](http://teachtogether.tech/)
