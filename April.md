@@ -1,5 +1,3 @@
-* [An ancient Egypt-to-Black Sea route? Adventurers to test theory](https://phys.org/news/2019-07-ancient-egypt-to-black-sea-route-adventurers.html)
-
 ## [[May]]
 
 # Highlights
