@@ -1,4 +1,4 @@
-* [ ] [bookmarklet to create links in markdown](https://jsbin.com/cononib/1/edit?html,js,output) -> [slides for bookmarklet](https://slides.com/maciejjankowski/bookmarklets)
+* [x] [bookmarklet to create links in markdown](https://jsbin.com/cononib/1/edit?html,js,output) -> [slides for bookmarklet](https://slides.com/maciejjankowski/bookmarklets)
 * [ ] [[How to build drip email marketing tool]]
 * [ ] [[videoblogging HOWTO]]
 * [ ] [[python bits]] [learn to code course](https://github.com/maciejjankowski/learn-to-code/wiki/What's-next)
