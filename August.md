@@ -1,6 +1,6 @@
 ## [[September]]
 ### [[July]]
-### [[Blog Ideas]]
+### [[Blog Videos]]
 
 * [Detoxify.app](https://www.detoxify.app/)
 * [Why Knowledge Sharing is Key to Your Software Development Project—How It Works at Monterail](https://www.monterail.com/blog/knowledge-sharing-software-development-company?utm_campaign=blogpost&utm_source=reddit&utm_medium=social)
