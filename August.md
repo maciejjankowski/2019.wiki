@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [classroomies watching lectures together](https://www.classroomies.com/?learn)
 * [serverless components](https://github.com/serverless/components)
 * [programmer have a retirement plan](https://improvingsoftware.com/2009/05/19/programmers-before-you-turn-40-get-a-plan-b/)
 * [standard ebooks](https://standardebooks.org/)
