@@ -1,6 +1,8 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+
+* [programmer have a retirement plan](https://improvingsoftware.com/2009/05/19/programmers-before-you-turn-40-get-a-plan-b/)
 * [standard ebooks](https://standardebooks.org/)
 * [Detoxify.app](https://www.detoxify.app/)
 * [Why Knowledge Sharing is Key to Your Software Development Project—How It Works at Monterail](https://www.monterail.com/blog/knowledge-sharing-software-development-company?utm_campaign=blogpost&utm_source=reddit&utm_medium=social)
