@@ -1,7 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
-
+* [standard ebooks](https://standardebooks.org/)
 * [Detoxify.app](https://www.detoxify.app/)
 * [Why Knowledge Sharing is Key to Your Software Development Project—How It Works at Monterail](https://www.monterail.com/blog/knowledge-sharing-software-development-company?utm_campaign=blogpost&utm_source=reddit&utm_medium=social)
 * [7 Reasons Why JavaScript Async/Await Is Better Than Plain Promises (Tutorial)](https://dev.to/gafi/7-reasons-to-always-use-async-await-over-plain-promises-tutorial-4ej9)
