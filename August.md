@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [mpe linnstrument and a4](https://www.elektronauts.com/t/anyone-using-mpe-seaboard-controller-with-their-a4/81774/6)
 * [classroomies watching lectures together](https://www.classroomies.com/?learn)
 * [serverless components](https://github.com/serverless/components)
 * [programmer have a retirement plan](https://improvingsoftware.com/2009/05/19/programmers-before-you-turn-40-get-a-plan-b/)
