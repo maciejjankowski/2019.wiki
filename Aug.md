@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [How to conduct research and successfully launch a product](https://ottofeller.com/blog/how-to-conduct-research-and-successfully-launch-a-product)
 * [Welcome to Hy’s documentation!](http://docs.hylang.org/en/stable/index.html)
 * **[mental models box](https://www.mentalmodelsbox.com/)**
 * [mpe linnstrument and a4](https://www.elektronauts.com/t/anyone-using-mpe-seaboard-controller-with-their-a4/81774/6)
