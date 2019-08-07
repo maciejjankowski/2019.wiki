@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [Welcome to Hy’s documentation!](http://docs.hylang.org/en/stable/index.html)
 * **[mental models box](https://www.mentalmodelsbox.com/)**
 * [mpe linnstrument and a4](https://www.elektronauts.com/t/anyone-using-mpe-seaboard-controller-with-their-a4/81774/6)
 * [classroomies watching lectures together](https://www.classroomies.com/?learn)
