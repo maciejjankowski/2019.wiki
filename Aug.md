@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [EasyOCR for paperless office](https://medium.com/@Extrawurst/easy-ocr-for-paperless-office-8c0a3c4962f4)
 * [Documentation - your secret weapon](https://www.anup.io/2019/08/05/documentation-your-secret-weapon/)
 * [How to conduct research and successfully launch a product](https://ottofeller.com/blog/how-to-conduct-research-and-successfully-launch-a-product)
 * [Welcome to Hy’s documentation!](http://docs.hylang.org/en/stable/index.html)
