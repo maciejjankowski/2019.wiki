@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [Documentation - your secret weapon](https://www.anup.io/2019/08/05/documentation-your-secret-weapon/)
 * [How to conduct research and successfully launch a product](https://ottofeller.com/blog/how-to-conduct-research-and-successfully-launch-a-product)
 * [Welcome to Hy’s documentation!](http://docs.hylang.org/en/stable/index.html)
 * **[mental models box](https://www.mentalmodelsbox.com/)**
