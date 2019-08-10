@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [metaprogramming](https://fgiesen.wordpress.com/2012/04/08/metaprogramming-for-madmen/)
 * [the jsomers.net blog.](http://jsomers.net/blog/speed-matters)
 * [All the best engineering advice I stole from non-technical people](https://medium.com/@bellmar/all-the-best-engineering-advice-i-stole-from-non-technical-people-eb7f90ca2f5f)
 * [EasyOCR for paperless office](https://medium.com/@Extrawurst/easy-ocr-for-paperless-office-8c0a3c4962f4)
