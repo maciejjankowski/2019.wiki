@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [Why speaking to yourself in the third person makes you wiser](https://aeon.co/ideas/why-speaking-to-yourself-in-the-third-person-makes-you-wiser)
 * [Julia Evans](https://jvns.ca/blog/brag-documents/)
 * [Shepard tone - infinite rising musical tone](https://en.wikipedia.org/wiki/Shepard_tone)
 * [remote work tools collection](https://nohq.co/tools/)
