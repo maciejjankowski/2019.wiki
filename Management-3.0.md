@@ -5,3 +5,4 @@ Getting Management 3.0 without the workshop:
 * read [books](https://management30.com/books/)
 * [attend online classes](https://management30.com/workshops/e-learning/)
 * [practices/games](https://management30.com/practice/)
+* [kudo cards](https://management30.com/practice/kudo-cards/#download)
