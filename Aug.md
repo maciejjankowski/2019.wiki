@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [See what makes Feathers so special](https://feathersjs.com/)
 * [LoopBack 4: Build Amazing APIs](https://loopback.io/)
 * [fastify framework](https://github.com/fastify/fastify)
 * [42 Hours of Buckminster Fuller might be just the vision we need right now](https://cdm.link/2019/08/42-hours-of-buckminster-fuller/)
