@@ -5,7 +5,7 @@
 * [Lunchbot](https://github.com/maciejjankowski/2019/projects/5)
 * [Vlog](https://github.com/maciejjankowski/2019/projects/10)
 * [Lunchbot](https://github.com/maciejjankowski/2019/projects/5)
-# [[Blog ideas]]
+# [[Blog videos]]
 # [[July]]
 
 ### [[Unity]]
