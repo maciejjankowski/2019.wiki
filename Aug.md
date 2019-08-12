@@ -1,6 +1,8 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+[[Management 3.0]]
+
 * [A 'Brief' History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/ai/a-brief-history-of-neural-nets-and-deep-learning/)
 * [The Angel VC: How to build $100m business](http://christophjanz.blogspot.com/2014/10/five-ways-to-build-100-million-business.html)
 * [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system)
