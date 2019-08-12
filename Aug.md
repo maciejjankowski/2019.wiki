@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [nest js framework](https://nestjs.com/)
 * [See what makes Feathers so special](https://feathersjs.com/)
 * [LoopBack 4: Build Amazing APIs](https://loopback.io/)
 * [fastify framework](https://github.com/fastify/fastify)
