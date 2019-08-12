@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [remote work tools collection](https://nohq.co/tools/)
 * [What is Sails? framework](https://sailsjs.com/whats-that)
 * [nest js framework](https://nestjs.com/)
 * [See what makes Feathers so special](https://feathersjs.com/)
