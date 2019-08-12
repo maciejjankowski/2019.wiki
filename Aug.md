@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [Julia Evans](https://jvns.ca/blog/brag-documents/)
 * [Shepard tone - infinite rising musical tone](https://en.wikipedia.org/wiki/Shepard_tone)
 * [remote work tools collection](https://nohq.co/tools/)
 * [What is Sails? framework](https://sailsjs.com/whats-that)
