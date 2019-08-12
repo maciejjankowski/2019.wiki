@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [What is Sails? framework](https://sailsjs.com/whats-that)
 * [nest js framework](https://nestjs.com/)
 * [See what makes Feathers so special](https://feathersjs.com/)
 * [LoopBack 4: Build Amazing APIs](https://loopback.io/)
