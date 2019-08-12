@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [Shepard tone - infinite rising musical tone](https://en.wikipedia.org/wiki/Shepard_tone)
 * [remote work tools collection](https://nohq.co/tools/)
 * [What is Sails? framework](https://sailsjs.com/whats-that)
 * [nest js framework](https://nestjs.com/)
