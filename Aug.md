@@ -1,6 +1,7 @@
 ## [[September]]
 ### [[July]]
 ### [[Blog Videos]]
+* [fastify framework](https://github.com/fastify/fastify)
 * [42 Hours of Buckminster Fuller might be just the vision we need right now](https://cdm.link/2019/08/42-hours-of-buckminster-fuller/)
 * [SaaS hackathon starter kit](https://github.com/async-labs/SaaS)
 * [metaprogramming](https://fgiesen.wordpress.com/2012/04/08/metaprogramming-for-madmen/)
