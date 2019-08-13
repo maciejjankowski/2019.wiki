@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Learn to code with a busy schedule](https://medium.com/@nevillealee/learn-to-code-with-a-busy-schedule-6af6b3e2df35)
 * [The HP Way: How Bill Hewlett and I Built Our Company](https://gizmodo.com/the-hp-way-how-bill-hewlett-and-i-built-our-company-5634378)
 * [The hypersane are among us, if only we are prepared to look](https://aeon.co/ideas/the-hypersane-are-among-us-if-only-we-are-prepared-to-look)
 * [A 'Brief' History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/ai/a-brief-history-of-neural-nets-and-deep-learning/)
