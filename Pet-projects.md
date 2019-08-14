@@ -1,3 +1,4 @@
+# [pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 * [Program do wyszukiwania produktów w maketplacach ](https://oferia.pl/zlecenie/item2012510-program-do-wyszukiwania-produktow-w-maketplacach)
 * [Zlecenie wykonania frontendu, Angular 8, typescript oraz PrimeNg 8 ](https://oferia.pl/zlecenie/item2012046-zlecenie-wykonania-frontendu-angular-8-typescript-oraz-primeng-8)
 * [Poszukujemy firmy do stałej współpracy+pierwsze zlecenie do realizacji ](https://oferia.pl/zlecenie/item2011470-poszukujemy-firmy-do-stalej-wspolpracypierwsze-zlecenie-do-realizacji)
