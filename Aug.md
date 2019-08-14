@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [22 Algebra Special message from Ralph Leighton, with audio from the lecture.](http://www.feynmanlectures.caltech.edu/I_22.html)
 * [Upgrade your cargo cult for the win](https://meaningness.com/metablog/upgrade-your-cargo-cult)
 * [How to Provide Great Feedback When You’re Not In Charge](https://fs.blog/2016/02/provide-feedback/)
 * [Say Cheese: Ransomware-ing a DSLR Camera](https://research.checkpoint.com/say-cheese-ransomware-ing-a-dslr-camera/)
