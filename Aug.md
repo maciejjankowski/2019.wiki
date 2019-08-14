@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [How to Provide Great Feedback When You’re Not In Charge](https://fs.blog/2016/02/provide-feedback/)
 * [Say Cheese: Ransomware-ing a DSLR Camera](https://research.checkpoint.com/say-cheese-ransomware-ing-a-dslr-camera/)
 * [Learn to code with a busy schedule](https://medium.com/@nevillealee/learn-to-code-with-a-busy-schedule-6af6b3e2df35)
 * [The HP Way: How Bill Hewlett and I Built Our Company](https://gizmodo.com/the-hp-way-how-bill-hewlett-and-i-built-our-company-5634378)
