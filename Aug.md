@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Vernor Vinge singularity](http://longnow.org/seminars/02007/feb/15/what-if-the-singularity-does-not-happen/)
 * [Django Tips #6: Custom User Model](https://wsvincent.com/django-tips-custom-user-model/)
 * [22 Algebra Special message from Ralph Leighton, with audio from the lecture.](http://www.feynmanlectures.caltech.edu/I_22.html)
 * [Upgrade your cargo cult for the win](https://meaningness.com/metablog/upgrade-your-cargo-cult)
