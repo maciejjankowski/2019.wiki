@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [PORTALE ZE ZLECENIAMI DLA FREELANCERÓW – LISTA Z 2018 ROKU](https://tosieoplaca.pl/portale-ze-zleceniami-dla-freelancerow-lista-2018-roku/)
 * [svelte intro](https://daveceddia.com/svelte-intro/)
 * [13 Things Mentally Strong Parents Don't Do](https://www.forbes.com/sites/amymorin/2017/09/18/13-things-mentally-strong-parents-dont-do/#7974aac54273)
 * [Psytrance Guide](http://psytranceguide.com/)
