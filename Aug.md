@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [svelte intro](https://daveceddia.com/svelte-intro/)
 * [13 Things Mentally Strong Parents Don't Do](https://www.forbes.com/sites/amymorin/2017/09/18/13-things-mentally-strong-parents-dont-do/#7974aac54273)
 * [Psytrance Guide](http://psytranceguide.com/)
 * [Cool, but obscure X11 tools](https://cyber.dabamos.de/unix/x11/)
