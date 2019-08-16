@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Cool, but obscure X11 tools](https://cyber.dabamos.de/unix/x11/)
 * [clojure web framework Luminus](http://www.luminusweb.net/docs)
 * [how to chain multiple await functions in javascript](https://nikodunk.com/how-to-chain-functions-with-await-async/)
 * [THIS POLISH COMPANY SHOWS HOW TO DESTROY COMMAND-AND-CONTROL](https://corporate-rebels.com/u2i/)
