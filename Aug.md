@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Django Tips #6: Custom User Model](https://wsvincent.com/django-tips-custom-user-model/)
 * [22 Algebra Special message from Ralph Leighton, with audio from the lecture.](http://www.feynmanlectures.caltech.edu/I_22.html)
 * [Upgrade your cargo cult for the win](https://meaningness.com/metablog/upgrade-your-cargo-cult)
 * [How to Provide Great Feedback When You’re Not In Charge](https://fs.blog/2016/02/provide-feedback/)
