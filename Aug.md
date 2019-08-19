@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Pelican Development Blog](https://blog.getpelican.com/)
 * [awesome-static-generators](https://github.com/myles/awesome-static-generators)
 * [StaticGen](https://www.staticgen.com/)
 * [Static Site Generators](https://www.fullstackpython.com/static-site-generator.html)
