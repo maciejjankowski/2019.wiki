@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* http://principlesofchaos.org/
 * https://www.nytimes.com/2019/08/16/style/modern-love-man-who-is-nice-to-animals.html
 * https://beautifulracket.com/appendix/thoughts-on-racket2.html
 * https://github.com/timqian/chart.xkcd
