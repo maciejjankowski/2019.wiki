@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Building Themes](https://www.gatsbyjs.org/docs/themes/building-themes/)
 * [247 Gatsby Starters (filtered)](https://www.gatsbyjs.org/starters/?v=2)
 * [Pelican Development Blog](https://blog.getpelican.com/)
 * [awesome-static-generators](https://github.com/myles/awesome-static-generators)
