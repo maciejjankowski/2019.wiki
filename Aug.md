@@ -4,6 +4,12 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://www.nytimes.com/2019/08/16/style/modern-love-man-who-is-nice-to-animals.html
+* 
+* 
+* https://github.com/matthiasn/talk-transcripts/blob/master/Hickey_Rich/ProblemSolving.md
+* https://www.solipsys.co.uk/new/HowTheFarragoWorks.html?sh18hn
+* https://smalldata.tech/blog/2019/08/16/getting-started-with-lisp-in-2019
 * [PORTALE ZE ZLECENIAMI DLA FREELANCERÓW – LISTA Z 2018 ROKU](https://tosieoplaca.pl/portale-ze-zleceniami-dla-freelancerow-lista-2018-roku/)
 * [svelte intro](https://daveceddia.com/svelte-intro/)
 * [13 Things Mentally Strong Parents Don't Do](https://www.forbes.com/sites/amymorin/2017/09/18/13-things-mentally-strong-parents-dont-do/#7974aac54273)
