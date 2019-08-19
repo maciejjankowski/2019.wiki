@@ -4,6 +4,22 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://www.bbc.com/news/health-48558309
+* https://electronics.stackexchange.com/questions/336314/choosing-a-transistor-for-a-low-power-application
+*https://granularsynthesis.com/software.php
+* https://hbr.org/2016/05/change-your-career-without-having-to-start-all-over-again?utm_medium=social&utm_campaign=hbr&utm_source=linkedin
+* https://publicdomainreview.org/2019/05/16/music-of-the-squares-david-ramsay-hay-and-the-reinvention-of-pythagorean-aesthetics/
+* https://freelancemag.blogspot.com/2019/05/fiverr-is-lot-more-graceful-and-happier.html?m=1
+* https://www.theguardian.com/lifeandstyle/2018/dec/26/relax-life-changing-how-to-find-comfort-zone
+* https://www.elektronauts.com/t/cool-hardware-audio-processing-units/62190/124
+* https://www.gearslutz.com/board/so-many-guitars-so-little-time/1219520-cooper-fx-outward-red-panda-tensor.html
+* https://www.linkedin.com/pulse/how-i-am-earning-500-followers-weekly-instagram-using-fernandes/
+* http://www.pcbheaven.com/circuitpages/Resistance_Touch_Button/
+* https://medium.com/callumhowkins/the-complete-teenage-engineering-po33-k-o-guide-89d5e2fd6a2a
+* zapierdala.cz
+* https://freelancemag.blogspot.com/2019/05/fiverr-is-lot-more-graceful-and-happier.html?m=1
+* https://m.youtube.com/watch?v=CsQ2VWEfduM
+* http://www.calnewport.com/blog/2011/12/23/flow-is-the-opiate-of-the-medicore-advice-on-getting-better-from-an-accomplished-piano-player/
 * http://principlesofchaos.org/
 * https://www.nytimes.com/2019/08/16/style/modern-love-man-who-is-nice-to-animals.html
 * https://beautifulracket.com/appendix/thoughts-on-racket2.html
