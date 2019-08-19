@@ -5,8 +5,12 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 * https://www.nytimes.com/2019/08/16/style/modern-love-man-who-is-nice-to-animals.html
-* 
-* 
+* https://beautifulracket.com/appendix/thoughts-on-racket2.html
+* https://github.com/timqian/chart.xkcd
+* https://www.csc.gov.sg/articles/how-to-build-good-software
+* https://pascalprecht.github.io/posts/meditating-every-day
+* https://makezine.com/2019/08/16/hacking-the-sonos-ikea-symfonisk-into-a-high-quality-speaker-amp/
+* https://github.com/jstrieb/urlpages
 * https://github.com/matthiasn/talk-transcripts/blob/master/Hickey_Rich/ProblemSolving.md
 * https://www.solipsys.co.uk/new/HowTheFarragoWorks.html?sh18hn
 * https://smalldata.tech/blog/2019/08/16/getting-started-with-lisp-in-2019
