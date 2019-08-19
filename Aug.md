@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Static Site Generators](https://www.fullstackpython.com/static-site-generator.html)
 * [The Science of Well-Being](https://www.coursera.org/learn/the-science-of-well-being)
 * https://www.bbc.com/news/health-48558309
 * https://electronics.stackexchange.com/questions/336314/choosing-a-transistor-for-a-low-power-application
