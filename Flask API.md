@@ -3,3 +3,6 @@
 * [flask login](https://flask-login.readthedocs.io/en/latest/)
 * Something else for roles, etc.
 * database migrations
+
+* [Flask oauth](https://github.com/GrexIt/flask-login-oauth2)
+* [flask google oauth](https://medium.com/@bittu/add-google-oauth2-login-in-your-flask-web-app-9f455695341e)
