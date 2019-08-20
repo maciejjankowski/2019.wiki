@@ -1,2 +1,2 @@
-https://javascript.info/debugging-chrome
-https://slides.com/maciejjankowski/debugging-web-apps/edit
+* https://javascript.info/debugging-chrome
+* https://slides.com/maciejjankowski/debugging-web-apps/edit
