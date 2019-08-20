@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [hand tracking AI](https://github.com/google/mediapipe/blob/master/mediapipe/docs/hand_tracking_mobile_gpu.md)
 * [Gatsby E-Commerce Tutorial](https://www.gatsbyjs.org/tutorial/ecommerce-tutorial/)
 * [Alexey Guzey - every productivity tip distilled](https://guzey.com/productivity/)
 * [lofi hip hop radio - beats to relax/study to](https://www.youtube.com/watch?v=hHW1oY26kxQ)
