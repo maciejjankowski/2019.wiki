@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://codejamming.org/2019/how-to-return-to-flow
 * [0wczar/airframe-react](https://github.com/0wczar/airframe-react)
 * [crawlab - crawlers admin panel](https://github.com/tikazyq/crawlab)
 * [hand tracking AI](https://github.com/google/mediapipe/blob/master/mediapipe/docs/hand_tracking_mobile_gpu.md)
