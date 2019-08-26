@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://wanago.io/2019/08/26/data-driven-documents-d3-js-basics/
 * http://www.notam02.no/web/informasjon/?lang=en
 * https://codejamming.org/2019/how-to-return-to-flow
 * [0wczar/airframe-react](https://github.com/0wczar/airframe-react)
