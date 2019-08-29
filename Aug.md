@@ -4,6 +4,8 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://github.com/node-dmx/dmx
+* https://www.element14.com/community/groups/open-source-hardware/blog/2017/08/24/dmx-explained-dmx512-and-rs-485-protocol-detail-for-lighting-applications
 * [cool python features](https://sahandsaba.com/thirty-python-language-features-and-tricks-you-may-not-know.html)
 * [setup zsh](https://www.howtoforge.com/tutorial/how-to-setup-zsh-and-oh-my-zsh-on-linux/)
 * https://wanago.io/2019/08/26/data-driven-documents-d3-js-basics/
