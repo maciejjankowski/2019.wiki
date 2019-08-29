@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [cool python features](https://sahandsaba.com/thirty-python-language-features-and-tricks-you-may-not-know.html)
 * [setup zsh](https://www.howtoforge.com/tutorial/how-to-setup-zsh-and-oh-my-zsh-on-linux/)
 * https://wanago.io/2019/08/26/data-driven-documents-d3-js-basics/
 * http://www.notam02.no/web/informasjon/?lang=en
