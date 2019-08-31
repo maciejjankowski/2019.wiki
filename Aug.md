@@ -4,6 +4,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://www.newyorker.com/magazine/2013/06/24/last-call-3
 * https://github.com/node-dmx/dmx
 * https://www.element14.com/community/groups/open-source-hardware/blog/2017/08/24/dmx-explained-dmx512-and-rs-485-protocol-detail-for-lighting-applications
 * [cool python features](https://sahandsaba.com/thirty-python-language-features-and-tricks-you-may-not-know.html)
