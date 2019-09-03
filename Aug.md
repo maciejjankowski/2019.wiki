@@ -1,5 +1,5 @@
 ## [[Home]]
-## [[September]]
+## [[Sep]]
 ### [[July]]
 ### [[Blog Videos]]
 ### [[Management 3.0]]
