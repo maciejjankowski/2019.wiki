@@ -3,6 +3,8 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [The Junior Data Scientist's First Month
+(Class of October, 2019)](https://data36.com/the-junior-data-scientists-first-month-online-course/)
 * https://dev.to/gajus/my-favorite-css-hack-32g3
 * https://catonmat.net/cookbooks/curl
 * [wp static plugin](https://pl.wordpress.org/plugins/static-html-output-plugin/)
