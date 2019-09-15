@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://getkerf.wordpress.com/2016/03/30/the-best-algorithm-no-one-knows-about/
 * [An A-Z of useful Python tricks](https://www.freecodecamp.org/news/an-a-z-of-useful-python-tricks-b467524ee747/)
 * [The Junior Data Scientist's First Month
 (Class of October, 2019)](https://data36.com/the-junior-data-scientists-first-month-online-course/)
