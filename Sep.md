@@ -3,6 +3,11 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Techniques: Synth Secrets](https://www.soundonsound.com/techniques/synthesis/synth-secrets)
+* [Introducing TensorFlow.js: Machine Learning in JavaScript (medium.com)](https://news.ycombinator.com/item?id=16718285)
+* [Learn RxJS operators and Reactive Programming principles](https://reactive.how/)
+* [You can build a neural network in JavaScript even if you don’t really understand neural networks](https://itnext.io/you-can-build-a-neural-network-in-javascript-even-if-you-dont-really-understand-neural-networks-e63e12713a3)
+
 * [Creative Doing Beats Creative Thinking](https://lateralaction.com/articles/creative-doing-vs-creative-thinking/)
 * [The Art of Non-Conformity: an Interview with Chris Guillebeau](https://lateralaction.com/articles/chris-guillebeau/)
 * [Designing very large (JavaScript) applications](https://medium.com/@cramforce/designing-very-large-javascript-applications-6e013a3291a3)
