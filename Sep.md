@@ -3,6 +3,9 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://www.szymonkaliski.com/log/2018-01-28-diy-monome/
+
+* [The boring technology behind a one-person Internet company](https://broadcast.listennotes.com/the-boring-technology-behind-listen-notes-56697c2e347b)
 * [Nextdoor/ndscheduler - cron like in python](https://github.com/Nextdoor/ndscheduler)
 * [Nextdoor/ndkale python task worker](https://github.com/Nextdoor/ndkale)
 * [Techniques: Synth Secrets](https://www.soundonsound.com/techniques/synthesis/synth-secrets)
