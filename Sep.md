@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [The Art of Non-Conformity: an Interview with Chris Guillebeau](https://lateralaction.com/articles/chris-guillebeau/)
 * [Designing very large (JavaScript) applications](https://medium.com/@cramforce/designing-very-large-javascript-applications-6e013a3291a3)
 * [ptitSeb/box86](https://github.com/ptitSeb/box86)
 * [alexjc/shadertoy-render](https://github.com/alexjc/shadertoy-render/blob/master/shadertoy-render.py)
