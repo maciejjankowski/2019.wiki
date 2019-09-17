@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Nextdoor/ndkale python task worker](https://github.com/Nextdoor/ndkale)
 * [Techniques: Synth Secrets](https://www.soundonsound.com/techniques/synthesis/synth-secrets)
 * [Introducing TensorFlow.js: Machine Learning in JavaScript (medium.com)](https://news.ycombinator.com/item?id=16718285)
 * [Learn RxJS operators and Reactive Programming principles](https://reactive.how/)
