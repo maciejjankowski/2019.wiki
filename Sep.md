@@ -4,7 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 * https://www.szymonkaliski.com/log/2018-01-28-diy-monome/
-
+* [szymonkaliski/diy-monome](https://github.com/szymonkaliski/diy-monome)
 * [The boring technology behind a one-person Internet company](https://broadcast.listennotes.com/the-boring-technology-behind-listen-notes-56697c2e347b)
 * [Nextdoor/ndscheduler - cron like in python](https://github.com/Nextdoor/ndscheduler)
 * [Nextdoor/ndkale python task worker](https://github.com/Nextdoor/ndkale)
