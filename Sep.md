@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Functor, applicative, and monad](https://typeslogicscats.gitlab.io/posts/functor-applicative-monad.html)
 * [capture the flag hacking challenges](https://ctf.pwmarcz.pl/)
 * https://www.szymonkaliski.com/log/2018-01-28-diy-monome/
 * [szymonkaliski/diy-monome](https://github.com/szymonkaliski/diy-monome)
