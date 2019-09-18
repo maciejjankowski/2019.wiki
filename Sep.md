@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Software Architecture is Overrated, Clear and Simple Design is Underrated](https://blog.pragmaticengineer.com/software-architecture-is-overrated/)
 * [Functor, applicative, and monad](https://typeslogicscats.gitlab.io/posts/functor-applicative-monad.html)
 * [capture the flag hacking challenges](https://ctf.pwmarcz.pl/)
 * https://www.szymonkaliski.com/log/2018-01-28-diy-monome/
