@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [hugozap/react-rotary-knob](https://github.com/hugozap/react-rotary-knob)
 * [dmitrymorozoff/react-circle-slider](https://github.com/dmitrymorozoff/react-circle-slider)
 * [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible)
 * [How to Track Objects in AR with ARKit 3](https://vrgamedevelopment.pro/how-to-track-objects-in-ar-with-arkit-3/)
