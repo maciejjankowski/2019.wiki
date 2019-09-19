@@ -3,6 +3,9 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* https://timdeschryver.dev/posts/guarding-your-angular-modules
+* https://www.softwarearchitekt.at/aktuelles/tactical-domain-driven-design-with-monorepos/
+* https://dev.to/ben/if-you-were-tasked-to-conduct-a-security-audit-on-a-server-database-backed-web-app-where-would-you-start-573o
 * [Software Architecture is Overrated, Clear and Simple Design is Underrated](https://blog.pragmaticengineer.com/software-architecture-is-overrated/)
 * [Functor, applicative, and monad](https://typeslogicscats.gitlab.io/posts/functor-applicative-monad.html)
 * [capture the flag hacking challenges](https://ctf.pwmarcz.pl/)
