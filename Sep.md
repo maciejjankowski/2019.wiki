@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible)
 * [How to Track Objects in AR with ARKit 3](https://vrgamedevelopment.pro/how-to-track-objects-in-ar-with-arkit-3/)
 * [weekend project turned into istore best app](https://tannerchristensen.com/blog/2018/12/30/oh-shit-my-weekend-project-turned-into-an-app-store-best-new-app)
 * https://timdeschryver.dev/posts/guarding-your-angular-modules
