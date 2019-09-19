@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [weekend project turned into istore best app](https://tannerchristensen.com/blog/2018/12/30/oh-shit-my-weekend-project-turned-into-an-app-store-best-new-app)
 * https://timdeschryver.dev/posts/guarding-your-angular-modules
 * https://www.softwarearchitekt.at/aktuelles/tactical-domain-driven-design-with-monorepos/
 * https://dev.to/ben/if-you-were-tasked-to-conduct-a-security-audit-on-a-server-database-backed-web-app-where-would-you-start-573o
