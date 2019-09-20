@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [javascript_initialisation_on_a_budget](https://phabricator.wikimedia.org/phame/live/7/post/175/wikipedia_s_javascript_initialisation_on_a_budget/)
 * [Companies of one, what is your tech stack?](https://news.ycombinator.com/item?id=21024041)
 * [morgenthum.dev](https://morgenthum.dev/articles/why-prefer-fp)
 * https://lectures.quantecon.org/_downloads/pdf/py/Quantitative%20Economics%20with%20Python.pdf
