@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [how-to-teach-programming](https://tudorr.ro/blog/writing/2019/09/14/how-to-teach-programming/)
 * [javascript_initialisation_on_a_budget](https://phabricator.wikimedia.org/phame/live/7/post/175/wikipedia_s_javascript_initialisation_on_a_budget/)
 * [Companies of one, what is your tech stack?](https://news.ycombinator.com/item?id=21024041)
 * [morgenthum.dev](https://morgenthum.dev/articles/why-prefer-fp)
