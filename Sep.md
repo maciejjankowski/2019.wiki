@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [eon01/kubernetes-workshop](https://github.com/eon01/kubernetes-workshop)
 * [hugozap/react-rotary-knob](https://github.com/hugozap/react-rotary-knob)
 * [dmitrymorozoff/react-circle-slider](https://github.com/dmitrymorozoff/react-circle-slider)
 * [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible)
