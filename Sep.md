@@ -3,6 +3,8 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Companies of one, what is your tech stack?](https://news.ycombinator.com/item?id=21024041)
+* [morgenthum.dev](https://morgenthum.dev/articles/why-prefer-fp)
 * https://lectures.quantecon.org/_downloads/pdf/py/Quantitative%20Economics%20with%20Python.pdf
 * [eon01/kubernetes-workshop](https://github.com/eon01/kubernetes-workshop)
 * [hugozap/react-rotary-knob](https://github.com/hugozap/react-rotary-knob)
