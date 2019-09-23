@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [hidden secrets in privacy policies](https://useguard.com/)
 * [effect of meditation on a brainPMC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3541490/)
 * [chriskiehl/Gooey interface builder](https://github.com/chriskiehl/Gooey)
 * [computer skills level distribution](https://www.nngroup.com/articles/computer-skill-levels/)
