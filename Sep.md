@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Lidar Scanner](https://lidarscanner.wordpress.com/)
 * [nmap cheat sheet](https://highon.coffee/blog/nmap-cheat-sheet/)
 * [Zacznij wreszcie mówić wprost, o co ci chodzi!](http://milabo.pl/zacznij-wreszcie-mowic-wprost-o-co-ci-chodzi/)
 * [texture missing spots EmbarkStudios/texture-synthesisgenerated from EmbarkStudios/opensource-template](https://github.com/EmbarkStudios/texture-synthesis)
