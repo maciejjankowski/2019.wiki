@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [texture missing spots EmbarkStudios/texture-synthesisgenerated from EmbarkStudios/opensource-template](https://github.com/EmbarkStudios/texture-synthesis)
 * [Psychological Effects of a 1-Month Meditation Retreat on Experienced Meditators: The Role of Non-attachment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5149565/)
 * [common mistakes in audio development - A Tasty Pixel](http://atastypixel.com/blog/four-common-mistakes-in-audio-development/)
 * [hidden secrets in privacy policies](https://useguard.com/)
