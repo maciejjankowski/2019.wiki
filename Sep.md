@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [nmap cheat sheet](https://highon.coffee/blog/nmap-cheat-sheet/)
 * [Zacznij wreszcie mówić wprost, o co ci chodzi!](http://milabo.pl/zacznij-wreszcie-mowic-wprost-o-co-ci-chodzi/)
 * [texture missing spots EmbarkStudios/texture-synthesisgenerated from EmbarkStudios/opensource-template](https://github.com/EmbarkStudios/texture-synthesis)
 * [Psychological Effects of a 1-Month Meditation Retreat on Experienced Meditators: The Role of Non-attachment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5149565/)
