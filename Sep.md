@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [The Awkward but Essential Art of Office Chitchat](https://www.nytimes.com/2019/09/17/style/the-awkward-art-of-office-small-talk.html)
 * [Netflix/ribbon IPC](https://github.com/Netflix/ribbon)
 * [flutter/flutter mobile apps](https://github.com/flutter/flutter)
 * [how-to-teach-programming](https://tudorr.ro/blog/writing/2019/09/14/how-to-teach-programming/)
