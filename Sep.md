@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [computer skills level distribution](https://www.nngroup.com/articles/computer-skill-levels/)
 * [The Awkward but Essential Art of Office Chitchat](https://www.nytimes.com/2019/09/17/style/the-awkward-art-of-office-small-talk.html)
 * [Netflix/ribbon IPC](https://github.com/Netflix/ribbon)
 * [flutter/flutter mobile apps](https://github.com/flutter/flutter)
