@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [The Dark Side of Techno-Utopianism](https://www.newyorker.com/magazine/2019/09/30/the-dark-side-of-techno-utopianism)
 * [Lidar Scanner](https://lidarscanner.wordpress.com/)
 * [nmap cheat sheet](https://highon.coffee/blog/nmap-cheat-sheet/)
 * [Zacznij wreszcie mówić wprost, o co ci chodzi!](http://milabo.pl/zacznij-wreszcie-mowic-wprost-o-co-ci-chodzi/)
