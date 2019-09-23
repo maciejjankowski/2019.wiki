@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [common mistakes in audio development - A Tasty Pixel](http://atastypixel.com/blog/four-common-mistakes-in-audio-development/)
 * [hidden secrets in privacy policies](https://useguard.com/)
 * [effect of meditation on a brainPMC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3541490/)
 * [chriskiehl/Gooey interface builder](https://github.com/chriskiehl/Gooey)
