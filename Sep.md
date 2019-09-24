@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Getting started with Puppeteer and Chrome Headless for Web Scraping](https://medium.com/@e_mad_ehsan/getting-started-with-puppeteer-and-chrome-headless-for-web-scrapping-6bf5979dee3e)
 * [The simple words that save lives](http://www.bbc.com/future/story/20190919-the-simple-words-that-save-lives)
 * [Tmux Tutorial](https://leimao.github.io/blog/Tmux-Tutorial/)
 * [beatiful racket](https://beautifulracket.com)
