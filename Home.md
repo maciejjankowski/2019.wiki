@@ -6,6 +6,8 @@
 * [[Methodology Project]]
 * [Startup idea checklist](https://www.defmacro.org/2019/03/26/startup-checklist.html)
 
+# [[Oct]]
+# [[Sep]]
 # [[Aug]]
 # [[July]]
 # [[June]]
