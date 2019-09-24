@@ -3,6 +3,8 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+
+
 * [Algorithmic Photography](https://www.sabinacovarrubias.com/jitter-course-beginners?fbclid=IwAR32ZPKlQ6N0O0hJ8sgSikJVVUZB7Qab1-KIbBr6Pjogg8lem_xCeTOtZts)
 * [Getting started with Puppeteer and Chrome Headless for Web Scraping](https://medium.com/@e_mad_ehsan/getting-started-with-puppeteer-and-chrome-headless-for-web-scrapping-6bf5979dee3e)
 * [The simple words that save lives](http://www.bbc.com/future/story/20190919-the-simple-words-that-save-lives)
