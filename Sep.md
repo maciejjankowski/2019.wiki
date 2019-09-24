@@ -4,7 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
-
+* [wee-slack/wee-slack](https://github.com/wee-slack/wee-slack)
 * [making a game in 13kb JS](https://phoboslab.org/log/2019/09/voidcall-making-of)
 * [Pi-hole® Network-wide Ad Blocking](https://pi-hole.net/)
 * [Algorithmic Photography](https://www.sabinacovarrubias.com/jitter-course-beginners?fbclid=IwAR32ZPKlQ6N0O0hJ8sgSikJVVUZB7Qab1-KIbBr6Pjogg8lem_xCeTOtZts)
