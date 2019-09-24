@@ -3,7 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
-
+* [The simple words that save lives](http://www.bbc.com/future/story/20190919-the-simple-words-that-save-lives)
 * [Tmux Tutorial](https://leimao.github.io/blog/Tmux-Tutorial/)
 * [beatiful racket](https://beautifulracket.com)
 * [Download free POS software.](http://keyhut.com/pos.htm)
