@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+
 * [Tmux Tutorial](https://leimao.github.io/blog/Tmux-Tutorial/)
 * [beatiful racket](https://beautifulracket.com)
 * [Download free POS software.](http://keyhut.com/pos.htm)
