@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Tmux Tutorial](https://leimao.github.io/blog/Tmux-Tutorial/)
 * [beatiful racket](https://beautifulracket.com)
 * [Download free POS software.](http://keyhut.com/pos.htm)
 * [The Dark Side of Techno-Utopianism](https://www.newyorker.com/magazine/2019/09/30/the-dark-side-of-techno-utopianism)
