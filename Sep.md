@@ -4,6 +4,8 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+
+* [making a game in 13kb JS](https://phoboslab.org/log/2019/09/voidcall-making-of)
 * [Pi-hole® Network-wide Ad Blocking](https://pi-hole.net/)
 * [Algorithmic Photography](https://www.sabinacovarrubias.com/jitter-course-beginners?fbclid=IwAR32ZPKlQ6N0O0hJ8sgSikJVVUZB7Qab1-KIbBr6Pjogg8lem_xCeTOtZts)
 * [Getting started with Puppeteer and Chrome Headless for Web Scraping](https://medium.com/@e_mad_ehsan/getting-started-with-puppeteer-and-chrome-headless-for-web-scrapping-6bf5979dee3e)
