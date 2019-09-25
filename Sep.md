@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [computer vision - yolo-9000](https://github.com/philipperemy/yolo-9000)
 * https://zwierciadlo.pl/psychologia/zbroja-z-dziecinstwa-co-z-nia-zrobic-w-doroslym-zyciu
 * [Connect and Control WS2812 RGB LED Strips via Raspberry Pi](https://tutorials-raspberrypi.com/connect-control-raspberry-pi-ws2812-rgb-led-strips/)
 * [FastLED/FastLED](https://github.com/FastLED/FastLED)
