@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [Jetson Nano – Use More Power!](https://www.jetsonhacks.com/2019/04/10/jetson-nano-use-more-power/)
 * [wee-slack/wee-slack](https://github.com/wee-slack/wee-slack)
 * [making a game in 13kb JS](https://phoboslab.org/log/2019/09/voidcall-making-of)
 * [Pi-hole® Network-wide Ad Blocking](https://pi-hole.net/)
