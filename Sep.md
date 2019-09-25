@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [Connect and Control WS2812 RGB LED Strips via Raspberry Pi](https://tutorials-raspberrypi.com/connect-control-raspberry-pi-ws2812-rgb-led-strips/)
 * [FastLED/FastLED](https://github.com/FastLED/FastLED)
 * [mosheliv/tensortrt-yolo-python-api](https://github.com/mosheliv/tensortrt-yolo-python-api)
 * [YOLO V3 – Install and run Yolo on Nvidia Jetson Nano (with GPU)](https://pysource.com/2019/08/29/yolo-v3-install-and-run-yolo-on-nvidia-jetson-nano-with-gpu/)
