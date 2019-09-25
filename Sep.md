@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* https://zwierciadlo.pl/psychologia/zbroja-z-dziecinstwa-co-z-nia-zrobic-w-doroslym-zyciu
 * [Connect and Control WS2812 RGB LED Strips via Raspberry Pi](https://tutorials-raspberrypi.com/connect-control-raspberry-pi-ws2812-rgb-led-strips/)
 * [FastLED/FastLED](https://github.com/FastLED/FastLED)
 * [mosheliv/tensortrt-yolo-python-api](https://github.com/mosheliv/tensortrt-yolo-python-api)
