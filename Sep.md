@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [ValveSoftware/openvr](https://github.com/ValveSoftware/openvr)
 * [Sceneform overview](https://developers.google.com/ar/develop/java/sceneform/)
 * [self-taught computer science ossu/computer-science](https://github.com/ossu/computer-science)
 * [computer vision - yolo-9000](https://github.com/philipperemy/yolo-9000)
