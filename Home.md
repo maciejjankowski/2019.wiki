@@ -1,5 +1,7 @@
 # Welcome to the 2019!
 
+# [Per projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
+
 ## [2018](https://github.com/maciejjankowski/2018/wiki/)
 * [[Blog Videos]]
 * [learn to code](http://github.com/maciejjankowski/learn-to-code/)
