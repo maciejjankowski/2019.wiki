@@ -1,5 +1,5 @@
 ## [[Aug]]
-## [[Home]]
+## [[H* [WEB DEVELOPMENT SIMPLIFIED WITH SVELTE](https://objectcomputing.com/resources/publications/sett/july-2019-web-dev-simplified-with-svelte)ome]]
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
