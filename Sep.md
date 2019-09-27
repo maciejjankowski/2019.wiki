@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [announcing your plans](https://sivers.org/zipit)
 * [Microsoft develops flexible AI system that can summarize the news](https://venturebeat.com/2018/11/06/microsoft-researchers-develop-ai-system-that-can-generate-articles-summaries/)
 * [How Firebase Interviewed Software Engineers](https://startupandrew.com/posts/how-firebase-interviewed-software-engineers/)
 * [New and potential ES2019 JavaScript features every developer should be excited about](https://blog.logrocket.com/new-es2019-javascript-features-every-developer-should-be-excited-about/)
