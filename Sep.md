@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [WFMU's Beware of the Blog](https://blog.wfmu.org/freeform/2010/03/his-girl-lsd-the-cary-grant-experience.html)
 * [Using math to blend musical notes seamlessly](https://www.sciencedaily.com/releases/2019/09/190927115605.htm)
 * [!!! Programming-Idioms](https://www.programming-idioms.org/)
 * [announcing your plans](https://sivers.org/zipit)
