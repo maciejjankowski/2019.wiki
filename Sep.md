@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [The Spinner* is a service that enables you to subconsciously influence a specific person, by controlling the content on the websites he or she usually visits.](https://www.thespinner.net/)
 * [The REPL Clojure interview](https://www.therepl.net/episodes/23/)
 * [Teaching Tech Together](http://teachtogether.tech/)
 * [How I take notes from technical books](https://eddyerburgh.me/how-i-take-notes-from-technical-books)
