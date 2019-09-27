@@ -1,12 +1,13 @@
 ## [[Aug]]
-## [[H* [WEB DEVELOPMENT SIMPLIFIED WITH SVELTE](https://objectcomputing.com/resources/publications/sett/july-2019-web-dev-simplified-with-svelte)ome]]
+## [[Home]]
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
 
-# Worth checking
+# Worth checking:
 
+* [WEB DEVELOPMENT SIMPLIFIED WITH SVELTE](https://objectcomputing.com/resources/publications/sett/july-2019-web-dev-simplified-with-svelte)
 * [10 culture fit interview questions—and what to look for in the answers](https://hire.google.com/articles/culture-fit-interview-questions/)
 * [WFMU's Beware of the Blog](https://blog.wfmu.org/freeform/2010/03/his-girl-lsd-the-cary-grant-experience.html)
 * [Using math to blend musical notes seamlessly](https://www.sciencedaily.com/releases/2019/09/190927115605.htm)
