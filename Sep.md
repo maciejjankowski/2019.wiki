@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [Teaching Tech Together](http://teachtogether.tech/)
 * [How I take notes from technical books](https://eddyerburgh.me/how-i-take-notes-from-technical-books)
 * [How to Buy ClothesThat Are Built to Last](https://www.nytimes.com/interactive/2019/climate/sustainable-clothing.html)
 * [historia mdbootstrap](https://marketingibiznes.pl/start-up-zone/historia-mdbootstrap/)
