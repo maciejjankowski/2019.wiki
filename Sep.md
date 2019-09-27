@@ -3,7 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
-
+* [!!! Programming-Idioms](https://www.programming-idioms.org/)
 * [announcing your plans](https://sivers.org/zipit)
 * [Microsoft develops flexible AI system that can summarize the news](https://venturebeat.com/2018/11/06/microsoft-researchers-develop-ai-system-that-can-generate-articles-summaries/)
 * [How Firebase Interviewed Software Engineers](https://startupandrew.com/posts/how-firebase-interviewed-software-engineers/)
