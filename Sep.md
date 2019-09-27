@@ -3,6 +3,7 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+* [Using math to blend musical notes seamlessly](https://www.sciencedaily.com/releases/2019/09/190927115605.htm)
 * [!!! Programming-Idioms](https://www.programming-idioms.org/)
 * [announcing your plans](https://sivers.org/zipit)
 * [Microsoft develops flexible AI system that can summarize the news](https://venturebeat.com/2018/11/06/microsoft-researchers-develop-ai-system-that-can-generate-articles-summaries/)
