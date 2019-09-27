@@ -6,7 +6,7 @@
 
 
 # Worth checking:
-
+* [Krebs on Security](https://krebsonsecurity.com/2019/09/interview-with-the-guy-who-tried-to-frame-me-for-heroin-possession/)
 * [WEB DEVELOPMENT SIMPLIFIED WITH SVELTE](https://objectcomputing.com/resources/publications/sett/july-2019-web-dev-simplified-with-svelte)
 * [10 culture fit interview questions—and what to look for in the answers](https://hire.google.com/articles/culture-fit-interview-questions/)
 * [WFMU's Beware of the Blog](https://blog.wfmu.org/freeform/2010/03/his-girl-lsd-the-cary-grant-experience.html)
