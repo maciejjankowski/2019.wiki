@@ -4,6 +4,7 @@
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
+* [New and potential ES2019 JavaScript features every developer should be excited about](https://blog.logrocket.com/new-es2019-javascript-features-every-developer-should-be-excited-about/)
 * [The Spinner* is a service that enables you to subconsciously influence a specific person, by controlling the content on the websites he or she usually visits.](https://www.thespinner.net/)
 * [The REPL Clojure interview](https://www.therepl.net/episodes/23/)
 * [Teaching Tech Together](http://teachtogether.tech/)
