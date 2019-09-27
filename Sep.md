@@ -3,9 +3,14 @@
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
+
+
+# Worth checking
+
+* [10 culture fit interview questions—and what to look for in the answers](https://hire.google.com/articles/culture-fit-interview-questions/)
 * [WFMU's Beware of the Blog](https://blog.wfmu.org/freeform/2010/03/his-girl-lsd-the-cary-grant-experience.html)
 * [Using math to blend musical notes seamlessly](https://www.sciencedaily.com/releases/2019/09/190927115605.htm)
-* [!!! Programming-Idioms](https://www.programming-idioms.org/)
+* **[!!! Programming-Idioms](https://www.programming-idioms.org/)**
 * [announcing your plans](https://sivers.org/zipit)
 * [Microsoft develops flexible AI system that can summarize the news](https://venturebeat.com/2018/11/06/microsoft-researchers-develop-ai-system-that-can-generate-articles-summaries/)
 * [How Firebase Interviewed Software Engineers](https://startupandrew.com/posts/how-firebase-interviewed-software-engineers/)
