@@ -6,6 +6,7 @@
 
 
 # Worth checking:
+* [Witamy na Etsy!](https://www.etsy.com/developers/documentation/getting_started/api_basics)
 * [64x32 matrix LED sign RGB P4 led module video wall P2.5 P3 P4 P5 P6 P8 P10 indoor screen full color display-in LED Displays from Electronic Components & Supplies on Aliexpress.com | Alibaba Group](https://www.aliexpress.com/item/32754106669.html?spm=a2g0o.productlist.0.0.68806206FZ209k&algo_pvid=a9af6486-e824-49f1-9cc5-ce261275d6d8&algo_expid=a9af6486-e824-49f1-9cc5-ce261275d6d8-8&btsid=db3435bf-288b-4f88-84a4-16875144aea1&ws_ab_test=searchweb0_0,searchweb201602_5,searchweb201603_53)
 * [64x32 matrix LED sign RGB P4 led module video wall P2.5 P3 P4 P5 P6 P8 P10 indoor screen full color display-in LED Displays from Electronic Components & Supplies on Aliexpress.com | Alibaba Group](https://www.aliexpress.com/item/32754106669.html?spm=a2g0o.productlist.0.0.68806206FZ209k&algo_pvid=a9af6486-e824-49f1-9cc5-ce261275d6d8&algo_expid=a9af6486-e824-49f1-9cc5-ce261275d6d8-8&btsid=db3435bf-288b-4f88-84a4-16875144aea1&ws_ab_test=searchweb0_0,searchweb201602_5,searchweb201603_53)
 * [Krebs on Security](https://krebsonsecurity.com/2019/09/interview-with-the-guy-who-tried-to-frame-me-for-heroin-possession/)
