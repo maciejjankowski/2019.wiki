@@ -6,6 +6,7 @@
 
 
 # Worth checking:
+* [Ansible Crash Course](https://www.thecloud.coach/ansible-crash-course)
 * [how to succeed as a poor developer](https://psgraphics.blogspot.com/2019/09/how-to-succeed-as-poor-programmer.html?m=1)
 * [28 SEP 2019 STRATEGIES FOR LONG PROJECTS](http://benbrostoff.github.io/2019/09/28/long-projects.html)
 * [which companies use erlang](https://www.erlang-solutions.com/blog/which-companies-are-using-erlang-and-why-mytopdogstatus.html)
