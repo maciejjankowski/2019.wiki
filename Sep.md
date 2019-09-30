@@ -6,6 +6,7 @@
 
 
 # Worth checking:
+* [Why you should learn just a little Awk:](https://gregable.com/2010/09/why-you-should-know-just-little-awk.html)
 * [Ansible Crash Course](https://www.thecloud.coach/ansible-crash-course)
 * [how to succeed as a poor developer](https://psgraphics.blogspot.com/2019/09/how-to-succeed-as-poor-programmer.html?m=1)
 * [28 SEP 2019 STRATEGIES FOR LONG PROJECTS](http://benbrostoff.github.io/2019/09/28/long-projects.html)
