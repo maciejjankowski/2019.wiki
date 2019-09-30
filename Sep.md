@@ -6,6 +6,7 @@
 
 
 # Worth checking:
+* [what do executives do anyway 2019-09-26 »](https://apenwarr.ca/log/20190926)
 * [Meet the makers of modular](https://techcrunch.com/2019/09/28/meet-the-makers-of-modular/)
 * [Event Modeling](https://eventmodeling.org/posts/what-is-event-modeling/)
 * [Why you should learn just a little Awk:](https://gregable.com/2010/09/why-you-should-know-just-little-awk.html)
