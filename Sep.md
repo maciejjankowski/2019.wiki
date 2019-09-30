@@ -6,6 +6,7 @@
 
 
 # Worth checking:
+* [28 SEP 2019 STRATEGIES FOR LONG PROJECTS](http://benbrostoff.github.io/2019/09/28/long-projects.html)
 * [which companies use erlang](https://www.erlang-solutions.com/blog/which-companies-are-using-erlang-and-why-mytopdogstatus.html)
 * [Wanna Impress an Engineer at a Career Fair?](http://cushychicken.github.io/career-fair/)
 * [jamalex/notion-py](https://github.com/jamalex/notion-py)
