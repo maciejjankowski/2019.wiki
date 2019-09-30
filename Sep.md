@@ -6,6 +6,7 @@
 
 
 # Worth checking:
+* [COPY Relocations](https://crawshaw.io/blog/2016-04-17)
 * [FARC Preparing for Renewed Fighting Deep in Colombian Jungle](https://www.spiegel.de/international/world/farc-preparing-for-renewed-fighting-deep-in-colombian-jungle-a-1286296.html)
 * [what do executives do anyway 2019-09-26 »](https://apenwarr.ca/log/20190926)
 * [Meet the makers of modular](https://techcrunch.com/2019/09/28/meet-the-makers-of-modular/)
