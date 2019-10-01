@@ -1,4 +1,4 @@
-## [[Dev]] | [[Home]] | [[Oct]]
+## [[Dec]] | [[Home]] | [[Oct]]
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
