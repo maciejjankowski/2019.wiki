@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [[STAR printer]]
 * [How to Make Good Code Reviews Better](https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/)
 * [Ninja's guide to the Internet](https://digdeeper.neocities.org/ghost/ninja.html)
 * [20,000 Startup Ideas](https://unawaz.github.io/stochastic-hill-climbing/tasks/)
