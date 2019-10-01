@@ -4,7 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
-
+* [How to Make Good Code Reviews Better](https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/)
 * [Ninja's guide to the Internet](https://digdeeper.neocities.org/ghost/ninja.html)
 * [20,000 Startup Ideas](https://unawaz.github.io/stochastic-hill-climbing/tasks/)
 * [My God, It’s Full of Dots! - graphic fractal adventures ](http://bit-player.org/2019/my-god-its-full-of-dots)
