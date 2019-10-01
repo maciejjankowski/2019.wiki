@@ -1,0 +1,1 @@
+* [mike42/escpos-php](https://github.com/mike42/escpos-php/issues/585)
