@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [skorokithakis/django-annoying](https://github.com/skorokithakis/django-annoying)
 * [Jekyll Themes jasper2](http://jekyllthemes.org/themes/jasper2/)
 * [Jekyll Themes helium](http://jekyllthemes.org/themes/helium-jekyll/)
 * [Jekyll Themes hanuman](http://jekyllthemes.org/themes/hanuman/)
