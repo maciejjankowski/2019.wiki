@@ -4,6 +4,8 @@
 ### [[Pet projects]]
 
 # Worth checking:
+
+* [sketch coding tool](http://www.sketchpatch.net/#)
 * [[STAR printer]]
 * [How to Make Good Code Reviews Better](https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/)
 * [Ninja's guide to the Internet](https://digdeeper.neocities.org/ghost/ninja.html)
