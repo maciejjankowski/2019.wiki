@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [great remote culture](https://www.stavros.io/posts/seven-tips-great-remote-culture/)
 * [skorokithakis/django-annoying](https://github.com/skorokithakis/django-annoying)
 * [Jekyll Themes jasper2](http://jekyllthemes.org/themes/jasper2/)
 * [Jekyll Themes helium](http://jekyllthemes.org/themes/helium-jekyll/)
