@@ -4,9 +4,9 @@
 ### [[Pet projects]]
 
 # Worth checking:
-* [Jekyll Themes](http://jekyllthemes.org/themes/barber/)* [Jekyll Themes](http://jekyllthemes.org/themes/barber/)
-* [Jekyll Themes](http://jekyllthemes.org/themes/jekyll-theme-prologue/)
-* [Jekyll Themes](http://jekyllthemes.org/themes/mundana-jekyll-theme/)
+* [Jekyll Themes barber](http://jekyllthemes.org/themes/barber/)
+* [Jekyll Themes prologue](http://jekyllthemes.org/themes/jekyll-theme-prologue/)
+* [Jekyll Themes mundana](http://jekyllthemes.org/themes/mundana-jekyll-theme/)
 * [sketch coding tool](http://www.sketchpatch.net/#)
 * [[STAR printer]]
 * [How to Make Good Code Reviews Better](https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/)
