@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [ some lisp paper](http://languagelog.ldc.upenn.edu/myl/llog/jmc.pdf)
 * [LED POV wemos](https://www.stavros.io/posts/behold-ledonardo/?#commento-login-box-container)
 * [great remote culture](https://www.stavros.io/posts/seven-tips-great-remote-culture/)
 * [skorokithakis/django-annoying](https://github.com/skorokithakis/django-annoying)
