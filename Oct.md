@@ -4,7 +4,8 @@
 ### [[Pet projects]]
 
 # Worth checking:
-* [Jekyll Themes](http://jekyllthemes.org/themes/barber/)* [Jekyll Themes](http://jekyllthemes.org/themes/jekyll-theme-prologue/)
+* [Jekyll Themes](http://jekyllthemes.org/themes/barber/)* [Jekyll Themes](http://jekyllthemes.org/themes/barber/)
+* [Jekyll Themes](http://jekyllthemes.org/themes/jekyll-theme-prologue/)
 * [Jekyll Themes](http://jekyllthemes.org/themes/mundana-jekyll-theme/)
 * [sketch coding tool](http://www.sketchpatch.net/#)
 * [[STAR printer]]
