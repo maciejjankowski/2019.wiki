@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Jekyll Themes](http://jekyllthemes.org/themes/hanuman/)
 * [Jekyll Themes barber](http://jekyllthemes.org/themes/barber/)
 * [Jekyll Themes prologue](http://jekyllthemes.org/themes/jekyll-theme-prologue/)
 * [Jekyll Themes mundana](http://jekyllthemes.org/themes/mundana-jekyll-theme/)
