@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Let me automate that for you](http://tech.gc.com/let-me-automate-that-for-you/)
 * [ some lisp paper](http://languagelog.ldc.upenn.edu/myl/llog/jmc.pdf)
 * [LED POV wemos](https://www.stavros.io/posts/behold-ledonardo/?#commento-login-box-container)
 * [great remote culture](https://www.stavros.io/posts/seven-tips-great-remote-culture/)
