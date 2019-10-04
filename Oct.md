@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [How to Remove Unused CSS for Leaner CSS Files](https://www.keycdn.com/blog/remove-unused-css)
 * [Pricing niche products | Hacker News](https://news.ycombinator.com/item?id=21157404)
 * [Arss sound resynthesis](https://sourceforge.net/projects/arss/)
 * [Run LLVM Assembly In Your Browser](https://kripken.github.io/llvm.js/demo.html)
