@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Arss sound resynthesis](https://sourceforge.net/projects/arss/)
 * [Run LLVM Assembly In Your Browser](https://kripken.github.io/llvm.js/demo.html)
 * [Clang in JS](http://kripken.github.io/clangor/demo.html)
 * [PyDMXControl 1.6.3](https://pypi.org/project/PyDMXControl/)
