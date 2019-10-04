@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [PyDMXControl 1.6.3](https://pypi.org/project/PyDMXControl/)
 * [Python API Open Lighting](https://www.openlighting.org/ola/developer-documentation/python-api/)
 * [NODEMCU - A PERFECT BOARD FOR IOT BLOG POSTANAT ZAITWED NOV 21 2018](https://www.circuito.io/blog/nodemcu-esp8266/)
 * [Let me automate that for you](http://tech.gc.com/let-me-automate-that-for-you/)
