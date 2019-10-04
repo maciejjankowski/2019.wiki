@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Clang in JS](http://kripken.github.io/clangor/demo.html)
 * [PyDMXControl 1.6.3](https://pypi.org/project/PyDMXControl/)
 * [Python API Open Lighting](https://www.openlighting.org/ola/developer-documentation/python-api/)
 * [NODEMCU - A PERFECT BOARD FOR IOT BLOG POSTANAT ZAITWED NOV 21 2018](https://www.circuito.io/blog/nodemcu-esp8266/)
