@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+null
 * [Vagrearg - Fast HSV to RGB Conversion](http://www.vagrearg.org/content/hsvrgb)
 * [How to Remove Unused CSS for Leaner CSS Files](https://www.keycdn.com/blog/remove-unused-css)
 * [Pricing niche products | Hacker News](https://news.ycombinator.com/item?id=21157404)
