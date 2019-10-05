@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Under-Investigated Fields List (Version 1.0)](https://matthewmcateer.me/blog/under-investigated-fields/)
 null
 * [Vagrearg - Fast HSV to RGB Conversion](http://www.vagrearg.org/content/hsvrgb)
 * [How to Remove Unused CSS for Leaner CSS Files](https://www.keycdn.com/blog/remove-unused-css)
