@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [tensorflow/models](https://github.com/tensorflow/models)
 * [Build a Hardware-based Face Recognition System for $150 with the Nvidia Jetson Nano and Python](https://medium.com/@ageitgey/build-a-hardware-based-face-recognition-system-for-150-with-the-nvidia-jetson-nano-and-python-a25cb8c891fd)
 * [Effective Javascript debugging: Memory leaks](https://medium.com/swlh/effective-javascript-debugging-memory-leaks-75059b2436f6)
 * [Under-Investigated Fields List (Version 1.0)](https://matthewmcateer.me/blog/under-investigated-fields/)
