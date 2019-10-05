@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Effective Javascript debugging: Memory leaks](https://medium.com/swlh/effective-javascript-debugging-memory-leaks-75059b2436f6)
 * [Under-Investigated Fields List (Version 1.0)](https://matthewmcateer.me/blog/under-investigated-fields/)
 null
 * [Vagrearg - Fast HSV to RGB Conversion](http://www.vagrearg.org/content/hsvrgb)
