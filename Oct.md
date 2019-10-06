@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [The Beginner’s Guide to Chart.js](https://www.stanleyulili.com/javascript/beginner-guide-to-chartjs/)
 * [tensorflow/models](https://github.com/tensorflow/models)
 * [Build a Hardware-based Face Recognition System for $150 with the Nvidia Jetson Nano and Python](https://medium.com/@ageitgey/build-a-hardware-based-face-recognition-system-for-150-with-the-nvidia-jetson-nano-and-python-a25cb8c891fd)
 * [Effective Javascript debugging: Memory leaks](https://medium.com/swlh/effective-javascript-debugging-memory-leaks-75059b2436f6)
