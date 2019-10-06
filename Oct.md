@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [we have built. agame into our product Pragli](https://pragli.com/blog/why-i-built-a-game-into-our-b2b-product/)
 * [YOU ARE ALREADY SMART ENOUGH TO WRITE HASKELL](https://williamyaoh.com/posts/2019-10-05-you-are-already-smart-enough.html)
 * [The Beginner’s Guide to Chart.js](https://www.stanleyulili.com/javascript/beginner-guide-to-chartjs/)
 * [tensorflow/models](https://github.com/tensorflow/models)
