@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [YOU ARE ALREADY SMART ENOUGH TO WRITE HASKELL](https://williamyaoh.com/posts/2019-10-05-you-are-already-smart-enough.html)
 * [The Beginner’s Guide to Chart.js](https://www.stanleyulili.com/javascript/beginner-guide-to-chartjs/)
 * [tensorflow/models](https://github.com/tensorflow/models)
 * [Build a Hardware-based Face Recognition System for $150 with the Nvidia Jetson Nano and Python](https://medium.com/@ageitgey/build-a-hardware-based-face-recognition-system-for-150-with-the-nvidia-jetson-nano-and-python-a25cb8c891fd)
