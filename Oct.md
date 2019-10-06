@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Three Big Things: The Most Important Forces Shaping the World](https://www.collaborativefund.com/blog/three-big-things-the-most-important-forces-shaping-the-world/)
 * [we have built. agame into our product Pragli](https://pragli.com/blog/why-i-built-a-game-into-our-b2b-product/)
 * [YOU ARE ALREADY SMART ENOUGH TO WRITE HASKELL](https://williamyaoh.com/posts/2019-10-05-you-are-already-smart-enough.html)
 * [The Beginner’s Guide to Chart.js](https://www.stanleyulili.com/javascript/beginner-guide-to-chartjs/)
