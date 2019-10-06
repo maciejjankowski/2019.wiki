@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Minimum Requirements for Creating a DXF File of a 3D Model](http://paulbourke.net/dataformats/dxf/min3d.html)
 * [What is the German word for: “It only works when I try to show you how it does not work”?](https://german.stackexchange.com/questions/54648/what-is-the-german-word-for-it-only-works-when-i-try-to-show-you-how-it-does-n)
 * [Avoid Working Alone](https://letterstoanewdeveloper.com/2019/06/24/avoid-working-alone/)
 * [Three Big Things: The Most Important Forces Shaping the World](https://www.collaborativefund.com/blog/three-big-things-the-most-important-forces-shaping-the-world/)
