@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Ask HN: How do I make the move to consultant? | Hacker News](https://news.ycombinator.com/item?id=21189801)
 * [Open Source Alternativefor Zapier/tray.io(Apache 2.0 with Commons Clause)](https://n8n.io/)
 * [Eight Habits of Expert Software Designers: An Illustrated Guide](https://thereader.mitpress.mit.edu/habits-of-expert-software-designers/)
 * [Why you should have a side project](https://erickhun.com/posts/why-you-should-have-a-side-project/)`
