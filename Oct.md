@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Eight Habits of Expert Software Designers: An Illustrated Guide](https://thereader.mitpress.mit.edu/habits-of-expert-software-designers/)
 * [Why you should have a side project](https://erickhun.com/posts/why-you-should-have-a-side-project/)`
 * [Setting up Django and your web server with uWSGI and nginx](https://uwsgi-docs.readthedocs.io/en/latest/tutorials/Django_and_nginx.html)* [Minimum Requirements for Creating a DXF File of a 3D Model](http://paulbourke.net/dataformats/dxf/min3d.html)
 * [What is the German word for: “It only works when I try to show you how it does not work”?](https://german.stackexchange.com/questions/54648/what-is-the-german-word-for-it-only-works-when-i-try-to-show-you-how-it-does-n)
