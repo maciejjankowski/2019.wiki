@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Dark mode in a website with CSS](https://tombrow.com/dark-mode-website-css)
 * [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
 * [Rigellute/spotify-tui](https://github.com/Rigellute/spotify-tui)
 * [                                    Atomic Spin                            ](https://spin.atomicobject.com/2019/10/08/check-in-meeting-guide/#.XZyNWq6xxWo.hackernews)
