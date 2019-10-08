@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Rigellute/spotify-tui](https://github.com/Rigellute/spotify-tui)
 * [                                    Atomic Spin                            ](https://spin.atomicobject.com/2019/10/08/check-in-meeting-guide/#.XZyNWq6xxWo.hackernews)
 * [Ask HN: How do I make the move to consultant? | Hacker News](https://news.ycombinator.com/item?id=21189801)
 * [Open Source Alternativefor Zapier/tray.io(Apache 2.0 with Commons Clause)](https://n8n.io/)
