@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Pair Locking your iPhone with Configurator 2](https://arkadiyt.com/2019/10/07/pair-locking-your-iphone-with-configurator-2/)
 * [Seam carving](https://en.wikipedia.org/wiki/Seam_carving)
 * [Dark mode in a website with CSS](https://tombrow.com/dark-mode-website-css)
 * [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
