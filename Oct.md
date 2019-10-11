@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Seam carving](https://en.wikipedia.org/wiki/Seam_carving)
 * [Dark mode in a website with CSS](https://tombrow.com/dark-mode-website-css)
 * [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
 * [Rigellute/spotify-tui](https://github.com/Rigellute/spotify-tui)
