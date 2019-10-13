@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Profit Hunt](http://www.profithunt.co/)
 * [WHAT TO DO WHEN YOU GET SHERLOCKED BY APPLE](https://blog.astropad.com/sherlocked-by-apple/)
 * [💩 Bullshit.js](https://mourner.github.io/bullshit.js/)
 * [Cultured Ear](https://culturedear.wordpress.com/2015/11/12/introducing-counterpoint-composer/)
