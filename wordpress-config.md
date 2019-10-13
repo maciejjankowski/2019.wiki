@@ -1,3 +1,4 @@
+````
 All plugin information:
 ------------------------------
 Akismet Anti-Spam (v.4.1.1) from Automattic
@@ -54,3 +55,4 @@ Yoast SEO
 Inactive plugins:
 ------------------------------
 Google XML Sitemaps
+````
