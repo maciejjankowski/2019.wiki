@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Get Started with Max](https://cycling74.com/get-started)
 * [[wordpress config]]
 * [chord progressions software](http://fabriziopoce.com/progressive.html)
 * [why corporate software sucks](https://twitter.com/random_walker/status/1182635589604171776)
