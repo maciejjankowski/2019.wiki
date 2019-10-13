@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [💩 Bullshit.js](https://mourner.github.io/bullshit.js/)
 null
 https://mourner.github.io/bullshit.js/
 * [Cultured Ear](https://culturedear.wordpress.com/2015/11/12/introducing-counterpoint-composer/)
