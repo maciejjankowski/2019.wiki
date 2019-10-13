@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+
 * [chord progressions software](http://fabriziopoce.com/progressive.html)
 * [why corporate software sucks](https://twitter.com/random_walker/status/1182635589604171776)
 * [How to Write Fast Code in Ruby on Rails](https://engineering.shopify.com/blogs/engineering/write-fast-code-ruby-rails)
@@ -33,7 +34,6 @@
 * [Build a Hardware-based Face Recognition System for $150 with the Nvidia Jetson Nano and Python](https://medium.com/@ageitgey/build-a-hardware-based-face-recognition-system-for-150-with-the-nvidia-jetson-nano-and-python-a25cb8c891fd)
 * [Effective Javascript debugging: Memory leaks](https://medium.com/swlh/effective-javascript-debugging-memory-leaks-75059b2436f6)
 * [Under-Investigated Fields List (Version 1.0)](https://matthewmcateer.me/blog/under-investigated-fields/)
-null
 * [Vagrearg - Fast HSV to RGB Conversion](http://www.vagrearg.org/content/hsvrgb)
 * [How to Remove Unused CSS for Leaner CSS Files](https://www.keycdn.com/blog/remove-unused-css)
 * [Pricing niche products | Hacker News](https://news.ycombinator.com/item?id=21157404)
