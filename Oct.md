@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [why corporate software sucks](https://twitter.com/random_walker/status/1182635589604171776)
 * [How to Write Fast Code in Ruby on Rails](https://engineering.shopify.com/blogs/engineering/write-fast-code-ruby-rails)
 * [Profit Hunt - profitable web projects](http://www.profithunt.co/)
 * [WHAT TO DO WHEN YOU GET SHERLOCKED BY APPLE](https://blog.astropad.com/sherlocked-by-apple/)
