@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [chord progressions software](http://fabriziopoce.com/progressive.html)
 * [why corporate software sucks](https://twitter.com/random_walker/status/1182635589604171776)
 * [How to Write Fast Code in Ruby on Rails](https://engineering.shopify.com/blogs/engineering/write-fast-code-ruby-rails)
 * [Profit Hunt - profitable web projects](http://www.profithunt.co/)
