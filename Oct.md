@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [zacharydenton/wavebender](https://github.com/zacharydenton/wavebender)
 * [Get Started with Max](https://cycling74.com/get-started)
 * [[wordpress config]]
 * [chord progressions software](http://fabriziopoce.com/progressive.html)
