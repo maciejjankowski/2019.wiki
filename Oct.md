@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Lessons Learned from Building an AI Writing App [Guide]](https://senrigan.io/blog/how-writeupai-runs-behind-the-scenes/)
 * [VIDEO Basic Sound Processing in Python | SciPy 2015 | Allen Downey](https://www.youtube.com/watch?v=0ALKGR0I5MA)
 * [Manipulate audio with a simple and easy high level interface /pydub](https://github.com/jiaaro/pydub)
 * [python in music](https://wiki.python.org/moin/PythonInMusic)
