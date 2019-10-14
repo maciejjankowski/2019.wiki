@@ -4,6 +4,12 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [VIDEO Basic Sound Processing in Python | SciPy 2015 | Allen Downey](https://www.youtube.com/watch?v=0ALKGR0I5MA)
+* [Manipulate audio with a simple and easy high level interface /pydub](https://github.com/jiaaro/pydub)
+* [python in music](https://wiki.python.org/moin/PythonInMusic)
+* [aubio - python audio manipulation](https://aubio.org/)
+* [What is music21? music software](http://web.mit.edu/music21/)
+* [pitch class sets for python Code](https://code.google.com/archive/p/pcsets/)
 * [Spectrograms, MFCCs, and Inversion in Python](https://timsainb.github.io/spectrograms-mfccs-and-inversion-in-python.html)
 * [computer music with python luvsound/pippi](https://github.com/luvsound/pippi)
 * [zacharydenton/wavebender](https://github.com/zacharydenton/wavebender)
