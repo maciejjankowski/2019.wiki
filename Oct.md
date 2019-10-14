@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Spectrograms, MFCCs, and Inversion in Python](https://timsainb.github.io/spectrograms-mfccs-and-inversion-in-python.html)
 * [computer music with python luvsound/pippi](https://github.com/luvsound/pippi)
 * [zacharydenton/wavebender](https://github.com/zacharydenton/wavebender)
 * [Get Started with Max](https://cycling74.com/get-started)
