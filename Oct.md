@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [computer music with python luvsound/pippi](https://github.com/luvsound/pippi)
 * [zacharydenton/wavebender](https://github.com/zacharydenton/wavebender)
 * [Get Started with Max](https://cycling74.com/get-started)
 * [[wordpress config]]
