@@ -13,6 +13,9 @@
 * http://www.notam02.no/web/informasjon/?lang=en
 * https://codejamming.org/2019/how-to-return-to-flow
 * [0wczar/airframe-react](https://github.com/0wczar/airframe-react)
+* [i took yales most popular class ever and it completely changed how i spend my money](https://www.cnbc.com/2019/05/13/i-took-yales-most-popular-class-ever-and-it-completely-changed-how-i-spend-my-money.html)
+* [Has anyone managed to regain their attention span/ability to focus?](https://news.ycombinator.com/item?id=18429078)
+* [science of well being](https://www.coursera.org/lecture/the-science-of-well-being/start-a-new-journey-G59tE)
 * [crawlab - crawlers admin panel](https://github.com/tikazyq/crawlab)
 * [hand tracking AI](https://github.com/google/mediapipe/blob/master/mediapipe/docs/hand_tracking_mobile_gpu.md)
 * [Gatsby E-Commerce Tutorial](https://www.gatsbyjs.org/tutorial/ecommerce-tutorial/)
@@ -27,7 +30,7 @@
 * [The Science of Well-Being](https://www.coursera.org/learn/the-science-of-well-being)
 * https://www.bbc.com/news/health-48558309
 * https://electronics.stackexchange.com/questions/336314/choosing-a-transistor-for-a-low-power-application
-*https://granularsynthesis.com/software.php
+* https://granularsynthesis.com/software.php
 * https://hbr.org/2016/05/change-your-career-without-having-to-start-all-over-again?utm_medium=social&utm_campaign=hbr&utm_source=linkedin
 * https://publicdomainreview.org/2019/05/16/music-of-the-squares-david-ramsay-hay-and-the-reinvention-of-pythagorean-aesthetics/
 * https://freelancemag.blogspot.com/2019/05/fiverr-is-lot-more-graceful-and-happier.html?m=1
@@ -107,7 +110,7 @@
 * [machine learning practitioner](https://blog.gregbrockman.com/how-i-became-a-machine-learning-practitioner)
 * [remote work](https://getlighthouse.com/blog/didnt-plan-hiring-remote-employees/)
 * [remote work rules](https://twitter.com/andreasklinger/status/1145541215154106369)
-* [remote book](...)
+* [remote book](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwinhMnAvpvlAhXJAxAIHfByCtkQFjAAegQIARAB&url=https%3A%2F%2Fbasecamp.com%2Fbooks%2Fremote&usg=AOvVaw3sSUurJFDnXz-vAGUQnNBM)
 * [[Flask API]]
 * [What are the “best” codebases that you've encountered?](https://news.ycombinator.com/item?id=20556336)
 * [Some things that might help you make better software](https://www.drmaciver.com/2016/10/some-things-that-might-help-you-write-better-software/)
