@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Asynchronous Communication: The Real Reason Remote Workers Are More Productive](https://doist.com/blog/asynchronous-communication/)
 * [Swagger Editor](https://swagger.io/tools/swagger-editor/)
 * [Arduino UNO Based HUB75 LED DISPLAY DRIVER](https://www.instructables.com/id/Arduino-UNO-Based-HUB75-LED-DISPLAY-DRIVER/)
 * [Diody LED ze sterownikem WS2811/WS2812](http://www.jarzebski.pl/arduino/komponenty/diody-led-ze-sterownikem-ws2811-ws2812.html#prettyphoto[pp_gal]/6/)
