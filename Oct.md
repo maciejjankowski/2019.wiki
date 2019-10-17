@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [micahflee/onionshare](https://github.com/micahflee/onionshare/wiki)
 * [Asynchronous Communication: The Real Reason Remote Workers Are More Productive](https://doist.com/blog/asynchronous-communication/)
 * [Swagger Editor](https://swagger.io/tools/swagger-editor/)
 * [Arduino UNO Based HUB75 LED DISPLAY DRIVER](https://www.instructables.com/id/Arduino-UNO-Based-HUB75-LED-DISPLAY-DRIVER/)
