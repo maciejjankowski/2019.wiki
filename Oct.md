@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Arduino UNO Based HUB75 LED DISPLAY DRIVER](https://www.instructables.com/id/Arduino-UNO-Based-HUB75-LED-DISPLAY-DRIVER/)
 * [Diody LED ze sterownikem WS2811/WS2812](http://www.jarzebski.pl/arduino/komponenty/diody-led-ze-sterownikem-ws2811-ws2812.html#prettyphoto[pp_gal]/6/)
 * [DEEP LEARNING WITH PYTORCH: A 60 MINUTE BLITZ](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
 * [Lessons Learned from Building an AI Writing App [Guide]](https://senrigan.io/blog/how-writeupai-runs-behind-the-scenes/)
