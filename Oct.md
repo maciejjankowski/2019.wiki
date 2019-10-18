@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [machine learning cortexlabs/cortex](https://github.com/cortexlabs/cortex/tree/v0.9.0)
 * [micahflee/onionshare](https://github.com/micahflee/onionshare/wiki)
 * [Asynchronous Communication: The Real Reason Remote Workers Are More Productive](https://doist.com/blog/asynchronous-communication/)
 * [Swagger Editor](https://swagger.io/tools/swagger-editor/)
