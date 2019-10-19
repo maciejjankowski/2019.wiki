@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Loom](http://corajr.github.io/loom/)
 * [BrachioGraph - the cheapest, simplest possible pen-plotter](https://brachiograph.readthedocs.io/en/latest/)
 * [machine learning cortexlabs/cortex](https://github.com/cortexlabs/cortex/tree/v0.9.0)
 * [micahflee/onionshare](https://github.com/micahflee/onionshare/wiki)
