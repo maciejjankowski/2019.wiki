@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [How Randomness Can Arise From Determinism](https://www.quantamagazine.org/how-randomness-can-arise-from-determinism-20191014/)
 * [Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/)
 * [Biologists Home In on Turing Patterns](https://www.quantamagazine.org/biologists-home-in-on-turing-patterns-20130325/)
 * [Random Surfaces Hide an Intricate Order](https://www.quantamagazine.org/random-surfaces-hide-an-intricate-order-20190702/)
