@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Chester Grant](https://www.chestergrant.com/highlights-from-the-checklist-manifesto-by-atul-gawande)
 * [Loom](http://corajr.github.io/loom/)
 * [BrachioGraph - the cheapest, simplest possible pen-plotter](https://brachiograph.readthedocs.io/en/latest/)
 * [machine learning cortexlabs/cortex](https://github.com/cortexlabs/cortex/tree/v0.9.0)
