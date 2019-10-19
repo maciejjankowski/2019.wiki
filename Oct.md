@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/)
 * [Biologists Home In on Turing Patterns](https://www.quantamagazine.org/biologists-home-in-on-turing-patterns-20130325/)
 * [Random Surfaces Hide an Intricate Order](https://www.quantamagazine.org/random-surfaces-hide-an-intricate-order-20190702/)
 * [slime mold labirynth finder](https://www.unibw.de/visual-computing/publikationen-vortraege/publikationen-1/pdf-dateien-publikationen/kropat_meyer-nieberg_hawaii-2014.pdf)
