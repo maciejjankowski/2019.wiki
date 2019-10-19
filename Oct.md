@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [slime mold labirynth finder](https://www.unibw.de/visual-computing/publikationen-vortraege/publikationen-1/pdf-dateien-publikationen/kropat_meyer-nieberg_hawaii-2014.pdf)
 * [A Slime Mold Solver for Linear Programming Problems](https://link.springer.com/chapter/10.1007/978-3-642-30870-3_35)
 * [Chester Grant](https://www.chestergrant.com/highlights-from-the-checklist-manifesto-by-atul-gawande)
 * [Loom](http://corajr.github.io/loom/)
