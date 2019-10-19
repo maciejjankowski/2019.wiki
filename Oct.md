@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [A Slime Mold Solver for Linear Programming Problems](https://link.springer.com/chapter/10.1007/978-3-642-30870-3_35)
 * [Chester Grant](https://www.chestergrant.com/highlights-from-the-checklist-manifesto-by-atul-gawande)
 * [Loom](http://corajr.github.io/loom/)
 * [BrachioGraph - the cheapest, simplest possible pen-plotter](https://brachiograph.readthedocs.io/en/latest/)
