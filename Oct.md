@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* https://dataworkshop.eu/course/intro-python
 * [ Real Time os ](https://blokas.io/patchbox-os/)
 * [Terror management theory](https://en.wikipedia.org/wiki/Terror_management_theory)
 * [How Randomness Can Arise From Determinism](https://www.quantamagazine.org/how-randomness-can-arise-from-determinism-20191014/)
