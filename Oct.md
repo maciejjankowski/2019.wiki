@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [ Real Time os ](https://blokas.io/patchbox-os/)
 * [Terror management theory](https://en.wikipedia.org/wiki/Terror_management_theory)
 * [How Randomness Can Arise From Determinism](https://www.quantamagazine.org/how-randomness-can-arise-from-determinism-20191014/)
 * [Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/)
