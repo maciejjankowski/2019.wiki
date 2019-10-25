@@ -4,6 +4,8 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* https://medium.com/@muehler.v/node-js-face-recognition-js-simple-and-robust-face-recognition-using-deep-learning-ea5ba8e852
+* https://towardsdatascience.com/in-browser-object-detection-using-yolo-and-tensorflow-js-d2a2b7429f7c
 * https://dataworkshop.eu/course/intro-python
 * [ Real Time os ](https://blokas.io/patchbox-os/)
 * [Terror management theory](https://en.wikipedia.org/wiki/Terror_management_theory)
