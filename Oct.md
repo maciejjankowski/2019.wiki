@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Open-sourcing Polynote: an IDE-inspired polyglot notebook](https://medium.com/netflix-techblog/open-sourcing-polynote-an-ide-inspired-polyglot-notebook-7f929d3f447)
 * [artist hijacks moma with AR](https://www.artnome.com/news/2019/10/25/artists-hijack-moma-with-ar-art-exhibition)
 * [Why Graphiti](https://www.graphiti.dev/guides/why)
 * [An Illustrated Guide to Useful Command Line Tools](https://www.wezm.net/technical/2019/10/useful-command-line-tools/)
