@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [An Illustrated Guide to Useful Command Line Tools](https://www.wezm.net/technical/2019/10/useful-command-line-tools/)
 * https://medium.com/@muehler.v/node-js-face-recognition-js-simple-and-robust-face-recognition-using-deep-learning-ea5ba8e852
 * https://towardsdatascience.com/in-browser-object-detection-using-yolo-and-tensorflow-js-d2a2b7429f7c
 * https://dataworkshop.eu/course/intro-python
