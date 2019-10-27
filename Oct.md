@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [artist hijacks moma with AR](https://www.artnome.com/news/2019/10/25/artists-hijack-moma-with-ar-art-exhibition)
 * [Why Graphiti](https://www.graphiti.dev/guides/why)
 * [An Illustrated Guide to Useful Command Line Tools](https://www.wezm.net/technical/2019/10/useful-command-line-tools/)
 * https://medium.com/@muehler.v/node-js-face-recognition-js-simple-and-robust-face-recognition-using-deep-learning-ea5ba8e852
