@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [SQL in small steps](http://sql-steps.netlify.com/)
 * [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem)
 * [the open realtime server](https://deepstream.io/)
 * [Open-sourcing Polynote: an IDE-inspired polyglot notebook](https://medium.com/netflix-techblog/open-sourcing-polynote-an-ide-inspired-polyglot-notebook-7f929d3f447)
