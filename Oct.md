@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [fibonacci spiral processing Replies(10)](https://forum.processing.org/one/topic/fibonacci-spiral.html)
 * [looping music seamlessly - Nolan Nicholson ](http://nolannicholson.com/looper.html)
 * [stupid unix tricks](https://sneak.berlin/20191011/stupid-unix-tricks/)
 * [AI face emotions noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
