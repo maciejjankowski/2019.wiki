@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Draw a picture made of ellipses and rectangles!](https://hello.processing.org/editor/)
 * [New version of OnionShare makes it easy for anyone to publish anonymous, uncensorable websites](https://micahflee.com/2019/10/new-version-of-onionshare-makes-it-easy-for-anyone-to-publish-anonymous-uncensorable-websites/)
 * [The Nature of Lisp](http://www.defmacro.org/ramblings/lisp.html)
 * [fibonacci spiral processing Replies(10)](https://forum.processing.org/one/topic/fibonacci-spiral.html)
