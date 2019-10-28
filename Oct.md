@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [looping music seamlessly - Nolan Nicholson ](http://nolannicholson.com/looper.html)
 * [stupid unix tricks](https://sneak.berlin/20191011/stupid-unix-tricks/)
 * [AI face emotions noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
 * [chartjs/Chart.js](https://github.com/chartjs/Chart.js)
