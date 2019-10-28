@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem)
 * [the open realtime server](https://deepstream.io/)
 * [Open-sourcing Polynote: an IDE-inspired polyglot notebook](https://medium.com/netflix-techblog/open-sourcing-polynote-an-ide-inspired-polyglot-notebook-7f929d3f447)
 * [artist hijacks moma with AR](https://www.artnome.com/news/2019/10/25/artists-hijack-moma-with-ar-art-exhibition)
