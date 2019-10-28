@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [SuperGLUE AI Benchmark](https://super.gluebenchmark.com/)
 * [SQL in small steps](http://sql-steps.netlify.com/)
 * [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem)
 * [the open realtime server](https://deepstream.io/)
