@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [The Nature of Lisp](http://www.defmacro.org/ramblings/lisp.html)
 * [fibonacci spiral processing Replies(10)](https://forum.processing.org/one/topic/fibonacci-spiral.html)
 * [looping music seamlessly - Nolan Nicholson ](http://nolannicholson.com/looper.html)
 * [stupid unix tricks](https://sneak.berlin/20191011/stupid-unix-tricks/)
