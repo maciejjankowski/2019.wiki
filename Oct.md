@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [AI face emotions noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
 * [chartjs/Chart.js](https://github.com/chartjs/Chart.js)
 * [Ask HN: Are there books for mathematics like Feynman's lectures on physics? | Hacker News](https://news.ycombinator.com/item?id=21346272)
 * [Python & OpenGL for Scientific Visualization](https://www.labri.fr/perso/nrougier/python-opengl/#python-opengl-for-scientific-visualization)
