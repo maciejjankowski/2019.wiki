@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [13 useful JavaScript array tips and tricks you should know](https://dev.to/duomly/13-useful-javascript-array-tips-and-tricks-you-should-know-2jfo)
 * [Introduction to Adversarial Machine Learning](https://blog.floydhub.com/introduction-to-adversarial-machine-learning/)
 * [AI gesture recognition Playing Beat Saber in the browser with body movements using PoseNet & Tensorflow.js](https://dev.to/devdevcharlie/playing-beat-saber-in-the-browser-with-body-movements-using-posenet-tensorflow-js-36km)
 * [Draw a picture made of ellipses and rectangles!](https://hello.processing.org/editor/)
