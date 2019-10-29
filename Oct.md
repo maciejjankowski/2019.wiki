@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [AI gesture recognition Playing Beat Saber in the browser with body movements using PoseNet & Tensorflow.js](https://dev.to/devdevcharlie/playing-beat-saber-in-the-browser-with-body-movements-using-posenet-tensorflow-js-36km)
 * [Draw a picture made of ellipses and rectangles!](https://hello.processing.org/editor/)
 * [New version of OnionShare makes it easy for anyone to publish anonymous, uncensorable websites](https://micahflee.com/2019/10/new-version-of-onionshare-makes-it-easy-for-anyone-to-publish-anonymous-uncensorable-websites/)
 * [The Nature of Lisp](http://www.defmacro.org/ramblings/lisp.html)
