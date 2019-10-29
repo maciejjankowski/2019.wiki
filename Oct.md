@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Ask HN: What is your passive income 2019? | Hacker News](https://news.ycombinator.com/item?id=21389776)
 * [The secret power of JSON stringify](https://dev.to/blacksonic/the-secret-power-of-json-stringify-393b)
 * [13 useful JavaScript array tips and tricks you should know](https://dev.to/duomly/13-useful-javascript-array-tips-and-tricks-you-should-know-2jfo)
 * [Introduction to Adversarial Machine Learning](https://blog.floydhub.com/introduction-to-adversarial-machine-learning/)
