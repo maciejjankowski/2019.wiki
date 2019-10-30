@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [artist WILHELM BRAS, LIVING TRUTHFULLY UNDER IMAGINARY CIRCUMSTANCES 2018](https://pawelkulczynski.com/?fbclid=IwAR0V2gwor55Y3-crB59lD7LjjCADrPyEsR3Ni8CokNvZWJJndJuNwzn0z9c)
 * [Krzysztof Cybulski - artist SOUND/MUSIC:](http://krzysztofcybulski.com/tapesampler.php)
 * [WORKING FROM HOME](https://engineering.kablamo.com.au/posts/2019/successful-remote-work)
 * [Algorithm Inspirations: product market fit](https://www.karma.fm/p/edveCfb/an-algorithm-for-karmas-product-market-fit) 
