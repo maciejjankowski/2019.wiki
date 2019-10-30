@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [WORKING FROM HOME](https://engineering.kablamo.com.au/posts/2019/successful-remote-work)
 * [Algorithm Inspirations: product market fit](https://www.karma.fm/p/edveCfb/an-algorithm-for-karmas-product-market-fit) 
 * [Ask HN: What is your passive income 2019? | Hacker News](https://news.ycombinator.com/item?id=21389776)
 * [The secret power of JSON stringify](https://dev.to/blacksonic/the-secret-power-of-json-stringify-393b)
