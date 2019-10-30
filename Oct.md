@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Krzysztof Cybulski - artist SOUND/MUSIC:](http://krzysztofcybulski.com/tapesampler.php)
 * [WORKING FROM HOME](https://engineering.kablamo.com.au/posts/2019/successful-remote-work)
 * [Algorithm Inspirations: product market fit](https://www.karma.fm/p/edveCfb/an-algorithm-for-karmas-product-market-fit) 
 * [Ask HN: What is your passive income 2019? | Hacker News](https://news.ycombinator.com/item?id=21389776)
