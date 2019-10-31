@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Show HN: Micro CRM, a CRM for People Who Hate CRMs | Hacker News](https://news.ycombinator.com/item?id=21403091)
 * [artist WILHELM BRAS, LIVING TRUTHFULLY UNDER IMAGINARY CIRCUMSTANCES 2018](https://pawelkulczynski.com/?fbclid=IwAR0V2gwor55Y3-crB59lD7LjjCADrPyEsR3Ni8CokNvZWJJndJuNwzn0z9c)
 * [Krzysztof Cybulski - artist SOUND/MUSIC:](http://krzysztofcybulski.com/tapesampler.php)
 * [WORKING FROM HOME](https://engineering.kablamo.com.au/posts/2019/successful-remote-work)
