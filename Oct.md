@@ -4,6 +4,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Creators Say They’ve Cracked YouTube’s Monetization Algorithm](https://ffwd.medium.com/creators-think-theyve-reverse-engineered-the-p-score-youtube-s-monetization-algorithm-ce64c95a4510)
 * [Show HN: Micro CRM, a CRM for People Who Hate CRMs | Hacker News](https://news.ycombinator.com/item?id=21403091)
 * [artist WILHELM BRAS, LIVING TRUTHFULLY UNDER IMAGINARY CIRCUMSTANCES 2018](https://pawelkulczynski.com/?fbclid=IwAR0V2gwor55Y3-crB59lD7LjjCADrPyEsR3Ni8CokNvZWJJndJuNwzn0z9c)
 * [Krzysztof Cybulski - artist SOUND/MUSIC:](http://krzysztofcybulski.com/tapesampler.php)
