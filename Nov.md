@@ -5,6 +5,6 @@
 
 
 # Worth checking:
-* [Simple and Transparent Pricing](https://crisp.chat/en/pricing/)
+* [live chat alternative - Simple and Transparent Pricing](https://crisp.chat/en/pricing/)
 * [Extract data from any website in seconds.](https://simplescraper.io/)
 
