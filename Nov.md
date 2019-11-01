@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Twelve-factor app development on GCP](https://cloud.google.com/solutions/twelve-factor-app-development-on-gcp)
 * [conference management system frab](https://frab.github.io/frab/)
 * [Serverless - The Serverless Application Framework powered by AWS Lambda, API Gateway, and more](https://serverless.com/)
 * [running functions anywhere with openfaas/faas](https://github.com/openfaas/faas/tree/master/gateway)
