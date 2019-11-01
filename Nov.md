@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [easy e2e browser testing tool omergulen/copycat](https://github.com/omergulen/copycat)
 * [We Will Call It Pala](http://aurynfund.org/pala)
 * [Ask HN: How to get better at taking notes? | Hacker News](https://news.ycombinator.com/item?id=21419478)
 * [Twelve-factor app development on GCP](https://cloud.google.com/solutions/twelve-factor-app-development-on-gcp)
