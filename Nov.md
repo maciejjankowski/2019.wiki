@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [conference management system frab](https://frab.github.io/frab/)
 * [Serverless - The Serverless Application Framework powered by AWS Lambda, API Gateway, and more](https://serverless.com/)
 * [running functions anywhere with openfaas/faas](https://github.com/openfaas/faas/tree/master/gateway)
 * [live chat alternative - Simple and Transparent Pricing](https://crisp.chat/en/pricing/)
