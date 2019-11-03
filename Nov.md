@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [audio separation drums, instruments, vocals deezer/spleeter](https://github.com/deezer/spleeter)
 * [The empathetic humanities have much to teach our adversarial culture](https://aeon.co/ideas/the-empathetic-humanities-have-much-to-teach-our-adversarial-culture)
 * [easy e2e browser testing tool omergulen/copycat](https://github.com/omergulen/copycat)
 * [We Will Call It Pala](http://aurynfund.org/pala)
