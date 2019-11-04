@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [How to Choose the Best Static Site Generator for Your 2019 Project](https://snipcart.com/blog/choose-best-static-site-generator)
 * [New to JAMstack? Everything You Need to Know to Get Started](https://snipcart.com/blog/jamstack)
 * [Audio Fingerprinting using the AudioContext API](https://iq.opengenus.org/audio-fingerprinting/)
 * [An always-available, online-capable Raspberry Pi in your pocket](https://justinmiller.io/posts/2019/09/21/pi-gadget/)
