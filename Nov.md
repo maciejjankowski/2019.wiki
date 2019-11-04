@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [rough sketching visualizations / graphs jwilber/roughViz](https://github.com/jwilber/roughViz)
 * [postgrest](https://postgrest.org/en/v6.0/)
 * [Five SEO Rules for Your JAMstack Site](https://www.netlify.com/blog/2016/06/17/five-seo-rules-for-your-jamstack-site/)
 * [How to Choose the Best Static Site Generator for Your 2019 Project](https://snipcart.com/blog/choose-best-static-site-generator)
