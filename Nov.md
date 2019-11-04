@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Audio Fingerprinting using the AudioContext API](https://iq.opengenus.org/audio-fingerprinting/)
 * [An always-available, online-capable Raspberry Pi in your pocket](https://justinmiller.io/posts/2019/09/21/pi-gadget/)
 * [Show HN: Browserless.io now has a scraping API | Hacker News](https://news.ycombinator.com/item?id=21434660)
 * [audio separation drums, instruments, vocals deezer/spleeter](https://github.com/deezer/spleeter)
