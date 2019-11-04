@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Raspberry Pi Zero W Headless setup – Windows 10 RNDIS Driver issue resolved](https://www.factoryforward.com/pi-zero-w-headless-setup-windows10-rndis-driver-issue-resolved/)
 * [rough sketching visualizations / graphs jwilber/roughViz](https://github.com/jwilber/roughViz)
 * [postgrest](https://postgrest.org/en/v6.0/)
 * [Five SEO Rules for Your JAMstack Site](https://www.netlify.com/blog/2016/06/17/five-seo-rules-for-your-jamstack-site/)
