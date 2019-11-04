@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [hr tool](https://www.hrlink.pl/funkcje)
 * [ShareDrop](https://www.sharedrop.io/)
 * [Raspberry Pi Zero W Headless setup – Windows 10 RNDIS Driver issue resolved](https://www.factoryforward.com/pi-zero-w-headless-setup-windows10-rndis-driver-issue-resolved/)
 * [rough sketching visualizations / graphs jwilber/roughViz](https://github.com/jwilber/roughViz)
