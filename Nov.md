@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Five SEO Rules for Your JAMstack Site](https://www.netlify.com/blog/2016/06/17/five-seo-rules-for-your-jamstack-site/)
 * [How to Choose the Best Static Site Generator for Your 2019 Project](https://snipcart.com/blog/choose-best-static-site-generator)
 * [New to JAMstack? Everything You Need to Know to Get Started](https://snipcart.com/blog/jamstack)
 * [Audio Fingerprinting using the AudioContext API](https://iq.opengenus.org/audio-fingerprinting/)
