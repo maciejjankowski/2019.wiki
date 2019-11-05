@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [gesture recognition lmb-freiburg/freihand](https://github.com/lmb-freiburg/freihand)
 * [hr tool](https://www.hrlink.pl/funkcje)
 * [ShareDrop](https://www.sharedrop.io/)
 * [Raspberry Pi Zero W Headless setup – Windows 10 RNDIS Driver issue resolved](https://www.factoryforward.com/pi-zero-w-headless-setup-windows10-rndis-driver-issue-resolved/)
