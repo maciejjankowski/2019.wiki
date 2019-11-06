@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Learn to code, pay nothing upfront | Lambda School](https://lambdaschool.com/)
 * [SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network](https://github.com/SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network)
 * [gesture recognition lmb-freiburg/freihand](https://github.com/lmb-freiburg/freihand)
 * [hr tool](https://www.hrlink.pl/funkcje)
