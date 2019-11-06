@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [pose detection browsercharliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
 * [interactive art resources](https://github.com/hopelessoptimism/interactive-art-resources)
 * [Learn to code, pay nothing upfront | Lambda School](https://lambdaschool.com/)
 * [SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network](https://github.com/SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network)
