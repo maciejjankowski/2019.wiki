@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Programming Idioms org](https://www.programming-idioms.org/cheatsheet/Python)
 * [pose detection browsercharliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
 * [interactive art resources](https://github.com/hopelessoptimism/interactive-art-resources)
 * [Learn to code, pay nothing upfront | Lambda School](https://lambdaschool.com/)
