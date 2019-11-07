@@ -1,7 +1,7 @@
 ## [[Dec]] | [[Home]] | [[Oct]]
 ### [[Blog Videos]]
 ### [[Management 3.0]]
-### [[Pet projects]]
+### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 
 # Worth checking:
