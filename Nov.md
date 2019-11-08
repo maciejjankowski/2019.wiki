@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [How to Feel Nothing Now, in Order to Feel More Later](https://www.nytimes.com/2019/11/07/style/dopamine-fasting.html)
 * [Programming Idioms org](https://www.programming-idioms.org/cheatsheet/Python)
 * [pose detection browsercharliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
 * [interactive art resources](https://github.com/hopelessoptimism/interactive-art-resources)
