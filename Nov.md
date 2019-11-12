@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [jgraph/drawio](https://github.com/jgraph/drawio)
 * [Founder's Guide to Building a Developer Tools Business: Part 1How to sell to engineers](https://manifold.co/blog/founders-guide-developer-tools-sell-to-engineers)
 * [Developers mentoring other developers: practices I've seen work well](https://blog.pragmaticengineer.com/developers-mentoring-other-developers/)
 * [How to Feel Nothing Now, in Order to Feel More Later](https://www.nytimes.com/2019/11/07/style/dopamine-fasting.html)
