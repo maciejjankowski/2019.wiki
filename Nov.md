@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [The Slime Mold Graph Repository](http://smgr.mpi-inf.mpg.de/index.php)
 null
 * [ZType – Typing Game - Type to Shoot](https://zty.pe/)
 * [How Not to Die](http://www.paulgraham.com/die.html)
