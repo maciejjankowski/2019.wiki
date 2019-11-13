@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [ZType – Typing Game - Type to Shoot](https://zty.pe/)
 * [How Not to Die](http://www.paulgraham.com/die.html)
 * [jgraph/drawio](https://github.com/jgraph/drawio)
 * [Founder's Guide to Building a Developer Tools Business: Part 1How to sell to engineers](https://manifold.co/blog/founders-guide-developer-tools-sell-to-engineers)
