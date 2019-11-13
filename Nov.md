@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Audio samples from "Transfer Learning from Speaker Verification to Multispeaker Text-To-Speech Synthesis"](https://google.github.io/tacotron/publications/speaker_adaptation/)
 * [The Slime Mold Graph Repository](http://smgr.mpi-inf.mpg.de/index.php)
 null
 * [ZType – Typing Game - Type to Shoot](https://zty.pe/)
