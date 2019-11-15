@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [The Unparalleled Genius of John von Neumann](https://medium.com/cantors-paradise/the-unparalleled-genius-of-john-von-neumann-791bb9f42a2d)
 * [Witness to Destruction](https://witnesstodestruction.blogspot.com/p/a-pragmatic-approach-to-thorny-people.html)
 * [graph engine Tencent/plato](https://github.com/Tencent/plato)
 * [Audio samples from "Transfer Learning from Speaker Verification to Multispeaker Text-To-Speech Synthesis"](https://google.github.io/tacotron/publications/speaker_adaptation/)
