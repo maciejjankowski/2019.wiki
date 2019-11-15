@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Witness to Destruction](https://witnesstodestruction.blogspot.com/p/a-pragmatic-approach-to-thorny-people.html)
 * [graph engine Tencent/plato](https://github.com/Tencent/plato)
 * [Audio samples from "Transfer Learning from Speaker Verification to Multispeaker Text-To-Speech Synthesis"](https://google.github.io/tacotron/publications/speaker_adaptation/)
 * [The Slime Mold Graph Repository](http://smgr.mpi-inf.mpg.de/index.php)
