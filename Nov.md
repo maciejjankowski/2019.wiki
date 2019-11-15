@@ -5,7 +5,7 @@
 
 
 # Worth checking:
-* [Cal Newport](https://www.calnewport.com/blog/2011/11/11/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/)
+* [if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers](https://www.calnewport.com/blog/2011/11/11/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/)
 * [The Unparalleled Genius of John von Neumann](https://medium.com/cantors-paradise/the-unparalleled-genius-of-john-von-neumann-791bb9f42a2d)
 * [Witness to Destruction](https://witnesstodestruction.blogspot.com/p/a-pragmatic-approach-to-thorny-people.html)
 * [graph engine Tencent/plato](https://github.com/Tencent/plato)
