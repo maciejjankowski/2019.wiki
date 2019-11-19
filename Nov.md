@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Getting Started with BodyPix](https://blog.tensorflow.org/2019/11/updated-bodypix-2.html)
 * [Build your own React](https://pomb.us/build-your-own-react/)
 * [if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers](https://www.calnewport.com/blog/2011/11/11/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/)
 * [The Unparalleled Genius of John von Neumann](https://medium.com/cantors-paradise/the-unparalleled-genius-of-john-von-neumann-791bb9f42a2d)
