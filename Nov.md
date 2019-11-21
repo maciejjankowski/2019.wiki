@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Makers, Don't Let Yourself Be Forced Into the 'Manager Schedule'](https://blog.nuclino.com/makers-don-t-let-yourself-be-forced-into-the-manager-schedule)
 * [Ask HN: What is the simplest and most flexible way to build a CRUD app in 2019? | Hacker News](https://news.ycombinator.com/item?id=21498216)
 * [The Recovering Programmer](https://prog21.dadgum.com/56.html)
 * [Organizational Skills Beat Algorithmic Wizardry](https://prog21.dadgum.com/177.html)
