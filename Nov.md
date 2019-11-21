@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Organizational Skills Beat Algorithmic Wizardry](https://prog21.dadgum.com/177.html)
 * [Getting Started with BodyPix](https://blog.tensorflow.org/2019/11/updated-bodypix-2.html)
 * [Build your own React](https://pomb.us/build-your-own-react/)
 * [if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers](https://www.calnewport.com/blog/2011/11/11/if-youre-busy-youre-doing-something-wrong-the-surprisingly-relaxed-lives-of-elite-achievers/)
