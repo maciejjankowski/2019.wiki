@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Developer Roadmaps](https://roadmap.sh/roadmaps)
 * [audio engine - Sporth](https://paulbatchelor.github.io/proj/sporth)
 * [Makers, Don't Let Yourself Be Forced Into the 'Manager Schedule'](https://blog.nuclino.com/makers-don-t-let-yourself-be-forced-into-the-manager-schedule)
 * [Ask HN: What is the simplest and most flexible way to build a CRUD app in 2019? | Hacker News](https://news.ycombinator.com/item?id=21498216)
