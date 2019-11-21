@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Ask HN: What is the simplest and most flexible way to build a CRUD app in 2019? | Hacker News](https://news.ycombinator.com/item?id=21498216)
 * [The Recovering Programmer](https://prog21.dadgum.com/56.html)
 * [Organizational Skills Beat Algorithmic Wizardry](https://prog21.dadgum.com/177.html)
 * [Getting Started with BodyPix](https://blog.tensorflow.org/2019/11/updated-bodypix-2.html)
