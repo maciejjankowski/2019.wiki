@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Basic Guide](https://www.improveyoursocialskills.com/basic-social-skills-guide)
 * [12 Common Mistakes and Missed Optimization Opportunities in SQL](https://hakibenita.com/sql-dos-and-donts)
 * [Experience: I learned to play the piano without a piano](https://www.theguardian.com/lifeandstyle/2019/nov/22/experience-i-learned-to-play-piano-without-a-piano)
 * [Ultimate list of all tools we used to create a hit HTML5 game on Steam](https://www.codecks.io/blog/2019/creating-a-hit-steam-game-in-html5/)
