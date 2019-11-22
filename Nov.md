@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [What skills are most crucial for running small internet companies? | Hacker News](https://news.ycombinator.com/item?id=21587194)
 * [Basic Guide to social skills](https://www.improveyoursocialskills.com/basic-social-skills-guide)
 * [12 Common Mistakes and Missed Optimization Opportunities in SQL](https://hakibenita.com/sql-dos-and-donts)
 * [Experience: I learned to play the piano without a piano](https://www.theguardian.com/lifeandstyle/2019/nov/22/experience-i-learned-to-play-piano-without-a-piano)
