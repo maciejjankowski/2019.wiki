@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Experience: I learned to play the piano without a piano](https://www.theguardian.com/lifeandstyle/2019/nov/22/experience-i-learned-to-play-piano-without-a-piano)
 * [Ultimate list of all tools we used to create a hit HTML5 game on Steam](https://www.codecks.io/blog/2019/creating-a-hit-steam-game-in-html5/)
 * [Developer Roadmaps](https://roadmap.sh/roadmaps)
 * [audio engine - Sporth](https://paulbatchelor.github.io/proj/sporth)
