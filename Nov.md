@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Ultimate list of all tools we used to create a hit HTML5 game on Steam](https://www.codecks.io/blog/2019/creating-a-hit-steam-game-in-html5/)
 * [Developer Roadmaps](https://roadmap.sh/roadmaps)
 * [audio engine - Sporth](https://paulbatchelor.github.io/proj/sporth)
 * [Makers, Don't Let Yourself Be Forced Into the 'Manager Schedule'](https://blog.nuclino.com/makers-don-t-let-yourself-be-forced-into-the-manager-schedule)
