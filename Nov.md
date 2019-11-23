@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [cantaro86/Financial-Models-Numerical-Methods](https://github.com/cantaro86/Financial-Models-Numerical-Methods)
 * [What skills do founders find most crucial for running their businesses?](https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff)
 * [What skills are most crucial for running small internet companies? | Hacker News](https://news.ycombinator.com/item?id=21587194)
 * [Basic Guide to social skills](https://www.improveyoursocialskills.com/basic-social-skills-guide)
