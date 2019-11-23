@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [acute effects of mdma, lsd(https://www.nature.com/articles/s41386-019-0569-3)
 * [Using Titanoboa as an open source alternative to Zapier](https://www.titanoboa.io/using-titanoboa-for-cloud-integration.html)
 * [Accessibility links](https://www.bbc.com/worklife/article/20191121-can-tiny-abandoned-towns-put-galicia-on-the-map)
 * [Breakthrough in understanding the chills and thrills of musical rapture](https://www.theguardian.com/science/2016/jun/17/breakthrough-in-understanding-the-chills-and-thrills-of-musical-rapture)
