@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Using Titanoboa as an open source alternative to Zapier](https://www.titanoboa.io/using-titanoboa-for-cloud-integration.html)
 * [Accessibility links](https://www.bbc.com/worklife/article/20191121-can-tiny-abandoned-towns-put-galicia-on-the-map)
 * [Breakthrough in understanding the chills and thrills of musical rapture](https://www.theguardian.com/science/2016/jun/17/breakthrough-in-understanding-the-chills-and-thrills-of-musical-rapture)
 * [5 Things I’ve Learned in 20 Years of Programming](https://daedtech.com/5-things-ive-learned-in-20-years-of-programming/)
