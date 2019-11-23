@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Breakthrough in understanding the chills and thrills of musical rapture](https://www.theguardian.com/science/2016/jun/17/breakthrough-in-understanding-the-chills-and-thrills-of-musical-rapture)
 * [5 Things I’ve Learned in 20 Years of Programming](https://daedtech.com/5-things-ive-learned-in-20-years-of-programming/)
 * [cantaro86/Financial-Models-Numerical-Methods](https://github.com/cantaro86/Financial-Models-Numerical-Methods)
 * [What skills do founders find most crucial for running their businesses?](https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff)
