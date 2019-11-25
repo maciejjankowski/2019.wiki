@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Welcome to the Eleventh International Conference on Computational Creativity, ICCC’20!](http://computationalcreativity.net/iccc20/)
 * [Conferences](http://conferences.smcnetwork.org/)
 * [Welcome to ACM IUI 2020!](https://iui.acm.org/2020/)
 * [7 th International Conference on New Music Concepts](http://www.studiomusicatreviso.it/icnmc/icnmc.php)
