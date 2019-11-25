@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Novelty and Heresy](http://paulgraham.com/nov.html)
 * [p5.riso](https://antiboredom.github.io/p5.riso/)
 * [Diagram.codes BETA](https://www.diagram.codes/)
 * [Welcome to the Eleventh International Conference on Computational Creativity, ICCC’20!](http://computationalcreativity.net/iccc20/)
