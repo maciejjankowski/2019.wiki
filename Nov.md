@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Conferences](http://conferences.smcnetwork.org/)
 * [Welcome to ACM IUI 2020!](https://iui.acm.org/2020/)
 * [7 th International Conference on New Music Concepts](http://www.studiomusicatreviso.it/icnmc/icnmc.php)
 * [acute effects of mdma, lsd(https://www.nature.com/articles/s41386-019-0569-3)
