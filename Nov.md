@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [CALORIE COUNTING × MEAL PLANNING](http://maxwellforbes.com/posts/calorie-counting-meal-planning)
 * [JS Linux emulator s-macke/jor1k](https://github.com/s-macke/jor1k)
 * [startup handbook version one](https://versionone.vc/startup-handbook/)
 * [Novelty and Heresy](http://paulgraham.com/nov.html)
