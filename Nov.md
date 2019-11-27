@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [startup handbook version one](https://versionone.vc/startup-handbook/)
 * [Novelty and Heresy](http://paulgraham.com/nov.html)
 * [p5.riso](https://antiboredom.github.io/p5.riso/)
 * [Diagram.codes BETA](https://www.diagram.codes/)
