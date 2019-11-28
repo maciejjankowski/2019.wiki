@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [PaperTTY - Python module to render a TTY or VNC on e-ink ](https://github.com/joukos/PaperTTY)
 * [CALORIE COUNTING × MEAL PLANNING](http://maxwellforbes.com/posts/calorie-counting-meal-planning)
 * [JS Linux emulator s-macke/jor1k](https://github.com/s-macke/jor1k)
 * [startup handbook version one](https://versionone.vc/startup-handbook/)
