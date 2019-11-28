@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [5 Tips to Overcome an Impostor Syndrome](https://www.welcometothejungle.com/en/articles/btc-impostor-syndrome-tips)
 * [RGB LED HAT](https://www.waveshare.com/wiki/RGB_LED_HAT)
 * [PaperTTY - Python module to render a TTY or VNC on e-ink ](https://github.com/joukos/PaperTTY)
 * [CALORIE COUNTING × MEAL PLANNING](http://maxwellforbes.com/posts/calorie-counting-meal-planning)
