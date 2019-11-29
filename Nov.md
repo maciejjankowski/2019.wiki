@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Jak uruchomić software house](https://marketingibiznes.pl/biznes/jak-uruchomic-software-house/)
 * [Microwth - automated microgreen farm](https://hackaday.io/project/168342-microwth-automated-microgreen-farm)
 * [5 Tips to Overcome an Impostor Syndrome](https://www.welcometothejungle.com/en/articles/btc-impostor-syndrome-tips)
 * [RGB LED HAT](https://www.waveshare.com/wiki/RGB_LED_HAT)
