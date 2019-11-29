@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [How to make PWAs re-engageable using Notifications and Push](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Re-engageable_Notifications_Push)
 * [universal CV for HR project - WebPraktikos/universal-resume](https://github.com/WebPraktikos/universal-resume)
 * [Jak uruchomić software house](https://marketingibiznes.pl/biznes/jak-uruchomic-software-house/)
 * [Microwth - automated microgreen farm](https://hackaday.io/project/168342-microwth-automated-microgreen-farm)
