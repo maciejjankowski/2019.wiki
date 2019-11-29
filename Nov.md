@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Welcome to Indie Hackers! 👋 (November 2019)](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY)
 * [How to make PWAs re-engageable using Notifications and Push](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Re-engageable_Notifications_Push)
 * [universal CV for HR project - WebPraktikos/universal-resume](https://github.com/WebPraktikos/universal-resume)
 * [Jak uruchomić software house](https://marketingibiznes.pl/biznes/jak-uruchomic-software-house/)
