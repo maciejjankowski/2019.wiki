@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws)
 * [framer/motion](https://github.com/framer/motion)
 * [ncremental-fluids](https://github.com/tunabrain/incremental-fluids)
 * [sustainers/awesome-oss-funding](https://github.com/sustainers/awesome-oss-funding)
