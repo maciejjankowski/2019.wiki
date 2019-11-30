@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [paulirish/lite-youtube-embed](https://github.com/paulirish/lite-youtube-embed)
 * [gruhn/awesome-naming](https://github.com/gruhn/awesome-naming)
 * [weighed round robin algo - lukeed/wrr](https://github.com/lukeed/wrr)
 
