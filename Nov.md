@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [Blocs Website Builder](https://blocsapp.com/)
 * [Styled Components](https://emotion.sh/docs/styled)
 * [prototype drawing app - meetalva/alva](https://github.com/meetalva/alva/)
 * [Welcome to Indie Hackers! 👋 (November 2019)](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY)
