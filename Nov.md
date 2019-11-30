@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [gruhn/awesome-naming](https://github.com/gruhn/awesome-naming)
 * [weighed round robin algo - lukeed/wrr](https://github.com/lukeed/wrr)
 
 * [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws)
