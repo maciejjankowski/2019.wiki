@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [weighed round robin algo - lukeed/wrr](https://github.com/lukeed/wrr)
 
 * [dwmkerr/hacker-laws](https://github.com/dwmkerr/hacker-laws)
 * [framer/motion](https://github.com/framer/motion)
