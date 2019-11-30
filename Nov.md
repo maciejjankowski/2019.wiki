@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [sustainers/awesome-oss-funding](https://github.com/sustainers/awesome-oss-funding)
 * [Blocs Website Builder](https://blocsapp.com/)
 * [Styled Components](https://emotion.sh/docs/styled)
 * [prototype drawing app - meetalva/alva](https://github.com/meetalva/alva/)
