@@ -5,6 +5,7 @@
 
 
 # Worth checking:
+* [framer/motion](https://github.com/framer/motion)
 * [ncremental-fluids](https://github.com/tunabrain/incremental-fluids)
 * [sustainers/awesome-oss-funding](https://github.com/sustainers/awesome-oss-funding)
 * [Blocs Website Builder](https://blocsapp.com/)
