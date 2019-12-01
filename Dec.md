@@ -1,8 +1,8 @@
-## [[Home]] | [[D* [The Learning Strategies Center](http://lsc.cornell.edu/notes.html)
-ec]]
+## [[Home]]
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
 
 
 # Worth checking:
+* [The Learning Strategies Center](http://lsc.cornell.edu/notes.html)
