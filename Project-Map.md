@@ -16,11 +16,15 @@ p->l2c, salinger, sip, upt, art, mvp, hardware
 
 salinger->www
 salinger->oferia ext
+salinger->ngo
+
 #l2c->bydle app
 l2c->pizza dreams mvp
 #l2c->talentuno, training workshop
 
 sip->led signs
+sip->led wallpaper
+
 hardware->led signs
 
 art->waw_icons
