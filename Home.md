@@ -9,6 +9,7 @@
 * [[Methodology Project]]
 * [Startup idea checklist](https://www.defmacro.org/2019/03/26/startup-checklist.html)
 
+# [[Dec]]
 # [[Nov]]
 # [[Oct]]
 # [[Sep]]
