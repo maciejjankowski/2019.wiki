@@ -9,6 +9,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [We need you to keep RAWGraphs open and free, support the new version.](https://rawgraphs.io/)
 * [AWS Wavelength](https://aws.amazon.com/wavelength/)
 * [The Pygmalion Effect: an invisible nudge towards success](https://nesslabs.com/pygmalion-effect)
 * [Amazon SageMaker Autopilot – Automatically Create High-Quality Machine Learning Models With Full Control And Visibility](https://aws.amazon.com/blogs/aws/amazon-sagemaker-autopilot-fully-managed-automatic-machine-learning/)
