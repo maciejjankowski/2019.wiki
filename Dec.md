@@ -9,6 +9,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [How to play with people who are better than you](https://wellcomecollection.org/articles/Xc6GEBEAACgABJG_)
 * [We need you to keep RAWGraphs open and free, support the new version.](https://rawgraphs.io/)
 * [AWS Wavelength](https://aws.amazon.com/wavelength/)
 * [The Pygmalion Effect: an invisible nudge towards success](https://nesslabs.com/pygmalion-effect)
