@@ -6,7 +6,7 @@
 
 ### [[Management 3.0]]
 
-### [[Pet projects]]
+### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 # Worth checking:
 * [How to proceed when you run out of cash, but you still believe?](https://medium.com/@aldamiz/how-to-proceed-when-you-run-out-of-cash-but-you-still-believe-76de86b839f2)
