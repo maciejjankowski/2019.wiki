@@ -6,9 +6,22 @@
 
 ### [[Management 3.0]]
 
-### [[Pet projects]]
+### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 # Worth checking:
+* [great self-hosted software ](https://selfhostedsource.tech/self-hosted/all)
+* [Ask HN: Best book / resources on leadership (especially for tech teams) | Hacker News](https://news.ycombinator.com/item?id=21712194)
+* [How to proceed when you run out of cash, but you still believe?](https://medium.com/@aldamiz/how-to-proceed-when-you-run-out-of-cash-but-you-still-believe-76de86b839f2)
+* [Metaflow a framework for real life data science](https://metaflow.org/)
+* [React Christmas](https://react.christmas/2019/5)
+* [Rands in Repose](https://randsinrepose.com/archives/a-distributed-meeting-primer/)
+* [Music Science, For People Who Don't Like Music](https://whatismusic.info/blog/MusicScienceForPeopleWhoDontLikeMusic.html)
+* [How to play with people who are better than you](https://wellcomecollection.org/articles/Xc6GEBEAACgABJG_)
+* [We need you to keep RAWGraphs open and free, support the new version.](https://rawgraphs.io/)
+* [AWS Wavelength](https://aws.amazon.com/wavelength/)
+* [The Pygmalion Effect: an invisible nudge towards success](https://nesslabs.com/pygmalion-effect)
+* [Amazon SageMaker Autopilot – Automatically Create High-Quality Machine Learning Models With Full Control And Visibility](https://aws.amazon.com/blogs/aws/amazon-sagemaker-autopilot-fully-managed-automatic-machine-learning/)
+* [OKCupid blog archives](https://www.reddit.com/r/gwern/comments/aapn1l/okcupid_blog_archives/)
 * [Aldous Huxley Foresaw America’s Pill-Popping Addiction with Eerie Accuracy](https://lithub.com/aldous-huxley-foresaw-americas-pill-popping-addiction-with-eerie-accuracy/)
 
 - [The Learning Strategies Center](http://lsc.cornell.edu/notes.html)
