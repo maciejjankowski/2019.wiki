@@ -9,6 +9,7 @@
 ### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 # Worth checking:
+* [Ask HN: Best book / resources on leadership (especially for tech teams) | Hacker News](https://news.ycombinator.com/item?id=21712194)
 * [How to proceed when you run out of cash, but you still believe?](https://medium.com/@aldamiz/how-to-proceed-when-you-run-out-of-cash-but-you-still-believe-76de86b839f2)
 * [Metaflow a framework for real life data science](https://metaflow.org/)
 * [React Christmas](https://react.christmas/2019/5)
