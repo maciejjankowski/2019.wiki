@@ -9,6 +9,7 @@
 ### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 # Worth checking:
+* [LCD RASPBERRY PI rm-hull/luma.lcd](https://github.com/rm-hull/luma.lcd)
 * [state for react ctrlplusb/easy-peasy](https://github.com/ctrlplusb/easy-peasy)
 * [great self-hosted software ](https://selfhostedsource.tech/self-hosted/all)
 * [Ask HN: Best book / resources on leadership (especially for tech teams) | Hacker News](https://news.ycombinator.com/item?id=21712194)
