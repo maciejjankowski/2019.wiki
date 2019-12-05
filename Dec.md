@@ -9,6 +9,7 @@
 ### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 # Worth checking:
+* [e-paper terminal raspberry pijoukos/PaperTTY](https://github.com/joukos/PaperTTY)
 * [LCD RASPBERRY PI rm-hull/luma.lcd](https://github.com/rm-hull/luma.lcd)
 * [state for react ctrlplusb/easy-peasy](https://github.com/ctrlplusb/easy-peasy)
 * [great self-hosted software ](https://selfhostedsource.tech/self-hosted/all)
