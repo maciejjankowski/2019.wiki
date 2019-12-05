@@ -9,6 +9,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Rands in Repose](https://randsinrepose.com/archives/a-distributed-meeting-primer/)
 * [Music Science, For People Who Don't Like Music](https://whatismusic.info/blog/MusicScienceForPeopleWhoDontLikeMusic.html)
 * [How to play with people who are better than you](https://wellcomecollection.org/articles/Xc6GEBEAACgABJG_)
 * [We need you to keep RAWGraphs open and free, support the new version.](https://rawgraphs.io/)
