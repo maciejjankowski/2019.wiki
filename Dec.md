@@ -9,6 +9,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [How to proceed when you run out of cash, but you still believe?](https://medium.com/@aldamiz/how-to-proceed-when-you-run-out-of-cash-but-you-still-believe-76de86b839f2)
 * [Metaflow a framework for real life data science](https://metaflow.org/)
 * [React Christmas](https://react.christmas/2019/5)
 * [Rands in Repose](https://randsinrepose.com/archives/a-distributed-meeting-primer/)
