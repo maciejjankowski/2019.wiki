@@ -9,6 +9,7 @@
 ### [[Pet projects]]
 
 # Worth checking:
+* [Metaflow a framework for real life data science](https://metaflow.org/)
 * [React Christmas](https://react.christmas/2019/5)
 * [Rands in Repose](https://randsinrepose.com/archives/a-distributed-meeting-primer/)
 * [Music Science, For People Who Don't Like Music](https://whatismusic.info/blog/MusicScienceForPeopleWhoDontLikeMusic.html)
