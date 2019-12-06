@@ -10,6 +10,7 @@
 
 # AI
 ## Worth checking:
+* [noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
 * [lmb-freiburg/freihand](https://github.com/lmb-freiburg/freihand)
 * [SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network](https://github.com/SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network)
 * [charliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
