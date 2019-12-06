@@ -9,6 +9,7 @@
 ### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 # Worth checking:
+* [SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network](https://github.com/SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network)
 * [charliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
 
 
