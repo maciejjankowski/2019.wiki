@@ -9,6 +9,7 @@
 ### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
 # Worth checking:
+* [charliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
 
 
 
