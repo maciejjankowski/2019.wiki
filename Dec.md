@@ -8,13 +8,14 @@
 
 ### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
-# Worth checking:
+# AI
+## Worth checking:
 * [SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network](https://github.com/SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network)
 * [charliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
 
 
 
-
+# Others
 
 * [e-paper terminal raspberry pijoukos/PaperTTY](https://github.com/joukos/PaperTTY)
 * [LCD RASPBERRY PI rm-hull/luma.lcd](https://github.com/rm-hull/luma.lcd)
