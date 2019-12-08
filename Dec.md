@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [python CLI generator google/python-fire](https://github.com/google/python-fire)
 * [Maslow's hierarchy of remote worker needs](https://circleci.com/blog/maslow-s-hierarchy-of-remote-worker-needs/)
 * [nano neuron trekhleb/nano-neuron](https://github.com/trekhleb/nano-neuron)
 * [Survivorship Bias: The Tale of Forgotten Failures](https://fs.blog/2019/12/survivorship-bias/)
