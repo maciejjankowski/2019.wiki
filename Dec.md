@@ -10,6 +10,7 @@
 
 # AI
 ## Worth checking:
+* [Survivorship Bias: The Tale of Forgotten Failures](https://fs.blog/2019/12/survivorship-bias/)
 * [noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
 * [lmb-freiburg/freihand](https://github.com/lmb-freiburg/freihand)
 * [SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network](https://github.com/SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network)
