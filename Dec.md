@@ -8,19 +8,18 @@
 
 ### [Pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
 
-# AI
+
 ## Worth checking:
 * [nano neuron trekhleb/nano-neuron](https://github.com/trekhleb/nano-neuron)
 * [Survivorship Bias: The Tale of Forgotten Failures](https://fs.blog/2019/12/survivorship-bias/)
+
+# AI
 * [noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
 * [lmb-freiburg/freihand](https://github.com/lmb-freiburg/freihand)
 * [SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network](https://github.com/SparshaSaha/Hand-Gesture-Recognition-Using-Background-Elllimination-and-Convolution-Neural-Network)
 * [charliegerard/beat-pose](https://github.com/charliegerard/beat-pose)
 
-
-
 # Others
-
 * [e-paper terminal raspberry pijoukos/PaperTTY](https://github.com/joukos/PaperTTY)
 * [LCD RASPBERRY PI rm-hull/luma.lcd](https://github.com/rm-hull/luma.lcd)
 * [state for react ctrlplusb/easy-peasy](https://github.com/ctrlplusb/easy-peasy)
