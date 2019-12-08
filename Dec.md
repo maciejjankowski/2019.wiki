@@ -10,6 +10,7 @@
 
 # AI
 ## Worth checking:
+* [nano neuron trekhleb/nano-neuron](https://github.com/trekhleb/nano-neuron)
 * [Survivorship Bias: The Tale of Forgotten Failures](https://fs.blog/2019/12/survivorship-bias/)
 * [noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
 * [lmb-freiburg/freihand](https://github.com/lmb-freiburg/freihand)
