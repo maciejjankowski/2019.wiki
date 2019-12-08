@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [HTTPS w aplikacji uruchomionej na localhost](https://bd90.pl/https-w-aplikacji-uruchomionej-na-localhost/)
 * [Ask HN: What mistakes did you make when starting as a consultant/freelancer? | Hacker News](https://news.ycombinator.com/item?id=21728436)
 * [python CLI generator google/python-fire](https://github.com/google/python-fire)
 * [Maslow's hierarchy of remote worker needs](https://circleci.com/blog/maslow-s-hierarchy-of-remote-worker-needs/)
