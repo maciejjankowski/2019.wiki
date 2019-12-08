@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Ask HN: What mistakes did you make when starting as a consultant/freelancer? | Hacker News](https://news.ycombinator.com/item?id=21728436)
 * [python CLI generator google/python-fire](https://github.com/google/python-fire)
 * [Maslow's hierarchy of remote worker needs](https://circleci.com/blog/maslow-s-hierarchy-of-remote-worker-needs/)
 * [nano neuron trekhleb/nano-neuron](https://github.com/trekhleb/nano-neuron)
