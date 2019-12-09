@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [fold dom like paper](https://oridomi.com/#demos)
 * [paper folding CodePen Home](https://codepen.io/nDav/pen/YyJvNN)
 * [paper folding animation Xprimiendo](https://xprimiendo.com/en/paper-folding-animation-using-only-css/)
 * [Makisu](http://soulwire.github.io/Makisu/)
