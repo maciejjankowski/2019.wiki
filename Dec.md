@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [similarweb/finala](https://github.com/similarweb/finala)
 * [HTTPS w aplikacji uruchomionej na localhost](https://bd90.pl/https-w-aplikacji-uruchomionej-na-localhost/)
 * [Ask HN: What mistakes did you make when starting as a consultant/freelancer? | Hacker News](https://news.ycombinator.com/item?id=21728436)
 * [python CLI generator google/python-fire](https://github.com/google/python-fire)
