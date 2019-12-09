@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [self service app hosting zubairq/pilot](https://github.com/zubairq/pilot)
 * [Real love stories](https://aeon.co/essays/how-emotionally-focused-couple-therapy-can-help-love-last)
 * [similarweb/finala](https://github.com/similarweb/finala)
 * [HTTPS w aplikacji uruchomionej na localhost](https://bd90.pl/https-w-aplikacji-uruchomionej-na-localhost/)
