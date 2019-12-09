@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [paper folding CodePen Home](https://codepen.io/nDav/pen/YyJvNN)
 * [paper folding animation Xprimiendo](https://xprimiendo.com/en/paper-folding-animation-using-only-css/)
 * [Makisu](http://soulwire.github.io/Makisu/)
 * [3D Thumbnail Hover Effects](https://tympanus.net/codrops/2012/06/18/3d-thumbnail-hover-effects/)
