@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Paperfold JS](https://felixniklas.com/paperfold/)
 * [cairo desktop for windows cairoshell/cairoshell](https://github.com/cairoshell/cairoshell)
 * [Welcome to TwoTone turn data into music](https://twotone.io/)
 * [self service app hosting zubairq/pilot](https://github.com/zubairq/pilot)
