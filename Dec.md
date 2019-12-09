@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Makisu](http://soulwire.github.io/Makisu/)
 * [3D Thumbnail Hover Effects](https://tympanus.net/codrops/2012/06/18/3d-thumbnail-hover-effects/)
 * [Paperfold JS](https://felixniklas.com/paperfold/)
 * [cairo desktop for windows cairoshell/cairoshell](https://github.com/cairoshell/cairoshell)
