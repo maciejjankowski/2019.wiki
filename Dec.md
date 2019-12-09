@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [cairo desktop for windows cairoshell/cairoshell](https://github.com/cairoshell/cairoshell)
 * [Welcome to TwoTone turn data into music](https://twotone.io/)
 * [self service app hosting zubairq/pilot](https://github.com/zubairq/pilot)
 * [Real love stories](https://aeon.co/essays/how-emotionally-focused-couple-therapy-can-help-love-last)
