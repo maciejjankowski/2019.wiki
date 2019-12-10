@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [2020: THINGS YOU SHOULD READ TO BECOME A BETTER HUMAN & DEVELOPER](https://dottedsquirrel.com/everything-else/2020-reading-list-for-developers/)
 * [fold dom like paper](https://oridomi.com/#demos)
 * [paper folding CodePen Home](https://codepen.io/nDav/pen/YyJvNN)
 * [paper folding animation Xprimiendo](https://xprimiendo.com/en/paper-folding-animation-using-only-css/)
