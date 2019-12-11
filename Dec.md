@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [DrumBot: your real-time ML drummer](https://magenta.tensorflow.org/drumbot)
 * [TahaSh/vue-forum-app](https://github.com/TahaSh/vue-forum-app)
 * [2020: THINGS YOU SHOULD READ TO BECOME A BETTER HUMAN & DEVELOPER](https://dottedsquirrel.com/everything-else/2020-reading-list-for-developers/)
 * [fold dom like paper](https://oridomi.com/#demos)
