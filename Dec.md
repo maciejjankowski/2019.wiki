@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [A guide to Web Scraping without getting blocked in 2020](https://www.scrapingbee.com/blog/web-scraping-without-getting-blocked/)
 * [Adventures with Dockerised Headed Chrome, Extensions and Selenium-python](https://tech.ovoenergy.com/adventures-with-dockerised-headed-chrome-extensions-and-selenium-python/)
 * [DrumBot: your real-time ML drummer](https://magenta.tensorflow.org/drumbot)
 * [TahaSh/vue-forum-app](https://github.com/TahaSh/vue-forum-app)
