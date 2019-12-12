@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Fully Remote Companies](https://remotemasters.dev/fully-remote-companies)
 * [Scottish Book](https://en.wikipedia.org/wiki/Scottish_Book)
 * [The Art of Bargaining, Positional vs Interest-Based Negotiation](https://f3fundit.com/the-art-of-bargaining-positional-vs-interest-based-negotiation/)
 * [My Bootstrapped Micro-Startup got acquired for $22k](https://mohddanish.me/my-bootstrapped-micro-startup-got-acquired-for-usd22k-10)
