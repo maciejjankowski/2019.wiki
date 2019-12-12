@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [My Bootstrapped Micro-Startup got acquired for $22k](https://mohddanish.me/my-bootstrapped-micro-startup-got-acquired-for-usd22k-10)
 * [Things end users care about but programmers don't](https://instadeq.com/blog/posts/things-end-users-care-about-but-programmers-dont/)
 * [API Practices If You Hate Your Customers](https://queue.acm.org/detail.cfm?ref=rss&id=3375635)
 * [DART PAD - Dart Playground](https://dartpad.dev/)
