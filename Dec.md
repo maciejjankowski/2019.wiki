@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Flutter: the first UI platform designed for ambient computing](https://developers.googleblog.com/2019/12/flutter-ui-ambient-computing.html)
 * [PENCIL PROJECT](https://pencil.evolus.vn/)
 * [Fully Remote Companies](https://remotemasters.dev/fully-remote-companies)
 * [Scottish Book](https://en.wikipedia.org/wiki/Scottish_Book)
