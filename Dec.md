@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Things end users care about but programmers don't](https://instadeq.com/blog/posts/things-end-users-care-about-but-programmers-dont/)
 * [API Practices If You Hate Your Customers](https://queue.acm.org/detail.cfm?ref=rss&id=3375635)
 * [DART PAD - Dart Playground](https://dartpad.dev/)
 * [INTRO TO WEB DEV](https://btholt.github.io/intro-to-web-dev-v2/)
