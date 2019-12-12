@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [API Practices If You Hate Your Customers](https://queue.acm.org/detail.cfm?ref=rss&id=3375635)
 * [DART PAD - Dart Playground](https://dartpad.dev/)
 * [INTRO TO WEB DEV](https://btholt.github.io/intro-to-web-dev-v2/)
 * [A guide to Web Scraping without getting blocked in 2020](https://www.scrapingbee.com/blog/web-scraping-without-getting-blocked/)
