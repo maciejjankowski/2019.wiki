@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [PENCIL PROJECT](https://pencil.evolus.vn/)
 * [Fully Remote Companies](https://remotemasters.dev/fully-remote-companies)
 * [Scottish Book](https://en.wikipedia.org/wiki/Scottish_Book)
 * [The Art of Bargaining, Positional vs Interest-Based Negotiation](https://f3fundit.com/the-art-of-bargaining-positional-vs-interest-based-negotiation/)
