@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [using-clojure-for-web-apps](https://github.com/tbsschroeder/using-clojure-for-web-apps)
 * [Flutter: the first UI platform designed for ambient computing](https://developers.googleblog.com/2019/12/flutter-ui-ambient-computing.html)
 * [PENCIL PROJECT](https://pencil.evolus.vn/)
 * [Fully Remote Companies](https://remotemasters.dev/fully-remote-companies)
