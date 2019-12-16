@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Celerio code generation](http://www.jaxio.com/)
 * [Exciting Features - Spring Boot, Spring Data, …](https://projects.spring.io/spring-roo/)
 * [Introduction](https://portofino.manydesigns.com/en/docs/reference/introduction)
 * [electronics las JeffJeffGlassGlass](https://jeff.glass/2019/12/01/electronics-lab-tools/)
