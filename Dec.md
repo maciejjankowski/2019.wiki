@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [joelsernamoreno/badusb_sd_wifi](https://github.com/joelsernamoreno/badusb_sd_wifi)
 * [Celerio code generation](http://www.jaxio.com/)
 * [Exciting Features - Spring Boot, Spring Data, …](https://projects.spring.io/spring-roo/)
 * [Introduction](https://portofino.manydesigns.com/en/docs/reference/introduction)
