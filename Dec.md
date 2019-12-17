@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [The making of a LED display](https://medium.com/tictail/the-making-of-a-led-tv-5ca3c35398a5)
 * [LED lighting panels hzeller/rpi-rgb-led-matrix](https://github.com/hzeller/rpi-rgb-led-matrix/blob/master/README.md)
 * [Microbrowsers Are Everywhere](https://24ways.org/2019/microbrowsers-are-everywhere/)
 * [Efficient IoT with the ESP8266, Protocol Buffers, Grafana, Go, and Kubernetes](https://medium.com/grpc/efficient-iot-with-the-esp8266-protocol-buffers-grafana-go-and-kubernetes-a2ae214dbd29)
