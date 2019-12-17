@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Microbrowsers Are Everywhere](https://24ways.org/2019/microbrowsers-are-everywhere/)
 * [Efficient IoT with the ESP8266, Protocol Buffers, Grafana, Go, and Kubernetes](https://medium.com/grpc/efficient-iot-with-the-esp8266-protocol-buffers-grafana-go-and-kubernetes-a2ae214dbd29)
 * [rich text to markdown](http://markitdown.medusis.com/)
 * [joelsernamoreno/badusb_sd_wifi](https://github.com/joelsernamoreno/badusb_sd_wifi)
