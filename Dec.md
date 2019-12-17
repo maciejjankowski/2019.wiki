@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Alva: Create a Component](https://meetalva.io/doc/docs/guides-dev/create-pattern.html?cu8xee6iga-enabled=true&lyzivvwz-f-enabled=true&o5urklncrv-enabled=true&qcjb-snrrm-enabled=true&guides-enabled=true&eoyz_yluqa-enabled=true&contributing-enabled=true&guides-dev-enabled=true)
 * [Create better Design Systems](https://patternplate.github.io/)
 * [Code with Design — How we Built a Tool to Export React Prototypes from Sketch](https://medium.com/tictail/code-with-design-how-we-built-a-tool-to-export-react-prototypes-from-sketch-c8d0c23e8126)
 * [The making of a LED display](https://medium.com/tictail/the-making-of-a-led-tv-5ca3c35398a5)
