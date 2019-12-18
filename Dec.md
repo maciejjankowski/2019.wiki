@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [How Two Friends Quit Their Jobs And Built A $1.2M/Year Blogging Course Business](https://www.starterstory.com/create-and-go)
 * [Writing web-based interactive fiction with ink](https://www.inklestudios.com/ink/web-tutorial/)
 * https://github.com/z0h4n/react-seven-segment-display
 * [Android face recognition wangjiangyong/tflite_android_facedemo](https://github.com/wangjiangyong/tflite_android_facedemo)
