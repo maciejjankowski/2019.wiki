@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* https://github.com/z0h4n/react-seven-segment-display
 * [Android face recognition wangjiangyong/tflite_android_facedemo](https://github.com/wangjiangyong/tflite_android_facedemo)
 * [Ask HN: CS, still a good career in 3-5 years? | Hacker News](https://news.ycombinator.com/item?id=21815123)
 * [Ask HN: How Can I Learn Music Theory | Hacker News](https://news.ycombinator.com/item?id=21822225)
