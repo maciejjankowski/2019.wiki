@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Ask HN: How Can I Learn Music Theory | Hacker News](https://news.ycombinator.com/item?id=21822225)
 * [Alva: Create a Component](https://meetalva.io/doc/docs/guides-dev/create-pattern.html?cu8xee6iga-enabled=true&lyzivvwz-f-enabled=true&o5urklncrv-enabled=true&qcjb-snrrm-enabled=true&guides-enabled=true&eoyz_yluqa-enabled=true&contributing-enabled=true&guides-dev-enabled=true)
 * [Create better Design Systems](https://patternplate.github.io/)
 * [Code with Design — How we Built a Tool to Export React Prototypes from Sketch](https://medium.com/tictail/code-with-design-how-we-built-a-tool-to-export-react-prototypes-from-sketch-c8d0c23e8126)
