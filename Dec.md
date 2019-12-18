@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Writing web-based interactive fiction with ink](https://www.inklestudios.com/ink/web-tutorial/)
 * https://github.com/z0h4n/react-seven-segment-display
 * [Android face recognition wangjiangyong/tflite_android_facedemo](https://github.com/wangjiangyong/tflite_android_facedemo)
 * [Ask HN: CS, still a good career in 3-5 years? | Hacker News](https://news.ycombinator.com/item?id=21815123)
