@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Ask HN: CS, still a good career in 3-5 years? | Hacker News](https://news.ycombinator.com/item?id=21815123)
 * [Ask HN: How Can I Learn Music Theory | Hacker News](https://news.ycombinator.com/item?id=21822225)
 * [Alva: Create a Component](https://meetalva.io/doc/docs/guides-dev/create-pattern.html?cu8xee6iga-enabled=true&lyzivvwz-f-enabled=true&o5urklncrv-enabled=true&qcjb-snrrm-enabled=true&guides-enabled=true&eoyz_yluqa-enabled=true&contributing-enabled=true&guides-dev-enabled=true)
 * [Create better Design Systems](https://patternplate.github.io/)
