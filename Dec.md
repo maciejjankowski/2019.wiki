@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Open vs Closed pipes (Flutes vs Clarinets)](http://newt.phys.unsw.edu.au/jw/flutes.v.clarinets.html)
 * [30 things to stop doing to yourself KickVick](http://www.kickvick.com/live-yourself/)
 * [The 4 Phases of Online Blogging Success: Poop to Profits](https://createandgo.com/blogging-success-phases/)
 * [How Two Friends Quit Their Jobs And Built A $1.2M/Year Blogging Course Business](https://www.starterstory.com/create-and-go)
