@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Install EPSON TM-T88V printer with CUPS in Raspberry pi 3](https://raspberrypi.stackexchange.com/questions/82426/install-epson-tm-t88v-printer-with-cups-in-raspberry-pi-3)
 * [PILE - An Uncoventional WordPress Portfolio Theme](https://themeforest.net/item/pile-an-uncoventional-wordpress-portfolio-theme/8989183)
 * [Vipassana Spis treści](https://pallava.dhamma.org/pl/)
 * [Open vs Closed pipes (Flutes vs Clarinets)](http://newt.phys.unsw.edu.au/jw/flutes.v.clarinets.html)
