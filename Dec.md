@@ -10,6 +10,11 @@
 
 
 ## Worth checking:
+* https://github.com/sherlock-project/sherlock
+* https://axidraw.com/
+* https://www.happyhues.co/
+* https://www.brachiograph.art/
+* https://news.ycombinator.com/item?id=20914236
 * https://0a.io/chapter1/calculus-explained.html
 * [Install EPSON TM-T88V printer with CUPS in Raspberry pi 3](https://raspberrypi.stackexchange.com/questions/82426/install-epson-tm-t88v-printer-with-cups-in-raspberry-pi-3)
 * [PILE - An Uncoventional WordPress Portfolio Theme](https://themeforest.net/item/pile-an-uncoventional-wordpress-portfolio-theme/8989183)
