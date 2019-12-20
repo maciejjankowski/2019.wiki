@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [detecting liars by walk and gestures](https://arxiv.org/abs/1912.06874)
 * [ESP8266 as a microcontroller (serial)](https://tttapa.github.io/ESP8266/Chap04%20-%20Microcontroller.html)
 * [Put your diet on autopilot](https://www.eatthismuch.com/)
 * https://github.com/sherlock-project/sherlock
