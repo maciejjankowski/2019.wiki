@@ -10,7 +10,7 @@
 
 
 ## Worth checking:
-* [ESP8266 as a microcontroller](https://tttapa.github.io/ESP8266/Chap04%20-%20Microcontroller.html)
+* [ESP8266 as a microcontroller (serial)](https://tttapa.github.io/ESP8266/Chap04%20-%20Microcontroller.html)
 * [Put your diet on autopilot](https://www.eatthismuch.com/)
 * https://github.com/sherlock-project/sherlock
 * https://axidraw.com/
