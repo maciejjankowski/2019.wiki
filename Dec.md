@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Put your diet on autopilot](https://www.eatthismuch.com/)
 * https://github.com/sherlock-project/sherlock
 * https://axidraw.com/
 * https://www.happyhues.co/
