@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* https://shapeshed.com/jq-json/
 * [MIDI transmission over wifi with ESP8266](https://forum.arduino.cc/index.php?topic=504714.0)
 * [Turn your idea into
 a working product](https://www.saasforge.dev/)
