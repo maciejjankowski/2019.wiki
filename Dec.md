@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython/blob/master/README.md#-first-things-first-)
 * https://shapeshed.com/jq-json/
 * [MIDI transmission over wifi with ESP8266](https://forum.arduino.cc/index.php?topic=504714.0)
 * [Turn your idea into
