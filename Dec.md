@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [curated list of awesome framework-agnostic standalone web components](https://github.com/davatron5000/awesome-standalones)
 * [Open-source illustrations for every project you can imagine and create](https://undraw.co/)
 * [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython/blob/master/README.md#-first-things-first-)
 * https://shapeshed.com/jq-json/
