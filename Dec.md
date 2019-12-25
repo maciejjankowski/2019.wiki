@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Open-source illustrations for every project you can imagine and create](https://undraw.co/)
 * [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython/blob/master/README.md#-first-things-first-)
 * https://shapeshed.com/jq-json/
 * [MIDI transmission over wifi with ESP8266](https://forum.arduino.cc/index.php?topic=504714.0)
