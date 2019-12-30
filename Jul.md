@@ -41,4 +41,4 @@
 * [The healing power of gardens](https://www.nytimes.com/2019/04/18/opinion/sunday/oliver-sacks-gardens.html)
 * [zip bomb](https://en.wikipedia.org/wiki/Zip_bomb)
 
-### [[June]]
+### [[Jun]]
