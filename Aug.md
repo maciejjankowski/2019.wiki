@@ -1,6 +1,5 @@
 ## [[Home]]
-## [[Sep]]
-### [[July]]
+## [[Sep]] | [[Jul]]
 ### [[Blog Videos]]
 ### [[Management 3.0]]
 ### [[Pet projects]]
