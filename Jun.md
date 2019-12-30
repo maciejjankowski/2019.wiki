@@ -1,5 +1,5 @@
 # [[Objectives]]
-# [[July]]
+# [[Jul]]
 ## [Projects](https://github.com/maciejjankowski/2019/projects)
 * [Vlog](https://github.com/maciejjankowski/2019/projects/10)
 * [Lunchbot](https://github.com/maciejjankowski/2019/projects/5)
