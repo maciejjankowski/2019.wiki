@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Get started with the USB Accelerator](https://coral.ai/docs/accelerator/get-started/#requirements)
 * [YOLO + AI STICK ccrisan/motioneyeos](https://github.com/ccrisan/motioneyeos/issues/1505)
 * [curated list of awesome framework-agnostic standalone web components](https://github.com/davatron5000/awesome-standalones)
 * [Open-source illustrations for every project you can imagine and create](https://undraw.co/)
