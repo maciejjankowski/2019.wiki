@@ -10,6 +10,8 @@
 
 
 ## Worth checking:
+* [Tinker With a Neural Network Right Here in Your Browser.
+Don’t Worry, You Can’t Break It. We Promise.](https://playground.tensorflow.org)
 * [Machine Learning](https://developers.google.com/machine-learning/crash-course)
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
 * [Object detection and image classification with Google Coral USB Accelerator](https://www.pyimagesearch.com/2019/05/13/object-detection-and-image-classification-with-google-coral-usb-accelerator/)
