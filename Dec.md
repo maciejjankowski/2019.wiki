@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Machine Learning](https://developers.google.com/machine-learning/crash-course)
 * [Teachable Machine](https://teachablemachine.withgoogle.com/)
 * [Object detection and image classification with Google Coral USB Accelerator](https://www.pyimagesearch.com/2019/05/13/object-detection-and-image-classification-with-google-coral-usb-accelerator/)
 * [Get started with the USB Accelerator](https://coral.ai/docs/accelerator/get-started/#requirements)
