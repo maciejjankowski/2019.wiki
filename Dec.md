@@ -10,6 +10,7 @@
 
 
 ## Worth checking:
+* [Object detection and image classification with Google Coral USB Accelerator](https://www.pyimagesearch.com/2019/05/13/object-detection-and-image-classification-with-google-coral-usb-accelerator/)
 * [Get started with the USB Accelerator](https://coral.ai/docs/accelerator/get-started/#requirements)
 * [YOLO + AI STICK ccrisan/motioneyeos](https://github.com/ccrisan/motioneyeos/issues/1505)
 * [curated list of awesome framework-agnostic standalone web components](https://github.com/davatron5000/awesome-standalones)
