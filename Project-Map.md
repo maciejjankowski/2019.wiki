@@ -1,4 +1,4 @@
-![Project Map](project_map.svg)
+![Project Map](diagram.svg)
 [generated from](https://www.diagram.codes/d/tree-left-to-right)
 
 ```
@@ -10,9 +10,10 @@ alias sip="Sklejka i przyjaciele"
 alias l2c="learn to code"
 alias art="Artystyczne"
 alias mvp="Projekty eksperymentalne"
-alias hardware="Hardware"
+alias hardware="Hardware" 
 
-p->l2c, salinger, sip, upt, art, mvp, hardware
+
+p->l2c, salinger, sip, upt, art,hardware,  mvp, others
 
 salinger->www
 salinger->oferia ext
@@ -23,6 +24,7 @@ l2c->pizza dreams mvp
 #l2c->talentuno, training workshop
 
 sip->led signs
+led signs->cc_logo, tęcza, matka boska
 sip->led wallpaper
 
 hardware->led signs
@@ -35,7 +37,7 @@ art->waw_icons
 #art->led eye stim
 
 mvp->cloudsound
-#mvp->szperalnia_vintage, rekrutacja
+#mvp->szperalnia_vintage, rekrutacja, nord drum
 
 hardware->student counter
 hardware->lunch notification
@@ -44,16 +46,16 @@ upt->led signs
 
 # upt->plywood 4 retail, portfel
 
-alias o="others"
-o->chamski_trener
-o->sketchnoting email course
-o->stickwallet
-o->rms
-o->music_reporter
-o->matka_boska
-o->chill_zone_kwiatałka_głośnik
-o->chakra_tuner
-o->500
-o->sobieski
+
+others->chamski_trener
+others->sketchnoting email course
+others->stickwallet
+others->rms
+others->music_reporter
+others->matka_boska
+others->chill_zone_kwiatałka_głośnik
+others->chakra_tuner
+others->500
+others->sobieski
 
 ```
