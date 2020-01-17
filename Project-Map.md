@@ -34,8 +34,8 @@ art->waw_icons
 #art->pov led bar
 #art->led eye stim
 
-mvp->clouds
-#mvp->szperalnia, rekrutacja
+mvp->cloudsound
+#mvp->szperalnia_vintage, rekrutacja
 
 hardware->student counter
 hardware->lunch notification
@@ -43,4 +43,17 @@ hardware->lunch notification
 upt->led signs
 
 # upt->plywood 4 retail, portfel
+
+alias o="others"
+o->chamski_trener
+o->sketchnoting email course
+o->stickwallet
+o->rms
+o->music_reporter
+o->matka_boska
+o->chill_zone_kwiatałka_głośnik
+o->chakra_tuner
+o->500
+o->sobieski
+
 ```
