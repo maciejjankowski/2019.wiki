@@ -1,4 +1,4 @@
-![Project Map](diagram.svg)
+![Project Map](project_map.svg)
 [generated from](https://www.diagram.codes/d/tree-left-to-right)
 
 ```
