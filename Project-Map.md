@@ -56,6 +56,6 @@ others->matka_boska
 others->chill_zone_kwiatałka_głośnik
 others->chakra_tuner
 others->500
-others->sobieski
+others->sobieski phone case
 
 ```
