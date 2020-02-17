@@ -10,10 +10,11 @@ alias sip="Sklejka i przyjaciele"
 alias l2c="learn to code"
 alias art="Artystyczne"
 alias mvp="Projekty eksperymentalne"
-alias hardware="Hardware" 
+alias hardware="Hardware"
+alias o="others"
 
 
-p->l2c, salinger, sip, upt, art,hardware,  mvp, others
+p->l2c, salinger, sip, upt, art,hardware,  mvp, o
 
 salinger->www
 salinger->oferia ext
@@ -24,7 +25,7 @@ l2c->pizza dreams mvp
 #l2c->talentuno, training workshop
 
 sip->led signs
-led signs->cc_logo, tęcza, matka boska
+led signs->cc_logo, tęcza, m.b.
 sip->led wallpaper
 
 hardware->led signs
@@ -47,15 +48,15 @@ upt->led signs
 # upt->plywood 4 retail, portfel
 
 
-others->chamski_trener
-others->sketchnoting email course
-others->stickwallet
-others->rms
-others->music_reporter
-others->matka_boska
-others->chill_zone_kwiatałka_głośnik
-others->chakra_tuner
-others->500
-others->sobieski phone case
+o->sketchnoting email course
+o->chamski_trener
+o->stickywallet
+o->RMS
+o->music_reporter_bag
+o->matka_boska
+o->chill_zone_kwiatałka_głośnik
+o->chakra_tuner
+o->500
+o->sobieski phone case
 
 ```
