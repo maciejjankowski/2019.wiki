@@ -1,4 +1,10 @@
 ![Project Map](project_map.svg)
+
+* Chakra tuner app https://glitch.com/edit/#!/mercury-earthquake
+* nd2 patch editor https://gist.github.com/maciejjankowski/b43d7552df3439afb8092bf87ab5d6e6
+
+
+
 [generated from](https://www.diagram.codes/d/tree-left-to-right)
 
 ```
