@@ -12,3 +12,4 @@
 * [x] [bookmarklet to create links in markdown](https://jsbin.com/cononib/1/edit?html,js,output) -> [slides for bookmarklet](https://slides.com/maciejjankowski/bookmarklets)
 * [ ] https://www.instructables.com/id/Face-and-Eye-Detection-With-Raspberry-Pi-Zero-and-/
 * [ ] https://www.pyimagesearch.com/2018/09/26/install-opencv-4-on-your-raspberry-pi/
+* [ ] BEST CHROME EXTENSIONS - https://blog.maskys.com/my-best-chrome-extensions/
