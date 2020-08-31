@@ -18,43 +18,45 @@ alias art="Artystyczne"
 alias mvp="Projekty eksperymentalne"
 alias hardware="Hardware"
 alias o="others"
+alias salinger="Salinger"
 
 
-p->l2c, salinger, sip, upt, art,hardware,  mvp, o
+p->l2c, salinger, sip, upt, art, hardware, mvp, o
 
 salinger->www
-salinger->oferia ext
+salinger->oferia_ext
 salinger->ngo
 
-#l2c->bydle app
-l2c->pizza dreams mvp
-#l2c->talentuno, training workshop
+l2c->bydle_app
+l2c->pizza_dreams_mvp
+l2c->talentuno, training_workshop
 
-sip->led signs
-led signs->cc_logo, tęcza, m.b.
-sip->led wallpaper
 
-hardware->led signs
+sip->led_signs
+sip->led_wallpaper
+
+led_signs->cc_logo, tęcza, mboska
+hardware->led_signs
 
 art->waw_icons
-#art->multi osc
-#art->led balls
-#art->music interactive installation
-#art->pov led bar
-#art->led eye stim
+art->multi_osc
+art->led_balls
+art->music_interactive_installation
+art->pov_led_bar
+art->led_eye_stim
 
 mvp->cloudsound
-#mvp->szperalnia_vintage, rekrutacja, nord drum
+mvp->szperalnia_vintage, rekrutacja, nord_drum
 
-hardware->student counter
-hardware->lunch notification
+hardware->student_counter
+hardware->lunch_notification
 
-upt->led signs
+upt->led_signs
 
-# upt->plywood 4 retail, portfel
+upt->plywood_4_retail, portfel
 
 
-o->sketchnoting email course
+o->sketchnoting_email_course
 o->chamski_trener
 o->stickywallet
 o->RMS
@@ -63,6 +65,6 @@ o->matka_boska
 o->chill_zone_kwiatałka_głośnik
 o->chakra_tuner
 o->500
-o->sobieski phone case
+o->sobieski_phone_case
 
 ```
