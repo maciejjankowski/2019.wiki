@@ -1,3 +1,5 @@
+Stowarzyszenia, hajsy, granty, etc.
+
 * https://poradnik.ngo.pl/jak-zalozyc-stowarzyszenie-krok-po-kroku
 * [konkursy ngo](https://fundusze.ngo.pl/aktualne?page=1&cats[464]=499)
 * [jak napisać dobry wniosek](https://wydarzenia.ngo.pl/292162-scwo-szkolenie-male-dotacje-jak-napisac-dobry-wniosek.html)
