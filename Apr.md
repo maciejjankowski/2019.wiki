@@ -1,60 +1,83 @@
-## [[May]] | [[Mar]]
+# Apr 2019
 
-# Highlights
-* [[Blog Videos]]
-* **[[Install YOLO with  OpenCV]]**
-* **[py waw 85 AI + python = music](https://slides.com/maciejjankowski/py-waw-85-ai-python-music)**
-* **[face music](https://github.com/maciejjankowski/face-music/)**
-* **[[AI Music]]**
-* **[LEt's play a game](https://github.com/maciejjankowski/lets-play-a-game/tree/master)**
-* **[learn to code - hyperintensive crash course](https://github.com/maciejjankowski/learn-to-code/wiki)**
+52 links - Work 17 · Music 15 · Fun 2 · Life 18
 
-## the rest
-* [musenet - AI composing](https://openai.com/blog/musenet/#try)
-* [empress effects midi cable schematics](https://empresseffects.freshdesk.com/support/solutions/articles/1000229541-i-want-to-use-midi-with-your-midi-enabled-pedals-but-i-don-t-want-to-buy-the-midibox-what-are-my-op)
-* [MIDI TRS schematics](http://midibox.org/forums/topic/20709-effect-pedal-midi-on-a-jacksolved/)
-* http://www.sideprojectbook.com/
-* https://en.m.wikipedia.org/wiki/Multiplicative_calculus#General_theory_of_non-Newtonian_calculus
-* https://code.fb.com/ai-research/wav2letter/
-* https://news.ycombinator.com/item?id=18733535
-* https://github.com/mahmoud/awesome-python-applications
-* https://stripe.com/atlas/guides/landing-page-copy
-* https://opencurriculum.org/5567/transposing-instruments/
-* https://news.ycombinator.com/item?id=18756500
-* https://www.theguardian.com/lifeandstyle/2018/dec/26/relax-life-changing-how-to-find-comfort-zone
-* https://mobile.abc.net.au/news/2019-01-02/inside-the-new-sobriety-start-ups-shaking-the-12-step-model/10671650?pfmredir=sm
-* https://medium.freecodecamp.org/how-our-test-data-generator-makes-fake-data-look-real-ace01c5bde4a
-* https://medium.com/personal-growth/how-to-boost-your-productivity-with-benjamin-franklins-powerful-strategy-43bf0ee0f6d6
-* https://news.ycombinator.com/item?id=19120208
-* http://www.bbc.com/travel/story/20190207-asias-dead-lake-where-boats-cant-float
-* https://medium.com/@jimgreer/we-also-failed-to-build-a-billion-dollar-company-b7a2aab742cf
-* **https://news.ycombinator.com/item?id=19113628**
-* https://medium.com/@vvecsei/fighting-the-surveillance-economy-a-practical-guide-for-individuals-and-companies-cb9719fe1098
-* https://www.esquire.com/uk/latest-news/a25651175/the-other-side-of-paradise-how-i-left-a-buddhist-retreat-in-handcuffs/
-* https://www.happierhuman.com/happiness-is-not-hedonism/
-* https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/
-* [Count to Five](https://www.tandfonline.com/doi/full/10.1080/02791072.2019.1580804)
-* https://qz.com/1569158/neuroscientists-read-unconscious-brain-activity-to-predict-decisions/
-* https://pedals.thedelimagazine.com/the-16-best-glitch-stutter-granular-pedals/
-* https://puredata.info/downloads/particlechamber
-* https://pl.pinterest.com/madteagarden80/ceramic-clay-musical-instruments/?amp_client_id=CLIENT_ID(_)&mweb_unauth_id=%7B%7Bdefault.session%7D%7D
-* https://www.soundonsound.com/techniques/gain-staging-your-daw-software
-* https://www.mindvalley.com/ferocity/masterclass?PSubscriptionID=&OrderID=&msk=&layout=plain
-* https://www.elektronauts.com/t/replicating-the-tanzbar-clap/7898/15
-* https://news.ycombinator.com/item?id=18746881
-* https://thoughtbot.com/blog/a-tmux-crash-course
-* http://www.pcbheaven.com/circuitpages/Resistance_Touch_Button/
-* http://www.datastuff.tech/data-science/3-machine-learning-books-that-helped-me-level-up-as-a-data-scientist/
-* https://www.inc.com/jeff-haden/heres-how-google-knows-in-less-than-5-minutes-if-someone-is-a-great-leader.html
-* https://pl.mouser.com/m_new/Intel/intel-realsense-camera-t265/
-* [fix cheap usb midi cable](http://www.arvydas.co.uk/2013/07/cheap-usb-midi-cable-some-self-assembly-may-be-required/)
-* [you cannot change anyone](https://theascent.pub/you-cannot-change-anyone-this-is-why-f23ccc7ecf27?source=friends_link&sk=ba9713bce7ab05d41028ebfe36c0979e&gi=6670023cbde9)
-* [the healing power of gardens](https://www.nytimes.com/2019/04/18/opinion/sunday/oliver-sacks-gardens.html)
-* [mozi - no agression but universal love](http://www.chinatoday.com.cn/ctenglish/se/txt/2011-08/04/content_381521.htm)
-* [How to deliver negative feedback in a constructive way](https://medium.com/s/please-advise/the-essential-guide-to-difficult-conversations-41f736e63ccf)
-* [achieve your goals with personal retreat](https://www.youtube.com/watch?time_continue=1321&v=UmhXHvGla4A)
-* [spotify and discover - making money](https://www.stevebenjamins.com/blog/spotify-and-discover-weekly)
-* [alternative musical keyboards 1](https://dualo.org/du-touch-s/)
-* [alternative musical keyboards 2](https://en.wikipedia.org/wiki/Thummer_keyboard)
-* [why birds migrate](https://www.quantamagazine.org/a-thermodynamic-answer-to-why-birds-migrate-20180507/)
-* [code Avengers: planning, flowcharts](https://www.codeavengers.com/notes/planning/flowcharts)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **B** [Awesome Python Applications](https://github.com/mahmoud/awesome-python-applications) - Curated list of high-quality open-source Python applications demonstrating real-world production usage and patterns.  · [#python](Index-by-Tag#python) [#open-source](Index-by-Tag#open-source) [#software](Index-by-Tag#software) · [M](For-Maciek)
+* **B** [wav2letter++: Facebook's Speech Recognition System](https://code.fb.com/ai-research/wav2letter/) - Facebook's state-of-the-art fully convolutional speech recognition system and flashlight machine learning library.  · [#speech-recognition](Index-by-Tag#speech-recognition) [#machine-learning](Index-by-Tag#machine-learning) [#open-source](Index-by-Tag#open-source)
+* **B** [Intel RealSense T265 Camera](https://pl.mouser.com/m_new/Intel/intel-realsense-camera-t265/) - Visual inertial tracking camera for building gesture recognition, motion capture, and robotic vision systems.  · [#computer-vision](Index-by-Tag#computer-vision) [#hardware](Index-by-Tag#hardware) [#ai](Index-by-Tag#ai) · [M](For-Maciek)
+* **B** [How Google Identifies Great Leaders](https://www.inc.com/jeff-haden/heres-how-google-knows-in-less-than-5-minutes-if-someone-is-a-great-leader.html) - Google's research-backed framework using five simple questions to spot top leaders in under five minutes.  · [#leadership](Index-by-Tag#leadership) [#hiring](Index-by-Tag#hiring) [#team-building](Index-by-Tag#team-building)
+* **B** [SideProject Book: 39 Bootstrapped Side Projects](http://www.sideprojectbook.com/) - Curated collection of bootstrapped side projects showing revenue models, strategies, and lessons learned.  · [#entrepreneurship](Index-by-Tag#entrepreneurship) [#side-projects](Index-by-Tag#side-projects) [#bootstrap](Index-by-Tag#bootstrap) · [M](For-Maciek)
+* **B** [How to Deliver Constructive Feedback in Difficult Situations](https://medium.com/s/please-advise/the-essential-guide-to-difficult-conversations-41f736e63ccf) - Guide to delivering critical feedback with empathy and clarity in professional workplace relationships.  · [#communication](Index-by-Tag#communication) [#feedback](Index-by-Tag#feedback) [#business](Index-by-Tag#business)
+* **B** [Fighting the Surveillance Economy: A Practical Guide](https://medium.com/@vvecsei/fighting-the-surveillance-economy-a-practical-guide-for-individuals-and-companies-cb9719fe1098) - Practical guide to opting out of surveillance capitalism with alternative services and strategies.  · [#privacy](Index-by-Tag#privacy) [#surveillance](Index-by-Tag#surveillance) [#digital-security](Index-by-Tag#digital-security)
+* **B** [We Also Failed to Build a Billion Dollar Company](https://medium.com/@jimgreer/we-also-failed-to-build-a-billion-dollar-company-b7a2aab742cf) - Founder's candid postmortem on building a high-potential company that didn't reach unicorn status.  · [#startups](Index-by-Tag#startups) [#failure-analysis](Index-by-Tag#failure-analysis) [#entrepreneurship](Index-by-Tag#entrepreneurship) · [M](For-Maciek)
+* **B** [Ask HN: How to Shadow a CEO?](https://news.ycombinator.com/item?id=18733535) - Hacker News discussion with advice on shadowing executives to learn business and decision-making.  · [#career](Index-by-Tag#career) [#mentorship](Index-by-Tag#mentorship) [#leadership](Index-by-Tag#leadership)
+* **B** [A tmux Crash Course](https://thoughtbot.com/blog/a-tmux-crash-course) - Comprehensive guide to tmux for terminal productivity: pane management, windows, and navigation.  · [#terminal](Index-by-Tag#terminal) [#tmux](Index-by-Tag#tmux) [#development-tools](Index-by-Tag#development-tools) · [M](For-Maciek)
+* **B** [Ask HN: What Company Environment Has Enabled Your Best Work?](https://news.ycombinator.com/item?id=19120208) - Hacker News thread exploring which company cultures and team dynamics enable best performance.  · [#career](Index-by-Tag#career) [#work-environment](Index-by-Tag#work-environment) [#culture](Index-by-Tag#culture)
+* **B** [How Our Test Data Generator Makes Fake Data Look Real](https://medium.freecodecamp.org/how-our-test-data-generator-makes-fake-data-look-real-ace01c5bde4a) - Tool for generating realistic test data that mimics production datasets for software testing.  · [#testing](Index-by-Tag#testing) [#data-generation](Index-by-Tag#data-generation) [#development](Index-by-Tag#development) · [M](For-Maciek)
+* **B** [Learn to Code: Python Crash Course](https://github.com/maciejjankowski/learn-to-code/wiki) - Maciej Jankowski's condensed Python tutorial and educational resource for programming basics.  · [#python](Index-by-Tag#python) [#tutorial](Index-by-Tag#tutorial) [#learning](Index-by-Tag#learning)
+* **B** [Writing Copy for Landing Pages](https://stripe.com/atlas/guides/landing-page-copy) - Stripe's guide to writing persuasive landing page copy that converts visitors to customers.  · [#copywriting](Index-by-Tag#copywriting) [#landing-pages](Index-by-Tag#landing-pages) [#conversion](Index-by-Tag#conversion)
+* **C** [Hacker News Discussion (Item #19113628)](https://news.ycombinator.com/item?id=19113628**) - (unverified - page not reachable)  · [#hacker-news](Index-by-Tag#hacker-news) [#discussion](Index-by-Tag#discussion) [#community](Index-by-Tag#community) · `dead`
+* **D** [3 Machine Learning Books That Helped Me Level Up](http://www.datastuff.tech/data-science/3-machine-learning-books-that-helped-me-level-up-as-a-data-scientist/) - (unverified - page not reachable)  · [#machine-learning](Index-by-Tag#machine-learning) [#data-science](Index-by-Tag#data-science) [#books](Index-by-Tag#books)
+* **D** [Planning and Flowcharts](https://www.codeavengers.com/notes/planning/flowcharts) - (unverified - page not reachable)  · [#planning](Index-by-Tag#planning) [#flowcharts](Index-by-Tag#flowcharts) [#design](Index-by-Tag#design)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Face Music: AI Music Generation from Facial Features](https://github.com/maciejjankowski/face-music/) - Maciej Jankowski's project combining face detection with music synthesis using Python and OpenCV.  · [#music](Index-by-Tag#music) [#computer-vision](Index-by-Tag#computer-vision) [#python](Index-by-Tag#python)
+* **A** [AI + Python = Music! — PyWaw Talk](https://slides.com/maciejjankowski/py-waw-85-ai-python-music) - Maciej Jankowski's presentation combining computer vision (OpenCV), Python, and music synthesis.  · [#music](Index-by-Tag#music) [#python](Index-by-Tag#python) [#computer-vision](Index-by-Tag#computer-vision)
+* **A** [MuseNet: AI Music Composition Tool](https://openai.com/blog/musenet/#try) - OpenAI's MuseNet AI model for composing music across multiple styles with instrument control.  · [#ai](Index-by-Tag#ai) [#music](Index-by-Tag#music) [#composition](Index-by-Tag#composition) · [M](For-Maciek) · [archived](https://web.archive.org/web/20230224185127/https://openai.com/blog/musenet/)
+* **B** [Transposing Instruments](https://opencurriculum.org/5567/transposing-instruments/) - Educational guide explaining what transposing instruments are, their purpose, and practical examples.  · [#music-theory](Index-by-Tag#music-theory) [#instruments](Index-by-Tag#instruments) [#transposition](Index-by-Tag#transposition) · [M](For-Maciek)
+* **B** [Dualo du-touch S: Electronic Musical Instrument](https://dualo.org/du-touch-s/) - Alternative music keyboard with visual logic interface, custom sound banks, and integrated looper.  · [#music-gear](Index-by-Tag#music-gear) [#keyboards](Index-by-Tag#keyboards) [#synth](Index-by-Tag#synth) · [M](For-Maciek)
+* **B** [How Spotify Earns Me $400 / Month](https://www.stevebenjamins.com/blog/spotify-and-discover-weekly) - Case study on generating passive income through Spotify playlists and Discover Weekly placements.  · [#music-monetization](Index-by-Tag#music-monetization) [#spotify](Index-by-Tag#spotify) [#passive-income](Index-by-Tag#passive-income) · [M](For-Maciek)
+* **B** [The Best Glitch, Stutter, and Granular Effect Pedals](https://pedals.thedelimagazine.com/the-16-best-glitch-stutter-granular-pedals/) - Curated 2024 guide to glitch, stutter, and granular effect pedals for creative sound designers.  · [#music-gear](Index-by-Tag#music-gear) [#effects-pedals](Index-by-Tag#effects-pedals) [#audio](Index-by-Tag#audio) · [M](For-Maciek)
+* **B** [Cheap USB MIDI Cable: Some Self Assembly May Be Required](http://www.arvydas.co.uk/2013/07/cheap-usb-midi-cable-some-self-assembly-may-be-required/) - DIY guide to repairing and building budget USB-to-MIDI interface cables from electrical parts.  · [#midi](Index-by-Tag#midi) [#diy](Index-by-Tag#diy) [#cables](Index-by-Tag#cables) · [M](For-Maciek)
+* **B** [Replicating the Tanzbar Clap](https://www.elektronauts.com/t/replicating-the-tanzbar-clap/7898/15) - Forum discussion on recreating the Elektron Tanzbar snare/clap using samples and sound design.  · [#sound-design](Index-by-Tag#sound-design) [#synthesis](Index-by-Tag#synthesis) [#elektron](Index-by-Tag#elektron) · [M](For-Maciek)
+* **B** [Gain Staging Your DAW Software](https://www.soundonsound.com/techniques/gain-staging-your-daw-software) - Sound on Sound technique guide for proper gain staging setup in digital audio workstations.  · [#audio-production](Index-by-Tag#audio-production) [#daw](Index-by-Tag#daw) [#mixing](Index-by-Tag#mixing) · [M](For-Maciek)
+* **D** [Ceramic and Clay Musical Instruments](https://pl.pinterest.com/madteagarden80/ceramic-clay-musical-instruments/?amp_client_id=CLIENT_ID(_) - (unverified - page not reachable)  · [#music-instruments](Index-by-Tag#music-instruments) [#crafts](Index-by-Tag#crafts) [#ceramics](Index-by-Tag#ceramics) · [M](For-Maciek)
+* **D** [Effect Pedal MIDI on a Jack (Solved)](http://midibox.org/forums/topic/20709-effect-pedal-midi-on-a-jacksolved/) - (unverified - page not reachable)  · [#midi](Index-by-Tag#midi) [#schematics](Index-by-Tag#schematics) [#effects](Index-by-Tag#effects) · [M](For-Maciek) · [archived](https://web.archive.org/web/20260109122923/http://midibox.org/forums/topic/20709-effect-pedal-midi-on-a-jacksolved/)
+* **D** [Empress Effects MIDI Cable Schematics](https://empresseffects.freshdesk.com/support/solutions/articles/1000229541-i-want-to-use-midi-with-your-midi-enabled-pedals-but-i-don-t-want-to-buy-the-midibox-what-are-my-op) - (unverified - page not reachable)  · [#midi](Index-by-Tag#midi) [#schematics](Index-by-Tag#schematics) [#cables](Index-by-Tag#cables) · [M](For-Maciek) · `dead`
+* **D** [ParticleChamber for Pure Data](https://puredata.info/downloads/particlechamber) - (unverified - page not reachable)  · [#pure-data](Index-by-Tag#pure-data) [#audio](Index-by-Tag#audio) [#digital-signal-processing](Index-by-Tag#digital-signal-processing) · [M](For-Maciek)
+* **D** [Thummer Keyboard](https://en.wikipedia.org/wiki/Thummer_keyboard) - (unverified - page not reachable)  · [#music-gear](Index-by-Tag#music-gear) [#keyboards](Index-by-Tag#keyboards) [#instruments](Index-by-Tag#instruments) · [M](For-Maciek) · [archived](https://web.archive.org/web/20141207105945/http://en.wikipedia.org:80/wiki/Thummer_keyboard)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Let's Play a Game: Interactive Game Project](https://github.com/maciejjankowski/lets-play-a-game/tree/master) - Maciej Jankowski's repository with game programming examples and interactive educational code.  · [#games](Index-by-Tag#games) [#python](Index-by-Tag#python) [#interactive](Index-by-Tag#interactive)
+* **D** [Resistance Touch Button Circuit](http://www.pcbheaven.com/circuitpages/Resistance_Touch_Button/) - (unverified - page not reachable)  · [#electronics](Index-by-Tag#electronics) [#circuits](Index-by-Tag#circuits) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Neuroscientists Can Read Brain Activity to Predict Decisions](https://qz.com/1569158/neuroscientists-read-unconscious-brain-activity-to-predict-decisions/) - Study showing neuroscientists can predict decisions from brain activity 11 seconds before conscious decision-making.  · [#neuroscience](Index-by-Tag#neuroscience) [#free-will](Index-by-Tag#free-will) [#consciousness](Index-by-Tag#consciousness)
+* **B** [A Thermodynamic Answer to Why Birds Migrate](https://www.quantamagazine.org/a-thermodynamic-answer-to-why-birds-migrate-20180507/) - Scientific explanation of bird migration through thermodynamic energy-balance principles and modeling studies.  · [#biology](Index-by-Tag#biology) [#thermodynamics](Index-by-Tag#thermodynamics) [#animal-behavior](Index-by-Tag#animal-behavior)
+* **B** [The Healing Power of Gardens](https://www.nytimes.com/2019/04/18/opinion/sunday/oliver-sacks-gardens.html) - Oliver Sacks on how gardens and nature can provide healing even for severe neurological conditions.  · [#health](Index-by-Tag#health) [#nature](Index-by-Tag#nature) [#wellness](Index-by-Tag#wellness)
+* **B** [There's More to Life Than Being Happy](https://www.theatlantic.com/health/archive/2013/01/theres-more-to-life-than-being-happy/266805/) - Viktor Frankl's insight that meaning and complexity matter more than happiness for fulfillment.  · [#happiness](Index-by-Tag#happiness) [#meaning](Index-by-Tag#meaning) [#philosophy](Index-by-Tag#philosophy)
+* **B** [Sub-Acute Effects of Psilocybin on Empathy, Creative Thinking, and Well-Being](https://www.tandfonline.com/doi/full/10.1080/02791072.2019.1580804) - Peer-reviewed study on how psilocybin enhances creative thinking and empathy in short term.  · [#psychedelic-research](Index-by-Tag#psychedelic-research) [#creativity](Index-by-Tag#creativity) [#psychology](Index-by-Tag#psychology)
+* **C** [The New Wave of Sobriety Start-ups Shaking Up the 12-Step Model](https://mobile.abc.net.au/news/2019-01-02/inside-the-new-sobriety-start-ups-shaking-the-12-step-model/10671650?pfmredir=sm) - Overview of modern sobriety start-ups offering lifestyle-based alternatives to traditional 12-step programs.  · [#wellness](Index-by-Tag#wellness) [#addiction-recovery](Index-by-Tag#addiction-recovery) [#startups](Index-by-Tag#startups)
+* **C** [Multiplicative Calculus and Product Integrals](https://en.m.wikipedia.org/wiki/Multiplicative_calculus#General_theory_of_non-Newtonian_calculus) - Mathematical concept of product integrals as an alternative formulation to traditional calculus operations.  · [#mathematics](Index-by-Tag#mathematics) [#calculus](Index-by-Tag#calculus) [#theory](Index-by-Tag#theory)
+* **C** [Ask HN: What Was Your Greatest Accomplishment in 2018?](https://news.ycombinator.com/item?id=18756500) - Hacker News community discussion where developers share accomplishments, failures, and lessons from 2018.  · [#career](Index-by-Tag#career) [#personal-growth](Index-by-Tag#personal-growth) [#reflection](Index-by-Tag#reflection)
+* **C** [Top Free Courses & Masterclasses on Personal Growth](https://www.mindvalley.com/ferocity/masterclass?PSubscriptionID=&OrderID=&msk=&layout=plain) - Mindvalley's collection of free masterclasses on personal growth and transformational development topics.  · [#personal-development](Index-by-Tag#personal-development) [#education](Index-by-Tag#education) [#courses](Index-by-Tag#courses)
+* **C** [There's More to Life Than Happiness](https://www.happierhuman.com/happiness-is-not-hedonism/) - Essay distinguishing hedonic pleasure from meaningful happiness and the importance of deeper purpose.  · [#happiness](Index-by-Tag#happiness) [#philosophy](Index-by-Tag#philosophy) [#well-being](Index-by-Tag#well-being)
+* **C** [Learning to Relax: How to Find Your Comfort Zone](https://www.theguardian.com/lifeandstyle/2018/dec/26/relax-life-changing-how-to-find-comfort-zone) - Expert advice on techniques for finding and expanding your comfort zone through mindful relaxation.  · [#wellness](Index-by-Tag#wellness) [#relaxation](Index-by-Tag#relaxation) [#stress-management](Index-by-Tag#stress-management)
+* **C** [The Other Side of Paradise: Buddhist Retreat in Handcuffs](https://www.esquire.com/uk/latest-news/a25651175/the-other-side-of-paradise-how-i-left-a-buddhist-retreat-in-handcuffs/) - First-person account of an unexpected incident that occurred during a vipassana meditation retreat.  · [#meditation](Index-by-Tag#meditation) [#personal-narrative](Index-by-Tag#personal-narrative) [#wellness](Index-by-Tag#wellness)
+* **C** [How to Boost Your Productivity with Benjamin Franklin's Strategy](https://medium.com/personal-growth/how-to-boost-your-productivity-with-benjamin-franklins-powerful-strategy-43bf0ee0f6d6) - Historical productivity strategy from Benjamin Franklin adapted for modern goal-setting and focus.  · [#productivity](Index-by-Tag#productivity) [#personal-development](Index-by-Tag#personal-development) [#goal-setting](Index-by-Tag#goal-setting)
+* **C** [Asia's Dead Lake Where Boats Can't Float](http://www.bbc.com/travel/story/20190207-asias-dead-lake-where-boats-cant-float) - BBC travel article about Lake Karakul, Central Asia's hyper-saline lake where boats cannot float.  · [#travel](Index-by-Tag#travel) [#geography](Index-by-Tag#geography) [#nature](Index-by-Tag#nature)
+* **C** [Ask HN: Did You Learn Any Life-Changing Lessons This Year?](https://news.ycombinator.com/item?id=18746881) - Hacker News thread where developers share life-changing lessons and personal insights from 2018.  · [#personal-growth](Index-by-Tag#personal-growth) [#reflection](Index-by-Tag#reflection) [#community](Index-by-Tag#community)
+* **C** [Mozi: No Aggression, But Universal Love](http://www.chinatoday.com.cn/ctenglish/se/txt/2011-08/04/content_381521.htm) - Essay on ancient Chinese philosopher Mozi's concepts of universal love and non-aggression.  · [#philosophy](Index-by-Tag#philosophy) [#ethics](Index-by-Tag#ethics) [#chinese-philosophy](Index-by-Tag#chinese-philosophy)
+* **D** [Achieve Your Goals with Personal Retreat](https://www.youtube.com/watch?time_continue=1321&v=UmhXHvGla4A) - (unverified - page not reachable)  · [#personal-development](Index-by-Tag#personal-development) [#goal-setting](Index-by-Tag#goal-setting) [#retreat](Index-by-Tag#retreat)
+* **D** [You Cannot Change Anyone](https://theascent.pub/you-cannot-change-anyone-this-is-why-f23ccc7ecf27?source=friends_link&sk=ba9713bce7ab05d41028ebfe36c0979e&gi=6670023cbde9) - (unverified - page not reachable)  · [#psychology](Index-by-Tag#psychology) [#relationships](Index-by-Tag#relationships) [#behavior-change](Index-by-Tag#behavior-change) · `dead`
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2019**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

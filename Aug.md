@@ -1,118 +1,137 @@
-## [[Home]]
-## [[Sep]] | [[Jul]]
-### [[Blog Videos]]
-### [[Management 3.0]]
-### [[Pet projects]]
-* https://www.newyorker.com/magazine/2013/06/24/last-call-3
-* https://github.com/node-dmx/dmx
-* https://www.element14.com/community/groups/open-source-hardware/blog/2017/08/24/dmx-explained-dmx512-and-rs-485-protocol-detail-for-lighting-applications
-* [cool python features](https://sahandsaba.com/thirty-python-language-features-and-tricks-you-may-not-know.html)
-* [setup zsh](https://www.howtoforge.com/tutorial/how-to-setup-zsh-and-oh-my-zsh-on-linux/)
-* https://wanago.io/2019/08/26/data-driven-documents-d3-js-basics/
-* http://www.notam02.no/web/informasjon/?lang=en
-* https://codejamming.org/2019/how-to-return-to-flow
-* [0wczar/airframe-react](https://github.com/0wczar/airframe-react)
-* [i took yales most popular class ever and it completely changed how i spend my money](https://www.cnbc.com/2019/05/13/i-took-yales-most-popular-class-ever-and-it-completely-changed-how-i-spend-my-money.html)
-* [Has anyone managed to regain their attention span/ability to focus?](https://news.ycombinator.com/item?id=18429078)
-* [science of well being](https://www.coursera.org/lecture/the-science-of-well-being/start-a-new-journey-G59tE)
-* [crawlab - crawlers admin panel](https://github.com/tikazyq/crawlab)
-* [hand tracking AI](https://github.com/google/mediapipe/blob/master/mediapipe/docs/hand_tracking_mobile_gpu.md)
-* [Gatsby E-Commerce Tutorial](https://www.gatsbyjs.org/tutorial/ecommerce-tutorial/)
-* [Alexey Guzey - every productivity tip distilled](https://guzey.com/productivity/)
-* [lofi hip hop radio - beats to relax/study to](https://www.youtube.com/watch?v=hHW1oY26kxQ)
-* [Building Themes](https://www.gatsbyjs.org/docs/themes/building-themes/)
-* [247 Gatsby Starters (filtered)](https://www.gatsbyjs.org/starters/?v=2)
-* [Pelican Development Blog](https://blog.getpelican.com/)
-* [awesome-static-generators](https://github.com/myles/awesome-static-generators)
-* [StaticGen](https://www.staticgen.com/)
-* [Static Site Generators](https://www.fullstackpython.com/static-site-generator.html)
-* [The Science of Well-Being](https://www.coursera.org/learn/the-science-of-well-being)
-* https://www.bbc.com/news/health-48558309
-* https://electronics.stackexchange.com/questions/336314/choosing-a-transistor-for-a-low-power-application
-* https://granularsynthesis.com/software.php
-* https://hbr.org/2016/05/change-your-career-without-having-to-start-all-over-again?utm_medium=social&utm_campaign=hbr&utm_source=linkedin
-* https://publicdomainreview.org/2019/05/16/music-of-the-squares-david-ramsay-hay-and-the-reinvention-of-pythagorean-aesthetics/
-* https://freelancemag.blogspot.com/2019/05/fiverr-is-lot-more-graceful-and-happier.html?m=1
-* https://www.theguardian.com/lifeandstyle/2018/dec/26/relax-life-changing-how-to-find-comfort-zone
-* https://www.elektronauts.com/t/cool-hardware-audio-processing-units/62190/124
-* https://www.gearslutz.com/board/so-many-guitars-so-little-time/1219520-cooper-fx-outward-red-panda-tensor.html
-* https://www.linkedin.com/pulse/how-i-am-earning-500-followers-weekly-instagram-using-fernandes/
-* http://www.pcbheaven.com/circuitpages/Resistance_Touch_Button/
-* https://medium.com/callumhowkins/the-complete-teenage-engineering-po33-k-o-guide-89d5e2fd6a2a
-* zapierdala.cz
-* https://freelancemag.blogspot.com/2019/05/fiverr-is-lot-more-graceful-and-happier.html?m=1
-* https://m.youtube.com/watch?v=CsQ2VWEfduM
-* http://www.calnewport.com/blog/2011/12/23/flow-is-the-opiate-of-the-medicore-advice-on-getting-better-from-an-accomplished-piano-player/
-* http://principlesofchaos.org/
-* https://www.nytimes.com/2019/08/16/style/modern-love-man-who-is-nice-to-animals.html
-* https://beautifulracket.com/appendix/thoughts-on-racket2.html
-* https://github.com/timqian/chart.xkcd
-* https://www.csc.gov.sg/articles/how-to-build-good-software
-* https://pascalprecht.github.io/posts/meditating-every-day
-* https://makezine.com/2019/08/16/hacking-the-sonos-ikea-symfonisk-into-a-high-quality-speaker-amp/
-* https://github.com/jstrieb/urlpages
-* https://github.com/matthiasn/talk-transcripts/blob/master/Hickey_Rich/ProblemSolving.md
-* https://www.solipsys.co.uk/new/HowTheFarragoWorks.html?sh18hn
-* https://smalldata.tech/blog/2019/08/16/getting-started-with-lisp-in-2019
-* [PORTALE ZE ZLECENIAMI DLA FREELANCERÓW – LISTA Z 2018 ROKU](https://tosieoplaca.pl/portale-ze-zleceniami-dla-freelancerow-lista-2018-roku/)
-* [svelte intro](https://daveceddia.com/svelte-intro/)
-* [13 Things Mentally Strong Parents Don't Do](https://www.forbes.com/sites/amymorin/2017/09/18/13-things-mentally-strong-parents-dont-do/#7974aac54273)
-* [Psytrance Guide](http://psytranceguide.com/)
-* [Cool, but obscure X11 tools](https://cyber.dabamos.de/unix/x11/)
-* [clojure web framework Luminus](http://www.luminusweb.net/docs)
-* [how to chain multiple await functions in javascript](https://nikodunk.com/how-to-chain-functions-with-await-async/)
-* [THIS POLISH COMPANY SHOWS HOW TO DESTROY COMMAND-AND-CONTROL](https://corporate-rebels.com/u2i/)
-* [Vernor Vinge singularity](http://longnow.org/seminars/02007/feb/15/what-if-the-singularity-does-not-happen/)
-* [Django Tips #6: Custom User Model](https://wsvincent.com/django-tips-custom-user-model/)
-* [22 Algebra Special message from Ralph Leighton, with audio from the lecture.](http://www.feynmanlectures.caltech.edu/I_22.html)
-* [Upgrade your cargo cult for the win](https://meaningness.com/metablog/upgrade-your-cargo-cult)
-* [How to Provide Great Feedback When You’re Not In Charge](https://fs.blog/2016/02/provide-feedback/)
-* [Say Cheese: Ransomware-ing a DSLR Camera](https://research.checkpoint.com/say-cheese-ransomware-ing-a-dslr-camera/)
-* [Learn to code with a busy schedule](https://medium.com/@nevillealee/learn-to-code-with-a-busy-schedule-6af6b3e2df35)
-* [The HP Way: How Bill Hewlett and I Built Our Company](https://gizmodo.com/the-hp-way-how-bill-hewlett-and-i-built-our-company-5634378)
-* [The hypersane are among us, if only we are prepared to look](https://aeon.co/ideas/the-hypersane-are-among-us-if-only-we-are-prepared-to-look)
-* [A 'Brief' History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/ai/a-brief-history-of-neural-nets-and-deep-learning/)
-* [The Angel VC: How to build $100m business](http://christophjanz.blogspot.com/2014/10/five-ways-to-build-100-million-business.html)
-* [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system)
-* [Why speaking to yourself in the third person makes you wiser](https://aeon.co/ideas/why-speaking-to-yourself-in-the-third-person-makes-you-wiser)
-* [Julia Evans](https://jvns.ca/blog/brag-documents/)
-* [Shepard tone - infinite rising musical tone](https://en.wikipedia.org/wiki/Shepard_tone)
-* [remote work tools collection](https://nohq.co/tools/)
-* [What is Sails? framework](https://sailsjs.com/whats-that)
-* [nest js framework](https://nestjs.com/)
-* [See what makes Feathers so special](https://feathersjs.com/)
-* [LoopBack 4: Build Amazing APIs](https://loopback.io/)
-* [fastify framework](https://github.com/fastify/fastify)
-* [42 Hours of Buckminster Fuller might be just the vision we need right now](https://cdm.link/2019/08/42-hours-of-buckminster-fuller/)
-* [SaaS hackathon starter kit](https://github.com/async-labs/SaaS)
-* [metaprogramming](https://fgiesen.wordpress.com/2012/04/08/metaprogramming-for-madmen/)
-* [the jsomers.net blog.](http://jsomers.net/blog/speed-matters)
-* [All the best engineering advice I stole from non-technical people](https://medium.com/@bellmar/all-the-best-engineering-advice-i-stole-from-non-technical-people-eb7f90ca2f5f)
-* [EasyOCR for paperless office](https://medium.com/@Extrawurst/easy-ocr-for-paperless-office-8c0a3c4962f4)
-* [Documentation - your secret weapon](https://www.anup.io/2019/08/05/documentation-your-secret-weapon/)
-* [How to conduct research and successfully launch a product](https://ottofeller.com/blog/how-to-conduct-research-and-successfully-launch-a-product)
-* [Welcome to Hy’s documentation!](http://docs.hylang.org/en/stable/index.html)
-* **[mental models box](https://www.mentalmodelsbox.com/)**
-* [mpe linnstrument and a4](https://www.elektronauts.com/t/anyone-using-mpe-seaboard-controller-with-their-a4/81774/6)
-* [classroomies watching lectures together](https://www.classroomies.com/?learn)
-* [serverless components](https://github.com/serverless/components)
-* [programmer have a retirement plan](https://improvingsoftware.com/2009/05/19/programmers-before-you-turn-40-get-a-plan-b/)
-* [standard ebooks](https://standardebooks.org/)
-* [Detoxify.app](https://www.detoxify.app/)
-* [Why Knowledge Sharing is Key to Your Software Development Project—How It Works at Monterail](https://www.monterail.com/blog/knowledge-sharing-software-development-company?utm_campaign=blogpost&utm_source=reddit&utm_medium=social)
-* **[7 Reasons Why JavaScript Async/Await Is Better Than Plain Promises (Tutorial)](https://dev.to/gafi/7-reasons-to-always-use-async-await-over-plain-promises-tutorial-4ej9)**
-* [Three pitfalls to avoid in machine learning](https://www.nature.com/articles/d41586-019-02307-y?sf216635867=1)
+# Aug 2019
 
-* [The Difference Between Amateurs and Professionals](https://fs.blog/2017/08/amateurs-professionals/)
-* [Composing better emails](https://iridakos.com/how-to/2019/06/26/composing-better-emails.html)
-* **[javascript modules gotchas](https://medium.com/@mattlag/es6-modules-getting-started-gotchas-2ad154f38e2e)**
-* [machine learning practitioner](https://blog.gregbrockman.com/how-i-became-a-machine-learning-practitioner)
-* [remote work](https://getlighthouse.com/blog/didnt-plan-hiring-remote-employees/)
-* [remote work rules](https://twitter.com/andreasklinger/status/1145541215154106369)
-* [remote book](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwinhMnAvpvlAhXJAxAIHfByCtkQFjAAegQIARAB&url=https%3A%2F%2Fbasecamp.com%2Fbooks%2Fremote&usg=AOvVaw3sSUurJFDnXz-vAGUQnNBM)
-* [[Flask API]]
-* [What are the “best” codebases that you've encountered?](https://news.ycombinator.com/item?id=20556336)
-* [Some things that might help you make better software](https://www.drmaciver.com/2016/10/some-things-that-might-help-you-write-better-software/)
-* [The Data Engineering Cookbook](https://github.com/andkret/Cookbook)
-* [How to learn to code for free at Stanford and make six figures in under 1 year](https://medium.com/the-mission/how-to-learn-to-code-for-free-at-stanford-and-make-six-figures-in-under-1-year-4bf95baf793b)
-* [learn a little jq awk sed](https://letterstoanewdeveloper.com/2019/07/29/learn-a-little-jq-awk-and-sed/)
+106 links - Work 69 · Music 11 · Fun 6 · Life 20
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Google MediaPipe: Hand Tracking on Mobile GPU](https://github.com/google/mediapipe/blob/master/mediapipe/docs/hand_tracking_mobile_gpu.md) - Production-ready hand detection and pose estimation library for real-time mobile video processing and gesture recognition.  · [#computer-vision](Index-by-Tag#computer-vision) [#ml](Index-by-Tag#ml) [#hand-tracking](Index-by-Tag#hand-tracking) · [M](For-Maciek)
+* **A** [A Brief History of Neural Nets and Deep Learning](http://www.andreykurenkov.com/writing/ai/a-brief-history-of-neural-nets-and-deep-learning/) - Comprehensive historical overview of neural networks from perceptrons through modern deep learning breakthroughs.  · [#ai](Index-by-Tag#ai) [#neural-networks](Index-by-Tag#neural-networks) [#machine-learning](Index-by-Tag#machine-learning) · [M](For-Maciek)
+* **A** [Get Your Work Recognized: Write a Brag Document](https://jvns.ca/blog/brag-documents/) - Julia Evans' guide to documenting achievements for visibility, negotiation, and career growth.  · [#career](Index-by-Tag#career) [#personal-branding](Index-by-Tag#personal-branding) [#documentation](Index-by-Tag#documentation)
+* **A** [Rich Hickey - Problem Solving (Transcript)](https://github.com/matthiasn/talk-transcripts/blob/master/Hickey_Rich/ProblemSolving.md) - Transcribed talk on systematic problem-solving approaches from Clojure creator.  · [#problem-solving](Index-by-Tag#problem-solving) [#programming-philosophy](Index-by-Tag#programming-philosophy)
+* **B** [StaticGen: Top Open Source Static Site Generators](https://www.staticgen.com/) - Community-driven showcase of the best static site generators with features, popularity metrics, and direct comparisons.  · [#static-site](Index-by-Tag#static-site) [#jamstack](Index-by-Tag#jamstack) · [M](For-Maciek)
+* **B** [Every Productivity Thought Alexey Guzey Ever Had](https://guzey.com/productivity/) - Distilled productivity principles from years of research notes, covering motivation, procrastination, and deep work.  · [#productivity](Index-by-Tag#productivity) [#personal-development](Index-by-Tag#personal-development)
+* **B** [Pelican: Python Static Site Generator](https://blog.getpelican.com/) - Lightweight static blog generator written in Python, supporting Markdown and reStructuredText with minimal overhead.  · [#static-site](Index-by-Tag#static-site) [#python](Index-by-Tag#python) [#blogging](Index-by-Tag#blogging) · [M](For-Maciek)
+* **B** [Vernor Vinge: What If the Singularity Does NOT Happen?](http://longnow.org/seminars/02007/feb/15/what-if-the-singularity-does-not-happen/) - Lecture by sci-fi author/AI researcher reconsidering technological singularity assumptions and alternative futures.  · [#ai](Index-by-Tag#ai) [#singularity](Index-by-Tag#singularity) [#futurism](Index-by-Tag#futurism)
+* **B** [Gatsby E-Commerce Tutorial](https://www.gatsbyjs.org/tutorial/ecommerce-tutorial/) - Guide to building performant React-based e-commerce sites with Gatsby static site generator and modern tooling.  · [#gatsby](Index-by-Tag#gatsby) [#react](Index-by-Tag#react) [#ecommerce](Index-by-Tag#ecommerce) · [M](For-Maciek)
+* **B** [How to Chain Multiple Async/Await Functions in JavaScript](https://nikodunk.com/how-to-chain-functions-with-await-async/) - Tutorial on properly sequencing async operations and avoiding common promise chaining mistakes in Node/browser.  · [#javascript](Index-by-Tag#javascript) [#async](Index-by-Tag#async) [#promises](Index-by-Tag#promises) · [M](For-Maciek)
+* **B** [NestJS - Progressive Node.js Framework](https://nestjs.com/) - Enterprise-grade Node.js framework combining OOP, FP, and reactive patterns for building scalable applications.  · [#backend](Index-by-Tag#backend) [#node-js](Index-by-Tag#node-js) [#typescript](Index-by-Tag#typescript)
+* **B** [Sails.js: Node.js Web Application Framework](https://sailsjs.com/whats-that) - Node.js MVC web framework with built-in WebSocket support and REST API conventions for real-time applications.  · [#nodejs](Index-by-Tag#nodejs) [#web-framework](Index-by-Tag#web-framework) [#javascript](Index-by-Tag#javascript) · [M](For-Maciek)
+* **B** [Volmarg Personal Management System](https://github.com/Volmarg/personal-management-system) - Open-source web application for organizing personal data, notes, and productivity across multiple categories.  · [#personal-management](Index-by-Tag#personal-management) [#web-app](Index-by-Tag#web-app) [#productivity](Index-by-Tag#productivity) · [M](For-Maciek)
+* **B** [Change Your Career Without Starting Over](https://hbr.org/2016/05/change-your-career-without-having-to-start-all-over-again?utm_medium=social&utm_campaign=hbr&utm_source=linkedin) - Harvard Business Review on leveraging existing skills and experience when pivoting professional directions.  · [#career](Index-by-Tag#career) [#personal-development](Index-by-Tag#personal-development) [#business](Index-by-Tag#business)
+* **B** [Static Site Generators (Full Stack Python)](https://www.fullstackpython.com/static-site-generator.html) - Educational overview of static site generation concepts, tools, and when to use them for Python developers.  · [#static-site](Index-by-Tag#static-site) [#python](Index-by-Tag#python) · [M](For-Maciek)
+* **B** [How to Setup ZSH and Oh-my-zsh on Linux](https://www.howtoforge.com/tutorial/how-to-setup-zsh-and-oh-my-zsh-on-linux/) - Step-by-step guide for installing and configuring Z Shell with plugins for enhanced terminal productivity.  · [#linux](Index-by-Tag#linux) [#shell](Index-by-Tag#shell) [#dev-tools](Index-by-Tag#dev-tools) · [M](For-Maciek)
+* **B** [Awesome Static Site Generators (Curated List)](https://github.com/myles/awesome-static-generators) - Comprehensive GitHub list of open-source static site generators across multiple languages and approaches.  · [#static-site](Index-by-Tag#static-site) [#curated-list](Index-by-Tag#curated-list) · [M](For-Maciek)
+* **B** [Speed Matters - Prioritizing Velocity Over Perfection](http://jsomers.net/blog/speed-matters) - Why development iteration speed beats perfectionism for achieving better long-term outcomes and learning.  · [#productivity](Index-by-Tag#productivity) [#mindset](Index-by-Tag#mindset) [#career](Index-by-Tag#career)
+* **B** [The HP Way: How Hewlett and Packard Built Their Company](https://gizmodo.com/the-hp-way-how-bill-hewlett-and-i-built-our-company-5634378) - Historical account of HP's founding principles, management philosophy, and path to becoming a tech giant.  · [#business-history](Index-by-Tag#business-history) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#management](Index-by-Tag#management)
+* **B** [Engineering Advice from Non-Technical People](https://medium.com/@bellmar/all-the-best-engineering-advice-i-stole-from-non-technical-people-eb7f90ca2f5f) - Management and team lessons from outside engineering that produce tenfold boosts in team effectiveness.  · [#management](Index-by-Tag#management) [#communication](Index-by-Tag#communication) [#team-dynamics](Index-by-Tag#team-dynamics)
+* **B** [LoopBack 4 - OpenJS API Framework](https://loopback.io/) - Extensible Node.js/TypeScript framework for building APIs, microservices, and data-driven applications.  · [#api](Index-by-Tag#api) [#backend](Index-by-Tag#backend) [#typescript](Index-by-Tag#typescript)
+* **B** [30 Python Language Features and Tricks](https://sahandsaba.com/thirty-python-language-features-and-tricks-you-may-not-know.html) - Curated list of lesser-known Python syntax tricks, comprehensions, and idioms with practical examples.  · [#python](Index-by-Tag#python) [#programming](Index-by-Tag#programming) [#language-features](Index-by-Tag#language-features) · [M](For-Maciek)
+* **B** [Corporate Rebels: Polish Company U2i Destroys Command-and-Control](https://corporate-rebels.com/u2i/) - Case study of a Polish tech company eliminating hierarchical management in favor of self-organization.  · [#organizational-culture](Index-by-Tag#organizational-culture) [#management](Index-by-Tag#management) [#case-study](Index-by-Tag#case-study)
+* **B** [Crawlab: Distributed Web Crawler Admin Platform](https://github.com/tikazyq/crawlab) - Web UI for managing, scheduling, and monitoring web scrapers across multiple languages and frameworks.  · [#web-scraping](Index-by-Tag#web-scraping) [#crawler](Index-by-Tag#crawler) [#devops](Index-by-Tag#devops) · [M](For-Maciek)
+* **B** [Five Ways to Build a $100 Million Business](http://christophjanz.blogspot.com/2014/10/five-ways-to-build-100-million-business.html) - Venture capital perspectives on different business models and paths to reaching unicorn-scale revenue.  · [#startup](Index-by-Tag#startup) [#business](Index-by-Tag#business) [#fundraising](Index-by-Tag#fundraising)
+* **B** [Feathers - Real-time API Framework](https://feathersjs.com/) - Lightweight Node.js framework for building real-time APIs and microservices with minimal boilerplate.  · [#api](Index-by-Tag#api) [#node-js](Index-by-Tag#node-js) [#real-time](Index-by-Tag#real-time)
+* **B** [7 Reasons to Use Async/Await Over Promises](https://dev.to/gafi/7-reasons-to-always-use-async-await-over-plain-promises-tutorial-4ej9) - Practical guide showing async/await syntax advantages for JavaScript error handling and readability.  · [#javascript](Index-by-Tag#javascript) [#async-programming](Index-by-Tag#async-programming) [#learning](Index-by-Tag#learning)
+* **B** [Airframe React: Free Bootstrap 4 Dashboard Template](https://github.com/0wczar/airframe-react) - Open-source React 16 dashboard starter with Bootstrap 4 styling, production-ready component library.  · [#react](Index-by-Tag#react) [#dashboard](Index-by-Tag#dashboard) [#ui-template](Index-by-Tag#ui-template) · [M](For-Maciek)
+* **B** [Building Themes with Gatsby](https://www.gatsbyjs.org/docs/themes/building-themes/) - Technical documentation for creating reusable, composable Gatsby themes for faster site development.  · [#gatsby](Index-by-Tag#gatsby) [#web-development](Index-by-Tag#web-development) [#theming](Index-by-Tag#theming) · [M](For-Maciek)
+* **B** [SaaS - Production-Ready Boilerplate](https://github.com/async-labs/SaaS) - Full-stack SaaS starter with React, Next.js, Express, MongoDB, and WebSockets for rapid development.  · [#saas](Index-by-Tag#saas) [#full-stack](Index-by-Tag#full-stack) [#typescript](Index-by-Tag#typescript)
+* **B** [Gatsby Starters Gallery (247+ Templates)](https://www.gatsbyjs.org/starters/?v=2) - Curated collection of starter templates for Gatsby projects, filterable by use case and tech stack.  · [#gatsby](Index-by-Tag#gatsby) [#templates](Index-by-Tag#templates) [#react](Index-by-Tag#react) · [M](For-Maciek)
+* **B** [Luminus: A Clojure Web Framework](http://www.luminusweb.net/docs) - Productive Clojure web framework emphasizing REPL-driven development and fast iteration on the JVM.  · [#clojure](Index-by-Tag#clojure) [#web-framework](Index-by-Tag#web-framework) [#functional-programming](Index-by-Tag#functional-programming) · [M](For-Maciek)
+* **B** [Turning Pro - Amateurs vs Professionals](https://fs.blog/2017/08/amateurs-professionals/) - Mindset shifts separating amateurs from professionals: systems over goals, growth over achievement.  · [#mindset](Index-by-Tag#mindset) [#career](Index-by-Tag#career) [#personal-development](Index-by-Tag#personal-development)
+* **B** [Django Custom User Model](https://wsvincent.com/django-tips-custom-user-model/) - Tutorial on extending Django's authentication with custom user model fields and admin integration.  · [#django](Index-by-Tag#django) [#python](Index-by-Tag#python) [#authentication](Index-by-Tag#authentication) · [M](For-Maciek)
+* **B** [Fastify - Fast Web Framework](https://github.com/fastify/fastify) - High-performance Node.js web framework with minimal overhead, ideal for scalable API development.  · [#backend](Index-by-Tag#backend) [#performance](Index-by-Tag#performance) [#node-js](Index-by-Tag#node-js)
+* **B** [How I Became a Machine Learning Practitioner](https://blog.gregbrockman.com/how-i-became-a-machine-learning-practitioner) - OpenAI researcher's authentic journey from ML aspirations to practical expertise in nine months.  · [#machine-learning](Index-by-Tag#machine-learning) [#career](Index-by-Tag#career) [#learning](Index-by-Tag#learning)
+* **B** [Introduction to D3.js - Data-Driven Documents](https://wanago.io/2019/08/26/data-driven-documents-d3-js-basics/) - Fundamentals of D3.js library for creating custom interactive data visualizations from raw data.  · [#data-visualization](Index-by-Tag#data-visualization) [#javascript](Index-by-Tag#javascript) [#learning](Index-by-Tag#learning)
+* **B** [Remote - Basecamp's Guide to Distributed Work](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwinhMnAvpvlAhXJAxAIHfByCtkQFjAAegQIARAB&url=https%3A%2F%2Fbasecamp.com%2Fbooks%2Fremote&usg=AOvVaw3sSUurJFDnXz-vAGUQnNBM) - Basecamp founders' guide to building remote-first organizations, culture, and practical systems.  · [#remote-work](Index-by-Tag#remote-work) [#management](Index-by-Tag#management) [#business](Index-by-Tag#business)
+* **B** [EasyOCR - Free Document Digitization](https://medium.com/@Extrawurst/easy-ocr-for-paperless-office-8c0a3c4962f4) - Using EasyOCR library to build paperless office automation without subscriptions or paid tools.  · [#productivity](Index-by-Tag#productivity) [#automation](Index-by-Tag#automation) [#python](Index-by-Tag#python)
+* **B** [The Data Engineering Cookbook](https://github.com/andkret/Cookbook) - GitHub reference collecting data engineering best practices, patterns, and pipeline techniques.  · [#data-engineering](Index-by-Tag#data-engineering) [#best-practices](Index-by-Tag#best-practices) [#learning](Index-by-Tag#learning)
+* **B** [Flow is the Opiate of the Mediocre: Advice on Getting Better from an Accomplished Piano Player](http://www.calnewport.com/blog/2011/12/23/flow-is-the-opiate-of-the-medicore-advice-on-getting-better-from-an-accomplished-piano-player/) - Cal Newport interviews pianist on deliberate practice and skill development versus flow state.  · [#deliberate-practice](Index-by-Tag#deliberate-practice) [#learning](Index-by-Tag#learning) [#productivity](Index-by-Tag#productivity)
+* **B** [How to Provide Great Feedback When You're Not In Charge](https://fs.blog/2016/02/provide-feedback/) - Practical guide to giving effective feedback in organizations where you lack formal authority.  · [#feedback](Index-by-Tag#feedback) [#communication](Index-by-Tag#communication) [#leadership](Index-by-Tag#leadership)
+* **B** [Learn jq, awk, and sed - Text Processing Tools](https://letterstoanewdeveloper.com/2019/07/29/learn-a-little-jq-awk-and-sed/) - Introduction to essential Unix utilities for processing JSON, CSV, and plain text efficiently.  · [#productivity](Index-by-Tag#productivity) [#scripting](Index-by-Tag#scripting) [#unix-tools](Index-by-Tag#unix-tools)
+* **B** [Some Things That Might Help You Make Better Software](https://www.drmaciver.com/2016/10/some-things-that-might-help-you-write-better-software/) - Technical blog on software quality practices and engineering principles for maintainable code.  · [#software-quality](Index-by-Tag#software-quality) [#coding-practices](Index-by-Tag#coding-practices) [#learning](Index-by-Tag#learning)
+* **B** [Introduction to Svelte](https://daveceddia.com/svelte-intro/) - Tutorial on Svelte 3 framework, comparing its developer ergonomics and performance to React.  · [#svelte](Index-by-Tag#svelte) [#javascript](Index-by-Tag#javascript) [#ui-framework](Index-by-Tag#ui-framework) · [M](For-Maciek)
+* **B** [Principles of Chaos Engineering](http://principlesofchaos.org/) - Framework for controlled experiments on systems to build confidence in failure resilience.  · [#devops](Index-by-Tag#devops) [#testing](Index-by-Tag#testing) [#resilience](Index-by-Tag#resilience)
+* **B** [ES6 Modules - Common Gotchas and Solutions](https://medium.com/@mattlag/es6-modules-getting-started-gotchas-2ad154f38e2e) - Technical guide to avoiding JavaScript ES6 module pitfalls across different environments.  · [#javascript](Index-by-Tag#javascript) [#learning](Index-by-Tag#learning) [#code-quality](Index-by-Tag#code-quality) · `dead`
+* **B** [14 Challenges When Hiring Remote Employees](https://getlighthouse.com/blog/didnt-plan-hiring-remote-employees/) - Practical guide to unexpected obstacles in remote hiring and distributed team building.  · [#remote-work](Index-by-Tag#remote-work) [#management](Index-by-Tag#management) [#hiring](Index-by-Tag#hiring)
+* **B** [chart.xkcd - xkcd Styled Chart Library](https://github.com/timqian/chart.xkcd) - JavaScript library for creating charts with xkcd's distinctive hand-drawn visual style.  · [#charting](Index-by-Tag#charting) [#visualization](Index-by-Tag#visualization) [#javascript](Index-by-Tag#javascript)
+* **B** [Three Pitfalls to Avoid in Machine Learning](https://www.nature.com/articles/d41586-019-02307-y?sf216635867=1) - Nature article calling for rigorous standards in ML research reporting and methodology.  · [#machine-learning](Index-by-Tag#machine-learning) [#research](Index-by-Tag#research) [#quality](Index-by-Tag#quality)
+* **B** [urlpages - Create Web Pages Stored Entirely in URLs](https://github.com/jstrieb/urlpages) - Tool for encoding complete web pages as URL fragments for sharing without server.  · [#web-development](Index-by-Tag#web-development) [#hacks](Index-by-Tag#hacks) [#tools](Index-by-Tag#tools)
+* **B** [Getting Started With Lisp in 2019](https://smalldata.tech/blog/2019/08/16/getting-started-with-lisp-in-2019) - Quick guide for setting up Lisp development environment using Roswell.  · [#lisp](Index-by-Tag#lisp) [#programming-languages](Index-by-Tag#programming-languages) [#setup](Index-by-Tag#setup)
+* **C** [Learn to Code Free at Stanford, Land Six-Figure Job](https://medium.com/the-mission/how-to-learn-to-code-for-free-at-stanford-and-make-six-figures-in-under-1-year-4bf95baf793b) - Leveraging Stanford's free computer science curriculum to quickly transition into high-paying tech roles.  · [#learning](Index-by-Tag#learning) [#career](Index-by-Tag#career) [#education](Index-by-Tag#education)
+* **C** [Hy - Lisp Dialect for Python](http://docs.hylang.org/en/stable/index.html) - Lisp language running on Python interpreter, combining Pythonic and functional programming paradigms.  · [#programming](Index-by-Tag#programming) [#python](Index-by-Tag#python) [#learning](Index-by-Tag#learning)
+* **C** [Metaprogramming for Madmen](https://fgiesen.wordpress.com/2012/04/08/metaprogramming-for-madmen/) - Deep technical exploration of advanced metaprogramming techniques and unconventional coding patterns.  · [#code-quality](Index-by-Tag#code-quality) [#programming](Index-by-Tag#programming) [#learning](Index-by-Tag#learning)
+* **C** [Ask HN - Best Codebases You've Encountered](https://news.ycombinator.com/item?id=20556336) - Hacker News discussion of exemplary open-source codebases worth studying for engineering excellence.  · [#code-quality](Index-by-Tag#code-quality) [#open-source](Index-by-Tag#open-source) [#learning](Index-by-Tag#learning)
+* **C** [Programmers: Get a Plan B Before Age 40](https://improvingsoftware.com/2009/05/19/programmers-before-you-turn-40-get-a-plan-b/) - Advice for software engineers to develop alternative income streams and diversified career paths.  · [#career](Index-by-Tag#career) [#financial-planning](Index-by-Tag#financial-planning) [#personal-development](Index-by-Tag#personal-development)
+* **C** [Knowledge Sharing - Key to Software Team Success](https://www.monterail.com/blog/knowledge-sharing-software-development-company?utm_campaign=blogpost&utm_source=reddit&utm_medium=social) - Why distributed knowledge and team expertise multipliers outweigh individual contributor count.  · [#management](Index-by-Tag#management) [#team-dynamics](Index-by-Tag#team-dynamics) [#knowledge-sharing](Index-by-Tag#knowledge-sharing)
+* **C** [Composing Better Emails](https://iridakos.com/how-to/2019/06/26/composing-better-emails.html) - Practical guide to writing clear professional communication that improves response rates.  · [#communication](Index-by-Tag#communication) [#writing](Index-by-Tag#writing) [#productivity](Index-by-Tag#productivity)
+* **C** [NoHQ Remote Work Toolkit](https://nohq.co/tools/) - Curated collection of remote work tools and software with reviews for distributed teams.  · [#remote-work](Index-by-Tag#remote-work) [#tools](Index-by-Tag#tools) [#productivity](Index-by-Tag#productivity)
+* **C** [Growing Instagram Followers Using Python and Machine Learning](https://www.linkedin.com/pulse/how-i-am-earning-500-followers-weekly-instagram-using-fernandes/) - Bot automation for social media growth using scripted accounts and engagement.  · [#automation](Index-by-Tag#automation) [#python](Index-by-Tag#python) [#social-media](Index-by-Tag#social-media)
+* **C** [How The Farrago Works](https://www.solipsys.co.uk/new/HowTheFarragoWorks.html?sh18hn) - Technical explanation of system mechanics and design patterns.  · [#technical-reference](Index-by-Tag#technical-reference)
+* **D** [Beautiful Racket: Thoughts on Racket2](https://beautifulracket.com/appendix/thoughts-on-racket2.html) - (unverified - page not reachable)  · [#racket](Index-by-Tag#racket) [#programming-language](Index-by-Tag#programming-language) · [archived](https://web.archive.org/web/20190824051832/https://beautifulracket.com/appendix/thoughts-on-racket2.html)
+* **D** [Codejamming - Return to Flow State](https://codejamming.org/2019/how-to-return-to-flow) - (unverified - page not reachable)  · [#productivity](Index-by-Tag#productivity) [#mindset](Index-by-Tag#mindset)
+* **D** [Documentation - Your Secret Weapon](https://www.anup.io/2019/08/05/documentation-your-secret-weapon/) - (unverified - page not reachable)  · [#documentation](Index-by-Tag#documentation) [#software-quality](Index-by-Tag#software-quality) · [archived](https://web.archive.org/web/20211018230152/https://www.anup.io/2019/08/05/documentation-your-secret-weapon/)
+* **D** [Fiverr Is Graceful and Happier](https://freelancemag.blogspot.com/2019/05/fiverr-is-lot-more-graceful-and-happier.html?m=1) - (unverified - page not reachable)  · [#freelance](Index-by-Tag#freelance) [#gig-economy](Index-by-Tag#gig-economy) · `dead`
+* **D** [How to Build Good Software](https://www.csc.gov.sg/articles/how-to-build-good-software) - (unverified - page not reachable)  · [#software-engineering](Index-by-Tag#software-engineering) [#best-practices](Index-by-Tag#best-practices) · [archived](https://web.archive.org/web/20230503183258/https://www.csc.gov.sg/articles/how-to-build-good-software)
+* **D** [How to Conduct Research and Launch a Product](https://ottofeller.com/blog/how-to-conduct-research-and-successfully-launch-a-product) - (unverified - page not reachable)  · [#product-launch](Index-by-Tag#product-launch) [#research](Index-by-Tag#research)
+* **D** [Serverless Framework Components](https://github.com/serverless/components) - (unverified - page not reachable)  · [#devops](Index-by-Tag#devops) [#infrastructure](Index-by-Tag#infrastructure) · [archived](https://web.archive.org/web/20240920214007/https://github.com/serverless/components)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [Shepard Tone: The Infinite Rising Musical Illusion](https://en.wikipedia.org/wiki/Shepard_tone) - Wikipedia article on the psychoacoustic illusion of perpetually rising pitch, used in music and sound design.  · [#music-theory](Index-by-Tag#music-theory) [#psychoacoustics](Index-by-Tag#psychoacoustics) [#audio](Index-by-Tag#audio) · [M](For-Maciek)
+* **B** [Psytrance Styles Guide](http://psytranceguide.com/) - Complete reference for psytrance subgenres, classifications, and listening taxonomy for DJs and producers.  · [#psytrance](Index-by-Tag#psytrance) [#music-theory](Index-by-Tag#music-theory) [#dj](Index-by-Tag#dj) · [M](For-Maciek)
+* **B** [DMX Explained - DMX512 Protocol for Lighting](https://www.element14.com/community/groups/open-source-hardware/blog/2017/08/24/dmx-explained-dmx512-and-rs-485-protocol-detail-for-lighting-applications) - Technical deep-dive into DMX512 and RS-485 serial communication architecture for stage lighting control.  · [#dmx](Index-by-Tag#dmx) [#lighting](Index-by-Tag#lighting) [#protocol](Index-by-Tag#protocol) · [M](For-Maciek)
+* **B** [node-dmx - DMX Controller Library for Node.js](https://github.com/node-dmx/dmx) - JavaScript library for controlling DMX512 stage lighting systems and performance equipment via Node.js.  · [#dmx](Index-by-Tag#dmx) [#lighting](Index-by-Tag#lighting) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Cool Hardware Audio Processing Units](https://www.elektronauts.com/t/cool-hardware-audio-processing-units/62190/124) - Forum discussion of synthesizer modules, hardware effects units, and audio processing gear.  · [#audio-gear](Index-by-Tag#audio-gear) [#hardware](Index-by-Tag#hardware) [#synths](Index-by-Tag#synths) · [M](For-Maciek)
+* **B** [Cooper FX Outward or Red Panda Tensor?](https://www.gearslutz.com/board/so-many-guitars-so-little-time/1219520-cooper-fx-outward-red-panda-tensor.html) - Comparison discussion of two premium guitar and synth effects pedals.  · [#effects-pedals](Index-by-Tag#effects-pedals) [#audio-gear](Index-by-Tag#audio-gear) · [M](For-Maciek)
+* **C** [MPE/Seaboard Controllers with Elektron A4](https://www.elektronauts.com/t/anyone-using-mpe-seaboard-controller-with-their-a4/81774/6) - Forum discussion on integrating MPE controllers like Seaboard with Elektron A4 for expanded sound design.  · [#synthesis](Index-by-Tag#synthesis) [#mpe](Index-by-Tag#mpe) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [NOTAM - Center for Artists with Art, Music, Technology](http://www.notam02.no/web/informasjon/?lang=en) - Oslo studio and workspace rental center for artists exploring art, music, and emerging technology.  · [#art](Index-by-Tag#art) [#music-tech](Index-by-Tag#music-tech) [#community](Index-by-Tag#community) · [M](For-Maciek)
+* **C** [Lofi Hip Hop Radio - Beats to Relax/Study To](https://www.youtube.com/watch?v=hHW1oY26kxQ) - 24/7 YouTube stream of lo-fi beats, a lo-fi hip-hop station for background focus and relaxation.  · [#lo-fi](Index-by-Tag#lo-fi) [#music](Index-by-Tag#music) [#study](Index-by-Tag#study) · [M](For-Maciek)
+* **D** [Granular Synthesis Software](https://granularsynthesis.com/software.php) - (unverified - page not reachable)  · [#synthesis](Index-by-Tag#synthesis) [#audio](Index-by-Tag#audio) [#dsp](Index-by-Tag#dsp) · [M](For-Maciek)
+* **D** [The Complete Teenage Engineering PO-33 K.O. Guide](https://medium.com/callumhowkins/the-complete-teenage-engineering-po33-k-o-guide-89d5e2fd6a2a) - (unverified - page not reachable)  · [#synths](Index-by-Tag#synths) [#pocket-operator](Index-by-Tag#pocket-operator) [#music-gear](Index-by-Tag#music-gear) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Music of the Squares: David Ramsay Hay and Pythagorean Aesthetics](https://publicdomainreview.org/2019/05/16/music-of-the-squares-david-ramsay-hay-and-the-reinvention-of-pythagorean-aesthetics/) - Scottish artist's theory connecting visual and musical harmony through mathematical proportions and symmetry.  · [#music-theory](Index-by-Tag#music-theory) [#aesthetics](Index-by-Tag#aesthetics) [#history](Index-by-Tag#history)
+* **B** [Hacking the Sonos IKEA Symfonisk Into a High Quality Speaker Amp](https://makezine.com/2019/08/16/hacking-the-sonos-ikea-symfonisk-into-a-high-quality-speaker-amp/) - DIY electronics project upgrading affordable smart speaker with better amplification.  · [#electronics](Index-by-Tag#electronics) [#speakers](Index-by-Tag#speakers) [#diy-audio](Index-by-Tag#diy-audio) · [M](For-Maciek)
+* **C** [Cool, but Obscure X11 Tools](https://cyber.dabamos.de/unix/x11/) - Reference guide to niche Unix X11 graphical tools including games, editors, and experimental software.  · [#linux](Index-by-Tag#linux) [#unix](Index-by-Tag#unix) [#retro-computing](Index-by-Tag#retro-computing) · [M](For-Maciek)
+* **C** [Say Cheese: Ransomware-ing a DSLR Camera](https://research.checkpoint.com/say-cheese-ransomware-ing-a-dslr-camera/) - Security research on exploiting DSLR firmware to demonstrate hardware-level ransomware attack vectors.  · [#security](Index-by-Tag#security) [#hardware-hacking](Index-by-Tag#hardware-hacking) [#camera](Index-by-Tag#camera) · [M](For-Maciek)
+* **C** [Choosing a Transistor for Low-Power Applications](https://electronics.stackexchange.com/questions/336314/choosing-a-transistor-for-a-low-power-application) - Electronics Stack Exchange guide to transistor selection criteria, parameters, and circuit design.  · [#electronics](Index-by-Tag#electronics) [#circuit-design](Index-by-Tag#circuit-design) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **D** [YouTube Video CsQ2VWEfduM](https://m.youtube.com/watch?v=CsQ2VWEfduM) - (unverified - page not reachable)  · [#video](Index-by-Tag#video)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Ask HN: Regaining Attention Span and Focus](https://news.ycombinator.com/item?id=18429078) - Hacker News discussion thread sharing tactics and experiences for recovering deep focus in the attention-fragmented era.  · [#attention](Index-by-Tag#attention) [#productivity](Index-by-Tag#productivity) [#wellbeing](Index-by-Tag#wellbeing)
+* **B** [The Science of Well-Being (Coursera Course)](https://www.coursera.org/learn/the-science-of-well-being) - Full online course by Laurie Santos teaching science-backed wellbeing strategies and habit change with 5M+ enrollments.  · [#wellbeing](Index-by-Tag#wellbeing) [#course](Index-by-Tag#course) [#psychology](Index-by-Tag#psychology)
+* **B** [Why Speaking to Yourself in Third Person Makes You Wiser](https://aeon.co/ideas/why-speaking-to-yourself-in-the-third-person-makes-you-wiser) - Research on how third-person self-talk improves decision-making and emotional regulation in high-pressure situations.  · [#psychology](Index-by-Tag#psychology) [#decision-making](Index-by-Tag#decision-making) [#wellbeing](Index-by-Tag#wellbeing)
+* **B** [Yale's Happiness Class Changed My Spending Habits](https://www.cnbc.com/2019/05/13/i-took-yales-most-popular-class-ever-and-it-completely-changed-how-i-spend-my-money.html) - Personal essay on Yale's popular wellbeing course revealing how understanding happiness shifts financial decisions.  · [#wellbeing](Index-by-Tag#wellbeing) [#finance](Index-by-Tag#finance) [#happiness](Index-by-Tag#happiness)
+* **B** [The Science of Well-Being (Coursera Lecture)](https://www.coursera.org/lecture/the-science-of-well-being/start-a-new-journey-G59tE) - Free course module by psychologist Laurie Santos teaching evidence-based wellbeing practices and habit formation.  · [#wellbeing](Index-by-Tag#wellbeing) [#course](Index-by-Tag#course) [#psychology](Index-by-Tag#psychology)
+* **B** [Upgrade Your Cargo Cult for the Win](https://meaningness.com/metablog/upgrade-your-cargo-cult) - Meta-rational perspective on moving beyond fixed systems to fluid, adaptive approaches to problem-solving.  · [#rationality](Index-by-Tag#rationality) [#systems-thinking](Index-by-Tag#systems-thinking) [#philosophy](Index-by-Tag#philosophy)
+* **B** [Last Call - Buddhist Monk Confronts Japan's Suicide Crisis](https://www.newyorker.com/magazine/2013/06/24/last-call-3) - New Yorker profile of activist monk addressing Japan's suicide epidemic through counseling and outreach.  · [#mental-health](Index-by-Tag#mental-health) [#spirituality](Index-by-Tag#spirituality) [#social-issues](Index-by-Tag#social-issues)
+* **B** [The Feynman Lectures on Physics Vol. I, Chapter 22: Algebra](http://www.feynmanlectures.caltech.edu/I_22.html) - Classic physics lecture on algebraic foundations by Richard Feynman, freely available online with audio.  · [#physics](Index-by-Tag#physics) [#learning](Index-by-Tag#learning) [#math](Index-by-Tag#math) · [M](For-Maciek)
+* **B** [The Hypersane Are Among Us, If Only We Look](https://aeon.co/ideas/the-hypersane-are-among-us-if-only-we-are-prepared-to-look) - Essay on individuals like Diogenes who see beyond mainstream consensus and may possess deeper insights.  · [#psychology](Index-by-Tag#psychology) [#philosophy](Index-by-Tag#philosophy) [#outliers](Index-by-Tag#outliers)
+* **B** [Mental Models Box - Decision-Making Frameworks](https://www.mentalmodelsbox.com/) - Collection of practical mental models for everyday decision-making and structured problem-solving.  · [#mental-models](Index-by-Tag#mental-models) [#thinking](Index-by-Tag#thinking) [#learning](Index-by-Tag#learning)
+* **B** [Standard Ebooks - Professional Quality Free Books](https://standardebooks.org/) - Curated public domain classics formatted with professional typography for all ebook readers.  · [#reading](Index-by-Tag#reading) [#literature](Index-by-Tag#literature) [#learning](Index-by-Tag#learning)
+* **C** [42 Hours of Buckminster Fuller - Visionary Thinking](https://cdm.link/2019/08/42-hours-of-buckminster-fuller/) - Electronic creativity through Buckminster Fuller's futurism and visionary imagination for solving modern challenges.  · [#philosophy](Index-by-Tag#philosophy) [#futurism](Index-by-Tag#futurism) [#design](Index-by-Tag#design)
+* **C** [13 Things Mentally Strong Parents Don't Do](https://www.forbes.com/sites/amymorin/2017/09/18/13-things-mentally-strong-parents-dont-do/#7974aac54273) - Forbes parenting advice column on raising self-assured children through avoidance of common pitfalls.  · [#parenting](Index-by-Tag#parenting) [#personal-development](Index-by-Tag#personal-development)
+* **C** [Remote Work Typology - Distinct Categories](https://twitter.com/andreasklinger/status/1145541215154106369) - Clarification that remote work encompasses digital backpackers, staycations, and traditional workers.  · [#remote-work](Index-by-Tag#remote-work) [#lifestyle](Index-by-Tag#lifestyle) [#thinking](Index-by-Tag#thinking)
+* **C** [Learn to Code with a Busy Schedule](https://medium.com/@nevillealee/learn-to-code-with-a-busy-schedule-6af6b3e2df35) - Medium article on strategies for fitting programming learning into a hectic lifestyle and routine.  · [#learning](Index-by-Tag#learning) [#productivity](Index-by-Tag#productivity) [#programming](Index-by-Tag#programming)
+* **C** [Night Owls - Sleep Tweaks Boost Wellbeing](https://www.bbc.com/news/health-48558309) - BBC Health article on how chronotype shifts improve mental health for night-oriented people.  · [#health](Index-by-Tag#health) [#sleep](Index-by-Tag#sleep) [#personal-development](Index-by-Tag#personal-development)
+* **C** [Detoxify.app - Digital Detox Tool](https://www.detoxify.app/) - Mobile app generator creating fake app replacements for addictive social platforms.  · [#digital-wellness](Index-by-Tag#digital-wellness) [#health](Index-by-Tag#health) [#productivity](Index-by-Tag#productivity)
+* **C** [She Wanted a Man With a Good Job Who Is Nice to Animals](https://www.nytimes.com/2019/08/16/style/modern-love-man-who-is-nice-to-animals.html) - Personal essay about finding partnership and shared values in relationships.  · [#personal-essay](Index-by-Tag#personal-essay) [#relationships](Index-by-Tag#relationships)
+* **D** [Polish Freelance Job Platforms List (2018)](https://tosieoplaca.pl/portale-ze-zleceniami-dla-freelancerow-lista-2018-roku/) - (STALE) 2018 directory of Polish freelance marketplaces; outdated, platforms may have closed or shifted.  · [#freelance](Index-by-Tag#freelance) [#job-boards](Index-by-Tag#job-boards) [#polish](Index-by-Tag#polish)
+* **D** [Meditating Every Day](https://pascalprecht.github.io/posts/meditating-every-day) - (unverified - page not reachable)  · [#meditation](Index-by-Tag#meditation) [#wellness](Index-by-Tag#wellness) · [archived](https://web.archive.org/web/20220823125741/https://pascalprecht.github.io/posts/meditating-every-day/)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2019**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

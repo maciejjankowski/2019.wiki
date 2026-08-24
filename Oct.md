@@ -1,83 +1,105 @@
-## [[Home]] | [[Nov]] | [[Sep]]
-### [[Blog Videos]]
-### [[Management 3.0]]
-### [[Pet projects]]
+# Oct 2019
 
-# Worth checking:
-* [Creators Say They’ve Cracked YouTube’s Monetization Algorithm](https://ffwd.medium.com/creators-think-theyve-reverse-engineered-the-p-score-youtube-s-monetization-algorithm-ce64c95a4510)
-* [Show HN: Micro CRM, a CRM for People Who Hate CRMs | Hacker News](https://news.ycombinator.com/item?id=21403091)
-* [artist WILHELM BRAS, LIVING TRUTHFULLY UNDER IMAGINARY CIRCUMSTANCES 2018](https://pawelkulczynski.com/?fbclid=IwAR0V2gwor55Y3-crB59lD7LjjCADrPyEsR3Ni8CokNvZWJJndJuNwzn0z9c)
-* [Krzysztof Cybulski - artist SOUND/MUSIC:](http://krzysztofcybulski.com/tapesampler.php)
-* [WORKING FROM HOME](https://engineering.kablamo.com.au/posts/2019/successful-remote-work)
-* [Algorithm Inspirations: product market fit](https://www.karma.fm/p/edveCfb/an-algorithm-for-karmas-product-market-fit) 
-* [Ask HN: What is your passive income 2019? | Hacker News](https://news.ycombinator.com/item?id=21389776)
-* [The secret power of JSON stringify](https://dev.to/blacksonic/the-secret-power-of-json-stringify-393b)
-* [13 useful JavaScript array tips and tricks you should know](https://dev.to/duomly/13-useful-javascript-array-tips-and-tricks-you-should-know-2jfo)
-* [Introduction to Adversarial Machine Learning](https://blog.floydhub.com/introduction-to-adversarial-machine-learning/)
-* [AI gesture recognition Playing Beat Saber in the browser with body movements using PoseNet & Tensorflow.js](https://dev.to/devdevcharlie/playing-beat-saber-in-the-browser-with-body-movements-using-posenet-tensorflow-js-36km)
-* [Draw a picture made of ellipses and rectangles!](https://hello.processing.org/editor/)
-* [New version of OnionShare makes it easy for anyone to publish anonymous, uncensorable websites](https://micahflee.com/2019/10/new-version-of-onionshare-makes-it-easy-for-anyone-to-publish-anonymous-uncensorable-websites/)
-* [The Nature of Lisp](http://www.defmacro.org/ramblings/lisp.html)
-* [fibonacci spiral processing Replies(10)](https://forum.processing.org/one/topic/fibonacci-spiral.html)
-* [looping music seamlessly - Nolan Nicholson ](http://nolannicholson.com/looper.html)
-* [stupid unix tricks](https://sneak.berlin/20191011/stupid-unix-tricks/)
-* [AI face emotions noahlevenson/stealing-ur-feelings](https://github.com/noahlevenson/stealing-ur-feelings)
-* [chartjs/Chart.js](https://github.com/chartjs/Chart.js)
-* [Ask HN: Are there books for mathematics like Feynman's lectures on physics? | Hacker News](https://news.ycombinator.com/item?id=21346272)
-* [Python & OpenGL for Scientific Visualization](https://www.labri.fr/perso/nrougier/python-opengl/#python-opengl-for-scientific-visualization)
-* [SuperGLUE AI Benchmark](https://super.gluebenchmark.com/)
-* [SQL in small steps](http://sql-steps.netlify.com/)
-* [Monty Hall problem](https://en.wikipedia.org/wiki/Monty_Hall_problem)
-* [the open realtime server](https://deepstream.io/)
-* [Open-sourcing Polynote: an IDE-inspired polyglot notebook](https://medium.com/netflix-techblog/open-sourcing-polynote-an-ide-inspired-polyglot-notebook-7f929d3f447)
-* [artist hijacks moma with AR](https://www.artnome.com/news/2019/10/25/artists-hijack-moma-with-ar-art-exhibition)
-* [Why Graphiti](https://www.graphiti.dev/guides/why)
-* [An Illustrated Guide to Useful Command Line Tools](https://www.wezm.net/technical/2019/10/useful-command-line-tools/)
-* https://medium.com/@muehler.v/node-js-face-recognition-js-simple-and-robust-face-recognition-using-deep-learning-ea5ba8e852
-* https://towardsdatascience.com/in-browser-object-detection-using-yolo-and-tensorflow-js-d2a2b7429f7c
-* https://dataworkshop.eu/course/intro-python
-* [ Real Time os ](https://blokas.io/patchbox-os/)
-* [Terror management theory](https://en.wikipedia.org/wiki/Terror_management_theory)
-* [How Randomness Can Arise From Determinism](https://www.quantamagazine.org/how-randomness-can-arise-from-determinism-20191014/)
-* [Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/)
-* [Biologists Home In on Turing Patterns](https://www.quantamagazine.org/biologists-home-in-on-turing-patterns-20130325/)
-* [Random Surfaces Hide an Intricate Order](https://www.quantamagazine.org/random-surfaces-hide-an-intricate-order-20190702/)
-* [slime mold labirynth finder](https://www.unibw.de/visual-computing/publikationen-vortraege/publikationen-1/pdf-dateien-publikationen/kropat_meyer-nieberg_hawaii-2014.pdf)
-* [A Slime Mold Solver for Linear Programming Problems](https://link.springer.com/chapter/10.1007/978-3-642-30870-3_35)
-* [Chester Grant](https://www.chestergrant.com/highlights-from-the-checklist-manifesto-by-atul-gawande)
-* [Loom](http://corajr.github.io/loom/)
-* [BrachioGraph - the cheapest, simplest possible pen-plotter](https://brachiograph.readthedocs.io/en/latest/)
-* [machine learning cortexlabs/cortex](https://github.com/cortexlabs/cortex/tree/v0.9.0)
-* [micahflee/onionshare](https://github.com/micahflee/onionshare/wiki)
-* [Asynchronous Communication: The Real Reason Remote Workers Are More Productive](https://doist.com/blog/asynchronous-communication/)
-* [Swagger Editor](https://swagger.io/tools/swagger-editor/)
-* [Arduino UNO Based HUB75 LED DISPLAY DRIVER](https://www.instructables.com/id/Arduino-UNO-Based-HUB75-LED-DISPLAY-DRIVER/)
-* [Diody LED ze sterownikem WS2811/WS2812](http://www.jarzebski.pl/arduino/komponenty/diody-led-ze-sterownikem-ws2811-ws2812.html#prettyphoto[pp_gal]/6/)
-* [DEEP LEARNING WITH PYTORCH: A 60 MINUTE BLITZ](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
-* [Lessons Learned from Building an AI Writing App [Guide]](https://senrigan.io/blog/how-writeupai-runs-behind-the-scenes/)
-* [VIDEO Basic Sound Processing in Python | SciPy 2015 | Allen Downey](https://www.youtube.com/watch?v=0ALKGR0I5MA)
-* [Manipulate audio with a simple and easy high level interface /pydub](https://github.com/jiaaro/pydub)
-* [python in music](https://wiki.python.org/moin/PythonInMusic)
-* [aubio - python audio manipulation](https://aubio.org/)
-* [What is music21? music software](http://web.mit.edu/music21/)
-* [pitch class sets for python Code](https://code.google.com/archive/p/pcsets/)
-* [Spectrograms, MFCCs, and Inversion in Python](https://timsainb.github.io/spectrograms-mfccs-and-inversion-in-python.html)
-* [computer music with python luvsound/pippi](https://github.com/luvsound/pippi)
-* [zacharydenton/wavebender](https://github.com/zacharydenton/wavebender)
-* [Get Started with Max](https://cycling74.com/get-started)
-* [[wordpress config]]
-* [chord progressions software](http://fabriziopoce.com/progressive.html)
-* [why corporate software sucks](https://twitter.com/random_walker/status/1182635589604171776)
-* [How to Write Fast Code in Ruby on Rails](https://engineering.shopify.com/blogs/engineering/write-fast-code-ruby-rails)
-* [Profit Hunt - profitable web projects](http://www.profithunt.co/)
-* [WHAT TO DO WHEN YOU GET SHERLOCKED BY APPLE](https://blog.astropad.com/sherlocked-by-apple/)
-* [💩 Bullshit.js](https://mourner.github.io/bullshit.js/)
-* [Cultured Ear](https://culturedear.wordpress.com/2015/11/12/introducing-counterpoint-composer/)
-* [PYTORCH MOBILE](https://pytorch.org/mobile/ios/)
-* [Pair Locking your iPhone with Configurator 2](https://arkadiyt.com/2019/10/07/pair-locking-your-iphone-with-configurator-2/)
-* [Seam carving](https://en.wikipedia.org/wiki/Seam_carving)
-* [Dark mode in a website with CSS](https://tombrow.com/dark-mode-website-css)
-* [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)
-* [Rigellute/spotify-tui](https://github.com/Rigellute/spotify-tui)
-* [                                    Atomic Spin                            ](https://spin.atomicobject.com/2019/10/08/check-in-meeting-guide/#.XZyNWq6xxWo.hackernews)
-* [Ask HN: How do I make the move to consultant?
+74 links - Work 37 · Music 17 · Fun 11 · Life 9
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Deep Learning with PyTorch: 60 Minute Blitz](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) - Official PyTorch tutorial covering tensor operations, neural networks, training loops, and deep learning fundamentals.  · [#machine-learning](Index-by-Tag#machine-learning) [#pytorch](Index-by-Tag#pytorch) [#deep-learning](Index-by-Tag#deep-learning)
+* **B** [Cortex: Production ML Infrastructure](https://github.com/cortexlabs/cortex/tree/v0.9.0) - Open-source production infrastructure for deploying, scaling, and managing machine learning models at enterprise scale.  · [#machine-learning](Index-by-Tag#machine-learning) [#devops](Index-by-Tag#devops) [#infrastructure](Index-by-Tag#infrastructure)
+* **B** [Highlights from The Checklist Manifesto by Atul Gawande](https://www.chestergrant.com/highlights-from-the-checklist-manifesto-by-atul-gawande) - Guide to Gawande's checklist methodology for preventing human error through structured processes and procedures.  · [#productivity](Index-by-Tag#productivity) [#checklists](Index-by-Tag#checklists) [#operations](Index-by-Tag#operations)
+* **B** [Seam Carving - Wikipedia](https://en.wikipedia.org/wiki/Seam_carving) - Computer vision algorithm for content-aware image resizing that preserves important visual elements over detail.  · [#computer-vision](Index-by-Tag#computer-vision) [#image-processing](Index-by-Tag#image-processing) [#algorithms](Index-by-Tag#algorithms)
+* **B** [What to Do When You Get Sherlocked by Apple](https://blog.astropad.com/sherlocked-by-apple/) - Case study: Astropad's business lessons after Apple replicated their feature and market strategy implications.  · [#startups](Index-by-Tag#startups) [#business-strategy](Index-by-Tag#business-strategy) [#apple](Index-by-Tag#apple)
+* **B** [Why Corporate Software Sucks (Arvind Narayanan)](https://twitter.com/random_walker/status/1182635589604171776) - Thread analyzing why enterprise software fails: incentive structures prioritize vendor profit over user needs.  · [#software-design](Index-by-Tag#software-design) [#ux](Index-by-Tag#ux) [#enterprise](Index-by-Tag#enterprise)
+* **B** [Asynchronous Communication: Remote Work Productivity](https://doist.com/blog/asynchronous-communication/) - Analysis of how asynchronous communication enables remote teams to work more productively and independently.  · [#productivity](Index-by-Tag#productivity) [#remote-work](Index-by-Tag#remote-work) [#collaboration](Index-by-Tag#collaboration)
+* **B** [Swagger Editor: OpenAPI Design Tool](https://swagger.io/tools/swagger-editor/) - Open-source editor for designing and documenting REST APIs using the OpenAPI standard specification.  · [#api-design](Index-by-Tag#api-design) [#dev-tools](Index-by-Tag#dev-tools) [#openapi](Index-by-Tag#openapi)
+* **B** [A 6-Step Meeting Guide for Team Check-Ins](https://spin.atomicobject.com/2019/10/08/check-in-meeting-guide/#.XZyNWq6xxWo.hackernews) - Meeting framework with six steps for running focused team check-ins and accountability discussions.  · [#meetings](Index-by-Tag#meetings) [#productivity](Index-by-Tag#productivity) [#team-management](Index-by-Tag#team-management)
+* **B** [Using ExecuTorch on iOS - PyTorch Mobile](https://pytorch.org/mobile/ios/) - Documentation for deploying PyTorch models to iOS using Objective-C, Swift, and C++ bindings.  · [#pytorch](Index-by-Tag#pytorch) [#mobile-development](Index-by-Tag#mobile-development) [#machine-learning](Index-by-Tag#machine-learning)
+* **B** [Open-sourcing Polynote: IDE-inspired Polyglot Notebook](https://medium.com/netflix-techblog/open-sourcing-polynote-an-ide-inspired-polyglot-notebook-7f929d3f447) - Netflix's notebook IDE supporting multiple languages for data science and exploration.  · [#notebooks](Index-by-Tag#notebooks) [#ide](Index-by-Tag#ide) [#data-science](Index-by-Tag#data-science)
+* **B** [SuperGLUE Benchmark](https://super.gluebenchmark.com/) - Language understanding benchmark for evaluating natural language processing models.  · [#nlp](Index-by-Tag#nlp) [#ai-benchmarking](Index-by-Tag#ai-benchmarking) [#language-models](Index-by-Tag#language-models)
+* **B** [The Secret Power of JSON.stringify](https://dev.to/blacksonic/the-secret-power-of-json-stringify-393b) - Tutorial on advanced features and options of JavaScript's JSON.stringify method.  · [#javascript](Index-by-Tag#javascript) [#programming](Index-by-Tag#programming) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Introduction to Adversarial Machine Learning](https://blog.floydhub.com/introduction-to-adversarial-machine-learning/) - Tutorial on adversarial examples, robustness, and security in machine learning.  · [#machine-learning](Index-by-Tag#machine-learning) [#adversarial-ml](Index-by-Tag#adversarial-ml) [#ai](Index-by-Tag#ai)
+* **B** [Stupid Unix Tricks](https://sneak.berlin/20191011/stupid-unix-tricks/) - Collection of command-line tips, shortcuts, and system administration tricks.  · [#unix](Index-by-Tag#unix) [#command-line](Index-by-Tag#command-line) [#devops](Index-by-Tag#devops)
+* **B** [Python & OpenGL for Scientific Visualization](https://www.labri.fr/perso/nrougier/python-opengl/#python-opengl-for-scientific-visualization) - Guide for combining Python with OpenGL to create scientific visualizations.  · [#python](Index-by-Tag#python) [#opengl](Index-by-Tag#opengl) [#visualization](Index-by-Tag#visualization)
+* **B** [Deepstream - Realtime Server](https://deepstream.io/) - Open-source realtime backend for syncing data and events between clients.  · [#realtime](Index-by-Tag#realtime) [#backend](Index-by-Tag#backend) [#web-dev](Index-by-Tag#web-dev)
+* **B** [Chart.js - Simple HTML5 Charts](https://github.com/chartjs/Chart.js) - JavaScript library for creating responsive, interactive HTML5 charts.  · [#charting](Index-by-Tag#charting) [#visualization](Index-by-Tag#visualization) [#javascript](Index-by-Tag#javascript)
+* **B** [An Illustrated Guide to Some Useful Command Line Tools](https://www.wezm.net/technical/2019/10/useful-command-line-tools/) - Visual guide showcasing practical Unix/Linux command-line utilities.  · [#command-line](Index-by-Tag#command-line) [#devops](Index-by-Tag#devops) [#tools](Index-by-Tag#tools)
+* **C** [How to Write Fast Code in Ruby on Rails](https://engineering.shopify.com/blogs/engineering/write-fast-code-ruby-rails) - Shopify engineering guide to optimizing Ruby on Rails performance, database queries, and scalability.  · [#ruby-rails](Index-by-Tag#ruby-rails) [#performance](Index-by-Tag#performance) [#optimization](Index-by-Tag#optimization)
+* **C** [Node.js + face-recognition.js: Deep Learning Face Recognition](https://medium.com/@muehler.v/node-js-face-recognition-js-simple-and-robust-face-recognition-using-deep-learning-ea5ba8e852) - Tutorial implementing face recognition in Node.js using deep learning neural networks and models.  · [#nodejs](Index-by-Tag#nodejs) [#computer-vision](Index-by-Tag#computer-vision) [#deep-learning](Index-by-Tag#deep-learning)
+* **C** [Dark Mode in a Website with CSS](https://tombrow.com/dark-mode-website-css) - Tutorial on implementing dark mode in websites using CSS media queries and prefers-color-scheme.  · [#css](Index-by-Tag#css) [#web-design](Index-by-Tag#web-design) [#ux](Index-by-Tag#ux)
+* **C** [OnionShare: Secure File Sharing via Tor](https://github.com/micahflee/onionshare/wiki) - Tool for securely sharing files and hosting websites anonymously over the Tor network globally.  · [#security](Index-by-Tag#security) [#networking](Index-by-Tag#networking) [#tor](Index-by-Tag#tor)
+* **C** [Ask HN: What is Your Passive Income 2019?](https://news.ycombinator.com/item?id=21389776) - Hacker News thread sharing side income strategies and entrepreneurial projects.  · [#passive-income](Index-by-Tag#passive-income) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#side-projects](Index-by-Tag#side-projects)
+* **C** [OnionShare 2.2: Anonymous Website Publishing](https://micahflee.com/2019/10/new-version-of-onionshare-makes-it-easy-for-anyone-to-publish-anonymous-uncensorable-websites/) - Tool for sharing files and publishing anonymous, uncensorable websites via Tor.  · [#privacy](Index-by-Tag#privacy) [#security](Index-by-Tag#security) [#tor](Index-by-Tag#tor)
+* **C** [Creators Say They've Cracked YouTube's Monetization Algorithm](https://ffwd.medium.com/creators-think-theyve-reverse-engineered-the-p-score-youtube-s-monetization-algorithm-ce64c95a4510) - Analysis of reverse-engineered YouTube P-score affecting video monetization.  · [#youtube](Index-by-Tag#youtube) [#monetization](Index-by-Tag#monetization) [#algorithms](Index-by-Tag#algorithms)
+* **C** [A Guide to Successfully Working from Home as a Software Engineer](https://engineering.kablamo.com.au/posts/2019/successful-remote-work) - Team practices and insights on remote work productivity and collaboration.  · [#remote-work](Index-by-Tag#remote-work) [#productivity](Index-by-Tag#productivity) [#work-culture](Index-by-Tag#work-culture)
+* **C** [Algorithm Inspirations: Product Market Fit](https://www.karma.fm/p/edveCfb/an-algorithm-for-karmas-product-market-fit) - Content exploring algorithmic approaches to validating product-market fit.  · [#product-strategy](Index-by-Tag#product-strategy) [#pmf](Index-by-Tag#pmf) [#business](Index-by-Tag#business)
+* **C** [Show HN: Micro CRM for People Who Hate CRMs](https://news.ycombinator.com/item?id=21403091) - Minimalist CRM tool discussion emphasizing simplicity over feature bloat.  · [#crm](Index-by-Tag#crm) [#business-tools](Index-by-Tag#business-tools) [#productivity](Index-by-Tag#productivity)
+* **C** [The Nature of Lisp](http://www.defmacro.org/ramblings/lisp.html) - Essay on Lisp language philosophy, metaprogramming, and why it matters.  · [#lisp](Index-by-Tag#lisp) [#programming-languages](Index-by-Tag#programming-languages) [#philosophy](Index-by-Tag#philosophy)
+* **C** [Graphiti - Why Guide](https://www.graphiti.dev/guides/why) - Documentation guide for Graphiti framework or tool.  · [#development](Index-by-Tag#development) [#tools](Index-by-Tag#tools) [#frameworks](Index-by-Tag#frameworks)
+* **D** [13 Useful JavaScript Array Tips and Tricks You Should Know](https://dev.to/duomly/13-useful-javascript-array-tips-and-tricks-you-should-know-2jfo) - (unverified - page not reachable)  · [#javascript](Index-by-Tag#javascript) [#programming](Index-by-Tag#programming) [#tutorials](Index-by-Tag#tutorials) · [archived](https://web.archive.org/web/20250212152427/https://dev.to/duomly/13-useful-javascript-array-tips-and-tricks-you-should-know-2jfo)
+* **D** [In-Browser Object Detection with YOLO and TensorFlow.js](https://towardsdatascience.com/in-browser-object-detection-using-yolo-and-tensorflow-js-d2a2b7429f7c) - (unverified - page not reachable)  · [#tensorflow-js](Index-by-Tag#tensorflow-js) [#computer-vision](Index-by-Tag#computer-vision) [#yolo](Index-by-Tag#yolo) · [archived](https://web.archive.org/web/20240528214709/https://towardsdatascience.com/in-browser-object-detection-using-yolo-and-tensorflow-js-d2a2b7429f7c)
+* **D** [Praktyczne Wprowadzenie do Python (DataWorkshop)](https://dataworkshop.eu/course/intro-python) - (unverified - page not reachable)  · [#python](Index-by-Tag#python) [#education](Index-by-Tag#education) [#polish](Index-by-Tag#polish) · [archived](https://web.archive.org/web/20191214140303/https://dataworkshop.eu/course/intro-python/)
+* **D** [Profit Hunt: Discover Profitable Web Projects](http://www.profithunt.co/) - (unverified - page not reachable)  · [#startups](Index-by-Tag#startups) [#business-ideas](Index-by-Tag#business-ideas) [#maker-projects](Index-by-Tag#maker-projects)
+* **D** [SQL in Small Steps](http://sql-steps.netlify.com/) - (unverified - page not reachable)  · [#sql](Index-by-Tag#sql) [#databases](Index-by-Tag#databases) [#learning](Index-by-Tag#learning) · [archived](https://web.archive.org/web/20200224234300/http://sql-steps.netlify.com:80/)
+* **F** [WriteupAI](https://senrigan.io/blog/how-writeupai-runs-behind-the-scenes/) - (unverified - page not reachable)  · [#technical-writing](Index-by-Tag#technical-writing) [#ai](Index-by-Tag#ai) · [archived](https://web.archive.org/web/20241225032045/https://senrigan.io/blog/how-writeupai-runs-behind-the-scenes/)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Aubio: Audio Analysis and Music Information Retrieval](https://aubio.org/) - Python library extracting musical information from audio signals including tempo detection, pitch, and onsets.  · [#audio-analysis](Index-by-Tag#audio-analysis) [#music-information-retrieval](Index-by-Tag#music-information-retrieval) [#python](Index-by-Tag#python) · [M](For-Maciek)
+* **A** [Get Started with Max/MSP](https://cycling74.com/get-started) - Visual programming environment for music production, real-time audio synthesis, and multimedia composition.  · [#max-msp](Index-by-Tag#max-msp) [#music-production](Index-by-Tag#music-production) [#visual-programming](Index-by-Tag#visual-programming) · [M](For-Maciek)
+* **A** [PyDub: Python Audio Manipulation Library](https://github.com/jiaaro/pydub) - Python library providing simple high-level interface for audio file manipulation, mixing, and synthesis.  · [#audio-processing](Index-by-Tag#audio-processing) [#python](Index-by-Tag#python) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **A** [Patchbox OS - Raspberry Pi Audio OS](https://blokas.io/patchbox-os/) - Linux distribution optimized for low-latency audio and music production on Raspberry Pi.  · [#audio-os](Index-by-Tag#audio-os) [#raspberry-pi](Index-by-Tag#raspberry-pi) [#music-production](Index-by-Tag#music-production) · [M](For-Maciek)
+* **B** [Counterpoint Composer: Music Theory Tool](https://culturedear.wordpress.com/2015/11/12/introducing-counterpoint-composer/) - Composition software implementing historical counterpoint rules from composers Palestrina and Fux for music education.  · [#music-theory](Index-by-Tag#music-theory) [#composition](Index-by-Tag#composition) [#counterpoint](Index-by-Tag#counterpoint) · [M](For-Maciek)
+* **B** [Wavebender: Audio Synthesis in Python](https://github.com/zacharydenton/wavebender) - Python library for procedural audio synthesis, oscillator generation, and waveform manipulation from scratch.  · [#audio-synthesis](Index-by-Tag#audio-synthesis) [#python](Index-by-Tag#python) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **B** [PythonInMusic Wiki](https://wiki.python.org/moin/PythonInMusic) - Community wiki documenting Python libraries, tools, and techniques for music creation and audio processing.  · [#python](Index-by-Tag#python) [#music-tech](Index-by-Tag#music-tech) [#community](Index-by-Tag#community) · [M](For-Maciek)
+* **B** [J74 Progressive: Chord Progression Tool for Live](http://fabriziopoce.com/progressive.html) - Max for Live plugin toolkit specialized in chord progression generation and harmonic editing workflows.  · [#max-for-live](Index-by-Tag#max-for-live) [#music-production](Index-by-Tag#music-production) [#composition](Index-by-Tag#composition) · [M](For-Maciek)
+* **B** [Basic Sound Processing in Python | SciPy 2015](https://www.youtube.com/watch?v=0ALKGR0I5MA) - Video talk on audio signal processing fundamentals using Python, SciPy, and scientific computing.  · [#audio-processing](Index-by-Tag#audio-processing) [#python](Index-by-Tag#python) [#signal-processing](Index-by-Tag#signal-processing) · [M](For-Maciek)
+* **B** [Spectrograms, MFCCs, and Inversion in Python](https://timsainb.github.io/spectrograms-mfccs-and-inversion-in-python.html) - Tutorial on computing spectrograms and MFCCs for audio feature extraction and signal analysis.  · [#audio-analysis](Index-by-Tag#audio-analysis) [#signal-processing](Index-by-Tag#signal-processing) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **B** [Paweł Kulczyński - Experimental Musician & Sound Artist](https://pawelkulczynski.com/?fbclid=IwAR0V2gwor55Y3-crB59lD7LjjCADrPyEsR3Ni8CokNvZWJJndJuNwzn0z9c) - Portfolio of experimental music using synthesizers and multichannel sound design.  · [#synthesizers](Index-by-Tag#synthesizers) [#experimental-music](Index-by-Tag#experimental-music) [#sound-design](Index-by-Tag#sound-design) · [M](For-Maciek)
+* **B** [Krzysztof Cybulski - Sound/Music Projects](http://krzysztofcybulski.com/tapesampler.php) - Artist working with tape sampling, modular synthesis, and acoustic feedback.  · [#modular-synth](Index-by-Tag#modular-synth) [#tape-sampler](Index-by-Tag#tape-sampler) [#experimental-music](Index-by-Tag#experimental-music) · [M](For-Maciek)
+* **C** [Spotify TUI: Terminal Spotify Client in Rust](https://github.com/Rigellute/spotify-tui) - Terminal-based Spotify client written in Rust enabling command-line music playback and playlist management.  · [#rust](Index-by-Tag#rust) [#spotify](Index-by-Tag#spotify) [#terminal](Index-by-Tag#terminal) · [M](For-Maciek)
+* **C** [Nolan Nicholson - Seamless Music Looping](http://nolannicholson.com/looper.html) - Tool or technique for seamless looping in music production.  · [#music-production](Index-by-Tag#music-production) [#looping](Index-by-Tag#looping) [#audio](Index-by-Tag#audio) · [M](For-Maciek)
+* **D** [Music21: Music Analysis Framework](http://web.mit.edu/music21/) - (unverified - page not reachable)  · [#music-theory](Index-by-Tag#music-theory) [#python](Index-by-Tag#python) [#music-analysis](Index-by-Tag#music-analysis) · [M](For-Maciek)
+* **D** [PCsets: Pitch Class Sets for Python](https://code.google.com/archive/p/pcsets/) - (unverified - page not reachable)  · [#music-theory](Index-by-Tag#music-theory) [#python](Index-by-Tag#python) [#composition](Index-by-Tag#composition) · [M](For-Maciek)
+* **D** [Pippi: Computer Music with Python](https://github.com/luvsound/pippi) - (unverified - page not reachable)  · [#music-synthesis](Index-by-Tag#music-synthesis) [#python](Index-by-Tag#python) [#computer-music](Index-by-Tag#computer-music) · [M](For-Maciek) · [archived](https://web.archive.org/web/20231217144650/https://github.com/luvsound/pippi)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Arduino UNO HUB75 LED Display Driver](https://www.instructables.com/id/Arduino-UNO-Based-HUB75-LED-DISPLAY-DRIVER/) - Custom Arduino board enabling simple control of HUB75 RGB LED matrix displays and animations.  · [#arduino](Index-by-Tag#arduino) [#led-displays](Index-by-Tag#led-displays) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [A Slime Mold Solver for Linear Programming Problems](https://link.springer.com/chapter/10.1007/978-3-642-30870-3_35) - Paper exploring how Physarum polycephalum solves linear programming through growth patterns and shape transformation.  · [#biology](Index-by-Tag#biology) [#algorithms](Index-by-Tag#algorithms) [#optimization](Index-by-Tag#optimization) · [M](For-Maciek)
+* **B** [Loom: A Processing Library](http://corajr.github.io/loom/) - Processing library for generative graphics and algorithmic visual art using real-time animation and composition.  · [#processing](Index-by-Tag#processing) [#generative-art](Index-by-Tag#generative-art) [#graphics](Index-by-Tag#graphics) · [M](For-Maciek)
+* **B** [Slime Mold Labyrinth Finder](https://www.unibw.de/visual-computing/publikationen-vortraege/publikationen-1/pdf-dateien-publikationen/kropat_meyer-nieberg_hawaii-2014.pdf) - Research on how slime mold solves maze problems through biological morphogenesis without a central brain.  · [#biology](Index-by-Tag#biology) [#algorithms](Index-by-Tag#algorithms) [#computation](Index-by-Tag#computation) · [M](For-Maciek)
+* **B** [Playing Beat Saber in the Browser with Body Movements](https://dev.to/devdevcharlie/playing-beat-saber-in-the-browser-with-body-movements-using-posenet-tensorflow-js-36km) - Interactive demo using PoseNet and TensorFlow.js for gesture-controlled gaming.  · [#gesture-recognition](Index-by-Tag#gesture-recognition) [#computer-vision](Index-by-Tag#computer-vision) [#interactive-art](Index-by-Tag#interactive-art) · [M](For-Maciek)
+* **B** [Processing Hour of Code Editor](https://hello.processing.org/editor/) - Interactive Processing programming environment for learning creative coding.  · [#processing](Index-by-Tag#processing) [#creative-coding](Index-by-Tag#creative-coding) [#graphics](Index-by-Tag#graphics) · [M](For-Maciek)
+* **C** [Bullshit.js: Marketing Text Detector](https://mourner.github.io/bullshit.js/) - Satire bookmarklet highlighting and decoding corporate marketing buzzwords and empty business jargon on pages.  · [#satire](Index-by-Tag#satire) [#web-tools](Index-by-Tag#web-tools) [#marketing](Index-by-Tag#marketing) · [M](For-Maciek)
+* **C** [Artists Hijack MoMA with AR Art Exhibition](https://www.artnome.com/news/2019/10/25/artists-hijack-moma-with-ar-art-exhibition) - Guerrilla augmented reality art show by Damjanski at MoMA's renovated gallery.  · [#ar](Index-by-Tag#ar) [#art](Index-by-Tag#art) [#creativity](Index-by-Tag#creativity) · [M](For-Maciek)
+* **C** [Fibonacci Spiral - Processing Forum](https://forum.processing.org/one/topic/fibonacci-spiral.html) - Forum discussion about implementing Fibonacci spirals using Processing.  · [#processing](Index-by-Tag#processing) [#generative-art](Index-by-Tag#generative-art) [#mathematics](Index-by-Tag#mathematics) · [M](For-Maciek)
+* **D** [BrachioGraph: DIY Pen Plotter](https://brachiograph.readthedocs.io/en/latest/) - (unverified - page not reachable)  · [#hardware](Index-by-Tag#hardware) [#maker-projects](Index-by-Tag#maker-projects) [#robotics](Index-by-Tag#robotics) · [M](For-Maciek) · [archived](https://web.archive.org/web/20230330151153/https://brachiograph.readthedocs.io/en/latest/)
+* **D** [WS2811/WS2812 Addressable LED Diodes](http://www.jarzebski.pl/arduino/komponenty/diody-led-ze-sterownikem-ws2811-ws2812.html#prettyphoto[pp_gal]/6/) - (unverified - page not reachable)  · [#electronics](Index-by-Tag#electronics) [#led-strips](Index-by-Tag#led-strips) [#microcontrollers](Index-by-Tag#microcontrollers) · [M](For-Maciek) · [archived](https://web.archive.org/web/20260213194518/https://www.jarzebski.pl/arduino/komponenty/diody-led-ze-sterownikem-ws2811-ws2812.html)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Awesome List: Open Source macOS Apps](https://github.com/serhii-londar/open-source-mac-os-apps) - Curated directory of open-source macOS applications organized by category with descriptions and download links.  · [#open-source](Index-by-Tag#open-source) [#macos](Index-by-Tag#macos) [#tools](Index-by-Tag#tools) · [M](For-Maciek)
+* **B** [Monty Hall Problem](https://en.wikipedia.org/wiki/Monty_Hall_problem) - Wikipedia explanation of famous probability paradox and counter-intuitive solution.  · [#probability](Index-by-Tag#probability) [#mathematics](Index-by-Tag#mathematics) [#logic](Index-by-Tag#logic)
+* **B** [Biologists Home In on Turing Patterns](https://www.quantamagazine.org/biologists-home-in-on-turing-patterns-20130325/) - Research validating Alan Turing's pattern formation theory in biological systems.  · [#mathematics](Index-by-Tag#mathematics) [#biology](Index-by-Tag#biology) [#turing-patterns](Index-by-Tag#turing-patterns)
+* **B** [How Randomness Can Arise From Determinism](https://www.quantamagazine.org/how-randomness-can-arise-from-determinism-20191014/) - Explanation of how deterministic systems produce random-appearing outcomes.  · [#mathematics](Index-by-Tag#mathematics) [#physics](Index-by-Tag#physics) [#philosophy](Index-by-Tag#philosophy)
+* **C** [Random Surfaces Hide an Intricate Order](https://www.quantamagazine.org/random-surfaces-hide-an-intricate-order-20190702/) - Quanta article explaining how random processes on random surfaces generate consistent, measurable patterns across scales.  · [#mathematics](Index-by-Tag#mathematics) [#algorithms](Index-by-Tag#algorithms) [#patterns](Index-by-Tag#patterns)
+* **C** [Pair Locking Your iPhone with Configurator 2](https://arkadiyt.com/2019/10/07/pair-locking-your-iphone-with-configurator-2/) - Security guide to pair-locking iPhones using Apple Configurator to prevent forensic tool access.  · [#security](Index-by-Tag#security) [#privacy](Index-by-Tag#privacy) [#ios](Index-by-Tag#ios)
+* **C** [Terror Management Theory](https://en.wikipedia.org/wiki/Terror_management_theory) - Wikipedia article on psychological theory linking mortality awareness to behavior.  · [#psychology](Index-by-Tag#psychology) [#philosophy](Index-by-Tag#philosophy) [#behavior](Index-by-Tag#behavior)
+* **C** [Ask HN: Books for Mathematics Like Feynman's Lectures?](https://news.ycombinator.com/item?id=21346272) - Hacker News discussion recommending mathematics books with elegant explanations.  · [#learning](Index-by-Tag#learning) [#mathematics](Index-by-Tag#mathematics) [#education](Index-by-Tag#education)
+* **C** [Scientists Discover Exotic New Patterns of Synchronization](https://www.quantamagazine.org/physicists-discover-exotic-patterns-of-synchronization-20190404/) - Research on novel synchronized patterns in complex physical systems.  · [#physics](Index-by-Tag#physics) [#mathematics](Index-by-Tag#mathematics) [#synchronization](Index-by-Tag#synchronization)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2019**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

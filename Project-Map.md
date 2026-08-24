@@ -1,3 +1,5 @@
+# Project Map (2019)
+
 ![Project Map](project_map.svg)
 
 * Chakra tuner app https://glitch.com/edit/#!/mercury-earthquake
@@ -68,3 +70,17 @@ o->500
 o->sobieski_phone_case
 
 ```
+
+## Also filed here
+
+* **D** [JavaScript Code Snippet](https://gist.github.com/maciejjankowski/b43d7552df3439afb8092bf87ab5d6e6) - Personal JavaScript code snippet or utility (purpose and implementation unclear from available context).  · [#javascript](Index-by-Tag#javascript) [#code-snippet](Index-by-Tag#code-snippet)
+* **F** [Tree Diagram Generator](https://www.diagram.codes/d/tree-left-to-right) - (unverified - page not reachable)  · [#diagrams](Index-by-Tag#diagrams) [#visualization](Index-by-Tag#visualization) · `dead`
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2019**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
