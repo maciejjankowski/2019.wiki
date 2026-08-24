@@ -93,7 +93,7 @@ Computers, electronics, music, video, retro computing.
 * **C** [WRR – Weighted Round Robin](https://github.com/lukeed/wrr) - Tiny 148-byte weighted round-robin algorithm utility for load distribution.  · [#algorithms](Index-by-Tag#algorithms) [#load-balancing](Index-by-Tag#load-balancing) [#util](Index-by-Tag#util) · [M](For-Maciek)
 * **C** [BadUSB with SD WiFi Payload Execution](https://github.com/joelsernamoreno/badusb_sd_wifi) - BadUSB device with WiFi capability to execute payloads stored on SD card.  · [#badusb](Index-by-Tag#badusb) [#security-research](Index-by-Tag#security-research) [#embedded](Index-by-Tag#embedded) · [M](For-Maciek)
 * **D** [(Unknown - SSL Certificate Error)](https://ctf.pwmarcz.pl/) - (unverified - page not reachable)  · [#ctf](Index-by-Tag#ctf) [#security](Index-by-Tag#security) · [M](For-Maciek)
-* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [#indie-hackers](Index-by-Tag#indie-hackers) [#business](Index-by-Tag#business) [#entrepreneurship](Index-by-Tag#entrepreneurship) · [M](For-Maciek) · `dead`
+* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [#indie-hackers](Index-by-Tag#indie-hackers) [#business](Index-by-Tag#business) [#entrepreneurship](Index-by-Tag#entrepreneurship) · [M](For-Maciek)
 
 ## Music - synths, MIDI, audio  (109)
 

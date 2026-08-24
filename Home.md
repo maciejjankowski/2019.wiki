@@ -1,6 +1,6 @@
 # 2019
 
-706 links curated - 699 kept, 7 quarantined as [noise](Noise). 68 unreachable (53 readable via [archive](Dead-Links)).
+706 links curated - 699 kept, 7 quarantined as [noise](Noise). 66 unreachable (52 readable via [archive](Dead-Links)).
 
 ## Start here
 

@@ -335,8 +335,8 @@
 * **C** [4 Phases of Blogging Success](https://createandgo.com/blogging-success-phases/) - Guide through blogging lifecycle from launch through monetization.
 * **D** [Free POS Software / Free Cash Register Program](http://keyhut.com/pos.htm) - Free open-source point-of-sale and cash register software with built-in cash rounding features.
 * **D** [Founder's Guide to Building a Developer Tools Business: Part 1](https://manifold.co/blog/founders-guide-developer-tools-sell-to-engineers) - (unverified - page not reachable)
-* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [M](For-Maciek) · `dead`
-* **D** [What Skills Do Founders Find Most Crucial for Running Their Businesses?](https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20250416023348/https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff)
+* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [M](For-Maciek)
+* **D** [What Skills Do Founders Find Most Crucial for Running Their Businesses?](https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff) - (unverified - page not reachable)
 * **D** [Zero to Startup in Ten Weeks](https://davnicwil.com/zero-to-startup-in-ten-weeks/) - (unverified - page not reachable)
 
 <a name="programming"></a>
@@ -1004,7 +1004,7 @@
 * **B** [We Also Failed to Build a Billion Dollar Company](https://medium.com/@jimgreer/we-also-failed-to-build-a-billion-dollar-company-b7a2aab742cf) - Founder's candid postmortem on building a high-potential company that didn't reach unicorn status.  · [M](For-Maciek)
 * **B** [How Creators Built $1.2M/Year Blogging Course Business](https://www.starterstory.com/create-and-go) - Case study of scaling from blog to seven-figure course business.
 * **C** [Ask HN: What is Your Passive Income 2019?](https://news.ycombinator.com/item?id=21389776) - Hacker News thread sharing side income strategies and entrepreneurial projects.
-* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [M](For-Maciek) · `dead`
+* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [M](For-Maciek)
 
 <a name="music-programming"></a>
 ## #music-programming  (6)
@@ -2191,7 +2191,7 @@
 ## #founder-skills  (2)
 
 * **B** [What Skills Are Most Crucial for Running Small Internet Companies?](https://news.ycombinator.com/item?id=21587194) - Hacker News discussion thread on essential founder skills for bootstrapped web businesses.
-* **D** [What Skills Do Founders Find Most Crucial for Running Their Businesses?](https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff) - (unverified - page not reachable)  · [archived](https://web.archive.org/web/20250416023348/https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff)
+* **D** [What Skills Do Founders Find Most Crucial for Running Their Businesses?](https://www.indiehackers.com/post/what-skills-do-founders-find-most-crucial-for-running-their-businesses-e95d99d9ff) - (unverified - page not reachable)
 
 <a name="frameworks"></a>
 ## #frameworks  (2)
@@ -4017,7 +4017,7 @@
 <a name="indie-hackers"></a>
 ## #indie-hackers  (1)
 
-* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [M](For-Maciek) · `dead`
+* **D** [Indie Hackers Welcome Post](https://www.indiehackers.com/post/welcome-to-indie-hackers-november-2019-welcomeIntro-2019-11-05?commentId=-LusHsOp66Nv-mzseAeY) - (unverified - page not reachable)  · [M](For-Maciek)
 
 <a name="industry-discussion"></a>
 ## #industry-discussion  (1)
